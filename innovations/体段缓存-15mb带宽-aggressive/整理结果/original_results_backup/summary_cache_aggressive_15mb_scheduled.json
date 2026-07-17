@@ -1,0 +1,23 @@
+{
+  "method": "cache_aggressive_15mb_scheduled",
+  "frames": 80,
+  "psnr": 27.59059885748305,
+  "ssim": 0.9777378795005905,
+  "fps": 0.747807915648868,
+  "cache_hit_rate": 0.525,
+  "avg_weight_mb_per_frame": 13.004953825000001,
+  "peak_weight_mb_per_frame": 14.847404000000001,
+  "p95_weight_mb_per_frame": 14.847404000000001,
+  "avg_bandwidth_MBps_60fps": 780.2972295000001,
+  "peak_bandwidth_MBps_60fps": 890.84424,
+  "avg_reduction_vs_baseline": 6.782215545467343,
+  "peak_reduction_vs_baseline": 5.94059405940594,
+  "max_budget_mb_per_frame": 15.0,
+  "budget_satisfied": true,
+  "queue_max_len": 5,
+  "queue_avg_len": 2.25,
+  "deadline_miss_count": 40,
+  "max_deadline_misses_in_frame": 3,
+  "estimated_sram_kb": 395.71875,
+  "render_dir": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_15mb_experiment/renders/cache_aggressive_15mb_scheduled"
+}

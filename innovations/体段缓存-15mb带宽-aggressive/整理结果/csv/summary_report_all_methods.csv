@@ -1,0 +1,4 @@
+﻿method,psnr,ssim,avg_weight_mb_per_frame,peak_weight_mb_per_frame,p95_weight_mb_per_frame,avg_reduction_vs_baseline,peak_reduction_vs_baseline,fps,estimated_sram_kb
+baseline,29.55422,0.980039,88.2024,88.2024,88.2024,1.0,1.0,2.42534,0.0
+cache_aggressive,26.73403,0.975994,5.284794,88.2024,19.404528,16.689847,1.0,2.52672,417.703125
+cache_aggressive_15mb_scheduled,27.590599,0.977738,13.004954,14.847404,14.847404,6.782216,5.940594,0.747808,395.71875

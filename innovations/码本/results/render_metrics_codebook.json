@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "method": "baseline",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/codebook_experiment/renders/baseline",
+      "num_images": 80,
+      "psnr": 28.736702691222867,
+      "ssim": 0.9774848978065485,
+      "lpips": NaN
+    },
+    {
+      "method": "sh_only",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/codebook_experiment/renders/sh_only",
+      "num_images": 80,
+      "psnr": 28.736379926210038,
+      "ssim": 0.977395091774883,
+      "lpips": NaN
+    },
+    {
+      "method": "sh_opacity",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/codebook_experiment/renders/sh_opacity",
+      "num_images": 80,
+      "psnr": 28.73639237577059,
+      "ssim": 0.977394058818643,
+      "lpips": NaN
+    },
+    {
+      "method": "sh_opacity_scaling",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/codebook_experiment/renders/sh_opacity_scaling",
+      "num_images": 80,
+      "psnr": 28.763100797498527,
+      "ssim": 0.9772206666835281,
+      "lpips": NaN
+    }
+  ]
+}

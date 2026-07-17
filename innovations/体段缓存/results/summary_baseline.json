@@ -1,0 +1,19 @@
+{
+  "frames": 80,
+  "psnr": 29.554219591674894,
+  "ssim": 0.9800389349445876,
+  "cache_hit_rate": 0.0,
+  "avg_weight_mb_per_frame": 88.2024,
+  "peak_weight_mb_per_frame": 88.2024,
+  "p95_weight_mb_per_frame": 88.2024,
+  "avg_bandwidth_MBps_60fps": 5292.144,
+  "peak_bandwidth_MBps_60fps": 5292.144,
+  "avg_reduction_vs_baseline": 1.0,
+  "peak_reduction_vs_baseline": 1.0,
+  "method": "baseline",
+  "fps": 2.4253398301592974,
+  "elapsed_sec": 32.98506832122803,
+  "estimated_sram_kb": 0.0,
+  "cached_parts": "",
+  "render_dir": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/renders/baseline"
+}

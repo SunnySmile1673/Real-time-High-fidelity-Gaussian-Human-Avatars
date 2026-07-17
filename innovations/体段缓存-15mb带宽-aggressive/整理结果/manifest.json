@@ -1,0 +1,40 @@
+{
+  "experiment_dir": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\创新点实验\\体段缓存-15mb带宽-aggressive",
+  "output_dir": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\创新点实验\\体段缓存-15mb带宽-aggressive\\整理结果",
+  "csv_files": [
+    "csv\\cache_trace.csv",
+    "csv\\data_dictionary.csv",
+    "csv\\frame_detail.csv",
+    "csv\\json_summary_flat.csv",
+    "csv\\part_state_long.csv",
+    "csv\\per_frame_bandwidth.csv",
+    "csv\\per_image_metrics.csv",
+    "csv\\scheduler_trace.csv",
+    "csv\\summary_primary.csv",
+    "csv\\summary_report_all_methods.csv",
+    "csv\\summary_scheduler.csv",
+    "csv\\task_trace_render.csv",
+    "csv\\task_trace_simulation.csv"
+  ],
+  "figure_files": [
+    "figures_paper_style\\fig01_bandwidth_budget.pdf",
+    "figures_paper_style\\fig01_bandwidth_budget.png",
+    "figures_paper_style\\fig01_bandwidth_budget.svg",
+    "figures_paper_style\\fig02_scheduler_pressure.pdf",
+    "figures_paper_style\\fig02_scheduler_pressure.png",
+    "figures_paper_style\\fig02_scheduler_pressure.svg",
+    "figures_paper_style\\fig03_quality_trace.pdf",
+    "figures_paper_style\\fig03_quality_trace.png",
+    "figures_paper_style\\fig03_quality_trace.svg",
+    "figures_paper_style\\fig04_method_tradeoff.pdf",
+    "figures_paper_style\\fig04_method_tradeoff.png",
+    "figures_paper_style\\fig04_method_tradeoff.svg",
+    "figures_paper_style\\fig05_task_latency.pdf",
+    "figures_paper_style\\fig05_task_latency.png",
+    "figures_paper_style\\fig05_task_latency.svg",
+    "figures_paper_style\\fig06_cache_hit_timeline.pdf",
+    "figures_paper_style\\fig06_cache_hit_timeline.png",
+    "figures_paper_style\\fig06_cache_hit_timeline.svg",
+    "figures_paper_style\\fig07_visual_comparison_contact_sheet.png"
+  ]
+}

@@ -1,0 +1,5 @@
+method,return_code,render_dir,num_images,psnr,ssim,lpips
+baseline,0,/root/autodl-tmp/mmlphuman/codebook_experiment/renders/baseline,80,28.736702691222867,0.9774848978065485,nan
+sh_only,0,/root/autodl-tmp/mmlphuman/codebook_experiment/renders/sh_only,80,28.736379926210038,0.977395091774883,nan
+sh_opacity,0,/root/autodl-tmp/mmlphuman/codebook_experiment/renders/sh_opacity,80,28.73639237577059,0.977394058818643,nan
+sh_opacity_scaling,0,/root/autodl-tmp/mmlphuman/codebook_experiment/renders/sh_opacity_scaling,80,28.763100797498527,0.9772206666835281,nan

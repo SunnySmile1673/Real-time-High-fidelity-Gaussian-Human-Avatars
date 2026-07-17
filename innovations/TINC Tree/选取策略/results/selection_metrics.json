@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "method": "baseline",
+      "psnr": 28.736702691222867,
+      "ssim": 0.9791265511681825,
+      "lpips": NaN,
+      "fid": 52.69184658034955,
+      "fps": 2.340368049816538,
+      "coeff_mse": 0.0,
+      "coeff_mae": 0.0
+    },
+    {
+      "method": "spatial_medium",
+      "psnr": 25.970067430825303,
+      "ssim": 0.9746280350159289,
+      "lpips": NaN,
+      "fid": 62.17533864496654,
+      "fps": 2.323984303172562,
+      "coeff_mse": 0.5675440989434719,
+      "coeff_mae": 0.43751013837754726
+    },
+    {
+      "method": "spatial_aggressive",
+      "psnr": 26.02620686083217,
+      "ssim": 0.9727261257214821,
+      "lpips": NaN,
+      "fid": 67.04611050442442,
+      "fps": 2.474815363948055,
+      "coeff_mse": 0.7774660382419825,
+      "coeff_mae": 0.5623939149081707
+    },
+    {
+      "method": "mean_medium",
+      "psnr": 25.911292479821714,
+      "ssim": 0.9742904324021764,
+      "lpips": NaN,
+      "fid": 57.41123398022232,
+      "fps": 2.482441840115565,
+      "coeff_mse": 0.6097842431627214,
+      "coeff_mae": 0.4650389323942363
+    },
+    {
+      "method": "mean_aggressive",
+      "psnr": 26.08778166315319,
+      "ssim": 0.9725641561109553,
+      "lpips": NaN,
+      "fid": 66.13369915005009,
+      "fps": 2.404636795831548,
+      "coeff_mse": 0.7957089953124523,
+      "coeff_mae": 0.5618409840390086
+    },
+    {
+      "method": "medoid_medium",
+      "psnr": 25.999848217194778,
+      "ssim": 0.9746779852324693,
+      "lpips": NaN,
+      "fid": 59.143575492609564,
+      "fps": 2.441699797230177,
+      "coeff_mse": 0.5648486614227295,
+      "coeff_mae": 0.43659585155546665
+    },
+    {
+      "method": "medoid_aggressive",
+      "psnr": 26.002423006750643,
+      "ssim": 0.9728691047152394,
+      "lpips": NaN,
+      "fid": 65.55840477383803,
+      "fps": 2.326430840096238,
+      "coeff_mse": 0.7443356141448021,
+      "coeff_mae": 0.5534538952633739
+    }
+  ],
+  "notes": {
+    "baseline": [
+      "lpips unavailable: No module named 'lpips'"
+    ],
+    "spatial_medium": [
+      "lpips unavailable: No module named 'lpips'"
+    ],
+    "spatial_aggressive": [
+      "lpips unavailable: No module named 'lpips'"
+    ],
+    "mean_medium": [
+      "lpips unavailable: No module named 'lpips'"
+    ],
+    "mean_aggressive": [
+      "lpips unavailable: No module named 'lpips'"
+    ],
+    "medoid_medium": [
+      "lpips unavailable: No module named 'lpips'"
+    ],
+    "medoid_aggressive": [
+      "lpips unavailable: No module named 'lpips'"
+    ]
+  }
+}

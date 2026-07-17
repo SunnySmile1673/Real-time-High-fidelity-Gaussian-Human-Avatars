@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>语义分层共享 MLP 实验方案</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.72;
+      color: #1f2933;
+      background: #f6f8fa;
+    }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 36px 22px 72px;
+      background: #fff;
+    }
+    h1, h2, h3 {
+      color: #111827;
+      line-height: 1.25;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 30px;
+      border-bottom: 3px solid #2563eb;
+      padding-bottom: 14px;
+    }
+    h2 {
+      margin-top: 34px;
+      font-size: 23px;
+      border-left: 5px solid #2563eb;
+      padding-left: 10px;
+    }
+    h3 {
+      margin-top: 24px;
+      font-size: 18px;
+    }
+    code, pre {
+      font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+    }
+    pre {
+      background: #0f172a;
+      color: #e5e7eb;
+      padding: 14px 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      line-height: 1.5;
+    }
+    code {
+      background: #eef2ff;
+      color: #1e3a8a;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 24px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #d7dde5;
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+    th {
+      background: #eff6ff;
+      color: #111827;
+      text-align: left;
+    }
+    .note {
+      background: #fff7ed;
+      border-left: 5px solid #f97316;
+      padding: 12px 14px;
+      margin: 16px 0;
+    }
+    .ok {
+      background: #ecfdf5;
+      border-left: 5px solid #10b981;
+      padding: 12px 14px;
+      margin: 16px 0;
+    }
+    ul {
+      padding-left: 24px;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>语义分层共享 MLP 实验方案</h1>
+
+  <div class="note">
+    本方案用于验证 MMLP-Human 中 300 个 spatially distributed MLP 的语义分层共享改造。要求只新增文件，不直接修改原始源码文件。实验只如实报告参数存储、渲染速度和 PSNR、SSIM、LPIPS、FID 等质量指标，不设置预设通过门槛。
+  </div>
+
+  <h2>一、实验目标</h2>
+  <p>当前源码为 300 个 anchor 分别保存一套完整 MLP 参数，每个 MLP 结构为：</p>
+  <pre><code>63 -> 512 -> 256 -> 256 -> 256 -> 30</code></pre>
+  <p>每个 MLP 约 303,390 个参数，300 个 MLP 共约 91,017,000 个参数，FP32 存储约 364 MB。实验目标是验证将这些 MLP 按语义身体部位分层共享后，能够减少多少权重存储，同时真实测量渲染质量变化。</p>
+
+  <h2>二、共同 Baseline</h2>
+  <p>Baseline 使用原始实现，不做任何语义共享：</p>
+  <pre><code>300 个独立 MLP
+每个 MLP: 63 -> 512 -> 256 -> 256 -> 256 -> 30</code></pre>
+  <p>训练命令示例：</p>
+  <pre><code>cd mmlphuman-master
+python train.py --config ./config/avrex_lbn1.yaml --data_dir ../avatarrex_lbn1 --out_dir ./exp_baseline</code></pre>
+  <p>渲染命令示例：</p>
+  <pre><code>python test.py --config ./config/avrex_lbn1.yaml --model_dir ./exp_baseline --out_dir ./render_baseline --data_dir ../avatarrex_lbn1</code></pre>
+  <p>Baseline 输出目录作为两个改进方案的唯一对照组。</p>
+
+  <h2>三、新增文件，不修改原源码</h2>
+  <p>所有实验代码放在新增目录中：</p>
+  <pre><code>mmlphuman-master/experiments/semantic_shared/</code></pre>
+  <p>建议新增文件：</p>
+  <table>
+    <thead>
+      <tr><th>新增文件</th><th>用途</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>semantic_mlp.py</code></td><td>定义适中版和激进版语义共享 MLP。</td></tr>
+      <tr><td><code>semantic_gaussian_model.py</code></td><td>复制原 <code>scene/gaussian_model.py</code>，替换 Pose encoder 部分，新增语义标签计算。</td></tr>
+      <tr><td><code>train_semantic.py</code></td><td>复制原 <code>train.py</code>，只把 GaussianModel import 改为实验版。</td></tr>
+      <tr><td><code>test_semantic.py</code></td><td>复制原 <code>test.py</code>，只把模型加载改为实验版。</td></tr>
+      <tr><td><code>eval_render_metrics.py</code></td><td>统一计算 PSNR、SSIM、LPIPS、FID。</td></tr>
+      <tr><td><code>count_params.py</code></td><td>统计 MLP 相关参数量和 FP32、FP16、INT8 存储量。</td></tr>
+      <tr><td><code>config_medium.yaml</code></td><td>适中方案配置。</td></tr>
+      <tr><td><code>config_aggressive.yaml</code></td><td>激进方案配置。</td></tr>
+    </tbody>
+  </table>
+
+  <h2>四、语义标签生成</h2>
+  <p>每个 MLP 对应一个 anchor 点 <code>xyz_ft[j]</code>。语义标签由该 anchor 点的 LBS 主骨骼权重决定。源码已有函数可复用：</p>
+  <pre><code>utils.smpl_utils.interpolate_skinningfield(grid_info, points)</code></pre>
+  <p>在实验版 <code>semantic_gaussian_model.py</code> 中新增：</p>
+  <pre><code>def build_anchor_part_id(self, xyz_ft):
+    anchor_lbs = interpolate_skinningfield(self.weights_grid_info, xyz_ft)
+    anchor_joint_id = torch.argmax(anchor_lbs, dim=-1)
+
+    joint_to_part = torch.tensor([
+        0, 4, 5, 0, 4, 5, 0, 4,
+        5, 0, 4, 5, 1, 2, 3, 1,
+        2, 3, 2, 3, 2, 3, 2, 3,
+    ], device=xyz_ft.device)
+
+    return joint_to_part[anchor_joint_id]</code></pre>
+  <p>语义部位定义：</p>
+  <pre><code>0: torso
+1: head_neck
+2: left_arm
+3: right_arm
+4: left_leg
+5: right_leg</code></pre>
+  <p>在 <code>prepare_interpolating_weights()</code> 或 <code>create_from_pcd()</code> 完成 <code>xyz_ft</code> 转 CUDA 后设置：</p>
+  <pre><code>self.anchor_part_id = self.build_anchor_part_id(xyz_ft)</code></pre>
+  <p>同时在 <code>capture()</code> 和 <code>restore()</code> 中保存、恢复 <code>anchor_part_id</code>。</p>
+
+  <h2>五、适中方案</h2>
+  <h3>5.1 分层结构</h3>
+  <pre><code>Root 共享: L1 + L2
+身体部位共享: L3
+每个 MLP 单独: L4 + L5</code></pre>
+  <p>结构展开为：</p>
+  <pre><code>pose 63
+ -> shared root: 63 -> 512 -> 256
+ -> part branch: 每个身体部位一套 256 -> 256
+ -> anchor head: 每个 anchor 一套 256 -> 256 -> 30</code></pre>
+
+  <h3>5.2 代码改动方式</h3>
+  <p>在 <code>semantic_mlp.py</code> 中新增 <code>MediumSemanticEncoder</code>，输入为 63 维 pose 和 <code>anchor_part_id</code>，输出 <code>[300, 30]</code>。</p>
+  <pre><code>class MediumSemanticEncoder(nn.Module):
+    def __init__(self, num_anchors=300, num_parts=6, out_dim=30):
+        super().__init__()
+        self.root = nn.Sequential(
+            nn.Linear(63, 512), nn.ReLU(),
+            nn.Linear(512, 256), nn.ReLU(),
+        )
+        self.part = nn.ModuleList([
+            nn.Sequential(nn.Linear(256, 256), nn.ReLU())
+            for _ in range(num_parts)
+        ])
+        self.anchor_l4 = nn.Parameter(torch.empty(num_anchors, 256, 256))
+        self.anchor_b4 = nn.Parameter(torch.empty(num_anchors, 256))
+        self.anchor_l5 = nn.Parameter(torch.empty(num_anchors, out_dim, 256))
+        self.anchor_b5 = nn.Parameter(torch.empty(num_anchors, out_dim))
+        self.reset_parameters()
+
+    def reset_parameters(self):
+        nn.init.kaiming_uniform_(self.anchor_l4, a=5 ** 0.5)
+        nn.init.kaiming_uniform_(self.anchor_l5, a=5 ** 0.5)
+        nn.init.zeros_(self.anchor_b4)
+        nn.init.zeros_(self.anchor_b5)
+
+    def forward(self, pose, anchor_part_id):
+        z = self.root(pose)
+        part_feats = torch.stack([branch(z) for branch in self.part], dim=0)
+        x = part_feats[anchor_part_id]
+        x = torch.einsum("kdc,kc->kd", self.anchor_l4, x) + self.anchor_b4
+        x = torch.relu(x)
+        x = torch.einsum("kdc,kc->kd", self.anchor_l5, x) + self.anchor_b5
+        return x</code></pre>
+
+  <h3>5.3 参数存储估算</h3>
+  <table>
+    <thead>
+      <tr><th>项</th><th>参数量</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Root: L1 + L2</td><td>164,096</td></tr>
+      <tr><td>Part: 6 × L3</td><td>394,752</td></tr>
+      <tr><td>Anchor: 300 × (L4 + L5)</td><td>22,050,600</td></tr>
+      <tr><td><strong>总计</strong></td><td><strong>约 22.61M</strong></td></tr>
+    </tbody>
+  </table>
+  <p>相对 Baseline 约减少 75.2% MLP 权重。FP32 约 90.4 MB，FP16 约 45.2 MB，INT8 约 22.6 MB。</p>
+
+  <h3>5.4 训练与渲染</h3>
+  <pre><code>python experiments/semantic_shared/train_semantic.py \
+  --config experiments/semantic_shared/config_medium.yaml \
+  --data_dir ../avatarrex_lbn1 \
+  --out_dir ./exp_medium</code></pre>
+  <pre><code>python experiments/semantic_shared/test_semantic.py \
+  --config experiments/semantic_shared/config_medium.yaml \
+  --model_dir ./exp_medium \
+  --out_dir ./render_medium \
+  --data_dir ../avatarrex_lbn1</code></pre>
+
+  <h2>六、激进方案</h2>
+  <h3>6.1 分层结构</h3>
+  <pre><code>Root 共享: L1 + L2 + L3
+身体部位共享: L4
+每个 MLP 单独: L5</code></pre>
+  <p>结构展开为：</p>
+  <pre><code>pose 63
+ -> shared root: 63 -> 512 -> 256 -> 256
+ -> part branch: 每个身体部位一套 256 -> 256
+ -> anchor head: 每个 anchor 一套 256 -> 30</code></pre>
+
+  <h3>6.2 代码改动方式</h3>
+  <p>在 <code>semantic_mlp.py</code> 中新增 <code>AggressiveSemanticEncoder</code>：</p>
+  <pre><code>class AggressiveSemanticEncoder(nn.Module):
+    def __init__(self, num_anchors=300, num_parts=6, out_dim=30):
+        super().__init__()
+        self.root = nn.Sequential(
+            nn.Linear(63, 512), nn.ReLU(),
+            nn.Linear(512, 256), nn.ReLU(),
+            nn.Linear(256, 256), nn.ReLU(),
+        )
+        self.part = nn.ModuleList([
+            nn.Sequential(nn.Linear(256, 256), nn.ReLU())
+            for _ in range(num_parts)
+        ])
+        self.anchor_l5 = nn.Parameter(torch.empty(num_anchors, out_dim, 256))
+        self.anchor_b5 = nn.Parameter(torch.empty(num_anchors, out_dim))
+        self.reset_parameters()
+
+    def reset_parameters(self):
+        nn.init.kaiming_uniform_(self.anchor_l5, a=5 ** 0.5)
+        nn.init.zeros_(self.anchor_b5)
+
+    def forward(self, pose, anchor_part_id):
+        z = self.root(pose)
+        part_feats = torch.stack([branch(z) for branch in self.part], dim=0)
+        x = part_feats[anchor_part_id]
+        x = torch.einsum("kdc,kc->kd", self.anchor_l5, x) + self.anchor_b5
+        return x</code></pre>
+
+  <h3>6.3 参数存储估算</h3>
+  <table>
+    <thead>
+      <tr><th>项</th><th>参数量</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Root: L1 + L2 + L3</td><td>229,888</td></tr>
+      <tr><td>Part: 6 × L4</td><td>394,752</td></tr>
+      <tr><td>Anchor: 300 × L5</td><td>2,313,000</td></tr>
+      <tr><td><strong>总计</strong></td><td><strong>约 2.94M</strong></td></tr>
+    </tbody>
+  </table>
+  <p>相对 Baseline 约减少 96.8% MLP 权重。FP32 约 11.8 MB，FP16 约 5.9 MB，INT8 约 2.9 MB。</p>
+
+  <h3>6.4 训练与渲染</h3>
+  <pre><code>python experiments/semantic_shared/train_semantic.py \
+  --config experiments/semantic_shared/config_aggressive.yaml \
+  --data_dir ../avatarrex_lbn1 \
+  --out_dir ./exp_aggressive</code></pre>
+  <pre><code>python experiments/semantic_shared/test_semantic.py \
+  --config experiments/semantic_shared/config_aggressive.yaml \
+  --model_dir ./exp_aggressive \
+  --out_dir ./render_aggressive \
+  --data_dir ../avatarrex_lbn1</code></pre>
+
+  <h2>七、量化比较流程</h2>
+  <h3>7.1 参数量与存储量</h3>
+  <p><code>count_params.py</code> 读取 checkpoint，分别统计：</p>
+  <pre><code>MLP 相关参数数量
+FP32 bytes = 参数量 × 4
+FP16 bytes = 参数量 × 2
+INT8 bytes = 参数量 × 1</code></pre>
+  <p>输出 CSV：</p>
+  <pre><code>method,param_count,fp32_mb,fp16_mb,int8_mb,param_reduction_percent</code></pre>
+
+  <h3>7.2 渲染质量指标</h3>
+  <p><code>eval_render_metrics.py</code> 统一比较：</p>
+  <pre><code>render_baseline/result     vs render_baseline/gt
+render_medium/result       vs render_medium/gt
+render_aggressive/result   vs render_aggressive/gt</code></pre>
+  <p>指标包括：</p>
+  <pre><code>PSNR
+SSIM
+LPIPS
+FID
+FPS</code></pre>
+  <p>输出 CSV：</p>
+  <pre><code>method,psnr,ssim,lpips,fid,fps</code></pre>
+
+  <h3>7.3 汇总表</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>方法</th>
+        <th>MLP 参数量</th>
+        <th>FP32 MB</th>
+        <th>FP16 MB</th>
+        <th>INT8 MB</th>
+        <th>参数减少</th>
+        <th>PSNR</th>
+        <th>SSIM</th>
+        <th>LPIPS</th>
+        <th>FID</th>
+        <th>FPS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Baseline</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>0%</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td></tr>
+      <tr><td>适中方案</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td></tr>
+      <tr><td>激进方案</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td><td>待测</td></tr>
+    </tbody>
+  </table>
+
+  <h2>八、实验注意事项</h2>
+  <ul>
+    <li>三个实验必须使用同一个数据集、同一个配置基础、同一个随机种子、同样训练迭代数。</li>
+    <li>Baseline、适中方案、激进方案必须使用同一组测试帧和相机。</li>
+    <li>不要用预测值替代真实结果；SSIM、PSNR、LPIPS、FID 必须由渲染图和 GT 图实际计算。</li>
+    <li>参数存储量只统计 MLP encoder 相关参数时，要在报告中明确写“只统计 MLP 权重”。如果统计全 checkpoint，也要单独列出。</li>
+    <li>语义标签本身不改变渲染质量；渲染质量变化来自共享 MLP 结构。</li>
+  </ul>
+
+  <div class="ok">
+    推荐执行顺序：先跑 Baseline 并保存渲染结果，再跑适中方案，最后跑激进方案。这样可以保证同一个 Baseline 被两个改进方案共同引用，避免对照组漂移。
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>代表 MLP 语义分层共享推理测试方案</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", Arial, sans-serif; line-height: 1.72; color: #1f2933; background: #f6f8fa; }
+    main { max-width: 1080px; margin: 0 auto; padding: 36px 22px 72px; background: #fff; }
+    h1, h2, h3 { color: #111827; line-height: 1.25; }
+    h1 { margin-top: 0; font-size: 30px; border-bottom: 3px solid #2563eb; padding-bottom: 14px; }
+    h2 { margin-top: 34px; font-size: 23px; border-left: 5px solid #2563eb; padding-left: 10px; }
+    h3 { margin-top: 24px; font-size: 18px; }
+    code, pre { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+    pre { background: #0f172a; color: #e5e7eb; padding: 14px 16px; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+    code { background: #eef2ff; color: #1e3a8a; padding: 1px 5px; border-radius: 4px; }
+    pre code { background: transparent; color: inherit; padding: 0; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0 24px; font-size: 14px; }
+    th, td { border: 1px solid #d7dde5; padding: 9px 10px; vertical-align: top; }
+    th { background: #eff6ff; color: #111827; text-align: left; }
+    .note { background: #fff7ed; border-left: 5px solid #f97316; padding: 12px 14px; margin: 16px 0; }
+    .ok { background: #ecfdf5; border-left: 5px solid #10b981; padding: 12px 14px; margin: 16px 0; }
+    ul { padding-left: 24px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>代表 MLP 语义分层共享推理测试方案</h1>
+
+  <div class="note">
+    本方案不修改任何训练过程，不重新训练 avatar，不优化共享网络。Baseline、适中方案、激进方案全部加载同一个训练好的原版 checkpoint。区别只发生在推理阶段：用“代表 MLP”的参数替换部分共享层，测试这种硬件友好的参数复用会带来多少存储下降和渲染质量变化。
+  </div>
+
+  <h2>一、实验目标</h2>
+  <p>当前原版模型中，300 个 spatially distributed MLP 各自保存完整参数：</p>
+  <pre><code>63 -> 512 -> 256 -> 256 -> 256 -> 30</code></pre>
+  <p>每个 MLP 约 303,390 个参数，300 个 MLP 共约 91,017,000 个参数，FP32 约 364 MB。实验目标是：不改训练，只在推理时把部分层替换为全局或部位代表 MLP 的对应层，观察参数缓存减少量和实际渲染质量变化。</p>
+
+  <h2>二、共同 Baseline</h2>
+  <p>Baseline 使用同一个训练好的原版模型，完全不改推理：</p>
+  <pre><code>原始 checkpoint
+-> 原始 300 套 MLP
+-> 原始渲染结果 render_baseline</code></pre>
+  <p>渲染命令示例：</p>
+  <pre><code>cd mmlphuman-master
+python test.py --config ./config/avrex_lbn1.yaml --model_dir ./exp_baseline --out_dir ./render_baseline --data_dir ../avatarrex_lbn1</code></pre>
+  <p>后续两种方案必须使用同一个 <code>./exp_baseline</code> checkpoint。</p>
+
+  <h2>三、新增文件，不修改原源码</h2>
+  <p>所有测试代码放在新增目录中：</p>
+  <pre><code>mmlphuman-master/experiments/representative_mlp/</code></pre>
+  <table>
+    <thead><tr><th>新增文件</th><th>用途</th></tr></thead>
+    <tbody>
+      <tr><td><code>representative_inference.py</code></td><td>加载原版 checkpoint，构造代表 MLP 共享参数，执行替换后的推理。</td></tr>
+      <tr><td><code>test_representative.py</code></td><td>复制原 <code>test.py</code>，只把模型加载和 MLP 推理替换为代表 MLP 版本。</td></tr>
+      <tr><td><code>count_representative_params.py</code></td><td>统计 baseline、适中、激进三种推理方式需要缓存的 MLP 参数量。</td></tr>
+      <tr><td><code>eval_render_metrics.py</code></td><td>统一计算 PSNR、SSIM、LPIPS、FID、FPS。</td></tr>
+      <tr><td><code>config_representative_medium.yaml</code></td><td>适中方案测试配置。</td></tr>
+      <tr><td><code>config_representative_aggressive.yaml</code></td><td>激进方案测试配置。</td></tr>
+    </tbody>
+  </table>
+
+  <h2>四、语义标签与代表 MLP 选择</h2>
+  <p>每个 MLP 对应一个 anchor 点 <code>xyz_ft[j]</code>。先用 LBS 主骨骼权重给 300 个 MLP 打语义标签：</p>
+  <pre><code>0: torso
+1: head_neck
+2: left_arm
+3: right_arm
+4: left_leg
+5: right_leg</code></pre>
+  <p>再为每个语义部位选择一个代表 MLP。推荐选择该部位内部最“中心”的 anchor：</p>
+  <pre><code>对每个 part:
+  取该 part 下所有 anchor 的坐标
+  计算中心点 centroid
+  选择距离 centroid 最近的 anchor 作为代表 MLP</code></pre>
+  <p>全局 root 代表 MLP 可以选择全身 300 个 anchor 中距离全身 anchor centroid 最近的一个。</p>
+
+  <h2>五、适中方案：代表 MLP 推理替换</h2>
+  <h3>5.1 替换规则</h3>
+  <pre><code>Root 共享: L1 + L2 使用全局代表 MLP 的 L1 + L2
+身体部位共享: L3 使用该部位代表 MLP 的 L3
+每个 MLP 单独: L4 + L5 保留每个 MLP 自己的 L4 + L5</code></pre>
+  <p>推理时，第 j 个 MLP 的计算变为：</p>
+  <pre><code>x = pose
+x = global_rep.L1(x)
+x = global_rep.L2(x)
+x = part_rep[part_id[j]].L3(x)
+x = original_mlp[j].L4(x)
+x = original_mlp[j].L5(x)</code></pre>
+
+  <h3>5.2 参数存储估算</h3>
+  <table>
+    <thead><tr><th>项</th><th>参数量</th></tr></thead>
+    <tbody>
+      <tr><td>Root: 1 × (L1 + L2)</td><td>164,096</td></tr>
+      <tr><td>Part: 6 × L3</td><td>394,752</td></tr>
+      <tr><td>Anchor: 300 × (L4 + L5)</td><td>22,050,600</td></tr>
+      <tr><td><strong>总计</strong></td><td><strong>约 22.61M</strong></td></tr>
+    </tbody>
+  </table>
+  <p>相对 baseline 约减少 75.2% MLP 权重。FP32 约 90.4 MB，FP16 约 45.2 MB，INT8 约 22.6 MB。</p>
+
+  <h3>5.3 渲染命令</h3>
+  <pre><code>python experiments/representative_mlp/test_representative.py \
+  --config experiments/representative_mlp/config_representative_medium.yaml \
+  --model_dir ./exp_baseline \
+  --out_dir ./render_representative_medium \
+  --data_dir ../avatarrex_lbn1 \
+  --share_mode medium</code></pre>
+
+  <h2>六、激进方案：代表 MLP 推理替换</h2>
+  <h3>6.1 替换规则</h3>
+  <pre><code>Root 共享: L1 + L2 + L3 使用全局代表 MLP 的 L1 + L2 + L3
+身体部位共享: L4 使用该部位代表 MLP 的 L4
+每个 MLP 单独: L5 保留每个 MLP 自己的 L5</code></pre>
+  <p>推理时，第 j 个 MLP 的计算变为：</p>
+  <pre><code>x = pose
+x = global_rep.L1(x)
+x = global_rep.L2(x)
+x = global_rep.L3(x)
+x = part_rep[part_id[j]].L4(x)
+x = original_mlp[j].L5(x)</code></pre>
+
+  <h3>6.2 参数存储估算</h3>
+  <table>
+    <thead><tr><th>项</th><th>参数量</th></tr></thead>
+    <tbody>
+      <tr><td>Root: 1 × (L1 + L2 + L3)</td><td>229,888</td></tr>
+      <tr><td>Part: 6 × L4</td><td>394,752</td></tr>
+      <tr><td>Anchor: 300 × L5</td><td>2,313,000</td></tr>
+      <tr><td><strong>总计</strong></td><td><strong>约 2.94M</strong></td></tr>
+    </tbody>
+  </table>
+  <p>相对 baseline 约减少 96.8% MLP 权重。FP32 约 11.8 MB，FP16 约 5.9 MB，INT8 约 2.9 MB。</p>
+
+  <h3>6.3 渲染命令</h3>
+  <pre><code>python experiments/representative_mlp/test_representative.py \
+  --config experiments/representative_mlp/config_representative_aggressive.yaml \
+  --model_dir ./exp_baseline \
+  --out_dir ./render_representative_aggressive \
+  --data_dir ../avatarrex_lbn1 \
+  --share_mode aggressive</code></pre>
+
+  <h2>七、需要实现的核心推理函数</h2>
+  <p>新增 <code>representative_inference.py</code>，不要改原 <code>scene/mlp.py</code>。核心函数接收原版 <code>encoder_feat_params</code>、pose、part 标签和代表索引，返回替换后的 <code>[300, 30]</code> coefficients。</p>
+  <pre><code>def representative_vmap_mlp(params, pose, anchor_part_id, global_rep_id, part_rep_ids, share_mode):
+    # share_mode: baseline / medium / aggressive
+    # 返回 [300, 30] MLP coefficients
+    pass</code></pre>
+
+  <h2>八、量化比较</h2>
+  <h3>8.1 参数存储</h3>
+  <pre><code>method,param_count,fp32_mb,fp16_mb,int8_mb,param_reduction_percent</code></pre>
+  <h3>8.2 渲染质量</h3>
+  <pre><code>render_baseline/result                    vs render_baseline/gt
+render_representative_medium/result      vs render_representative_medium/gt
+render_representative_aggressive/result  vs render_representative_aggressive/gt</code></pre>
+  <pre><code>method,psnr,ssim,lpips,fid,fps</code></pre>
+  <h3>8.3 额外统计 coefficient 误差</h3>
+  <pre><code>Coefficient MSE:
+representative_output[300,30] vs baseline_output[300,30]</code></pre>
+
+  <h2>九、最终汇总表</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>方法</th><th>MLP 参数量</th><th>FP32 MB</th><th>FP16 MB</th><th>INT8 MB</th><th>参数减少</th><th>Coeff MSE</th><th>PSNR</th><th>SSIM</th><th>LPIPS</th><th>FID</th><th>FPS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Baseline</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>0%</td><td>0</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td></tr>
+      <tr><td>代表 MLP 适中方案</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td></tr>
+      <tr><td>代表 MLP 激进方案</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td><td>实测</td></tr>
+    </tbody>
+  </table>
+
+  <h2>十、实验注意事项</h2>
+  <ul>
+    <li>不运行训练脚本，不改训练过程。</li>
+    <li>Baseline、适中方案、激进方案必须加载同一个原版 checkpoint。</li>
+    <li>语义标签和代表 MLP 索引可以离线计算，并固定保存。</li>
+    <li>代表 MLP 替换可能导致 hidden feature 分布不匹配；这是本实验要真实测量的风险。</li>
+    <li>不要用预估质量指标替代真实渲染指标。</li>
+  </ul>
+
+  <div class="ok">
+    本方案更贴合硬件制作中的“推理侧参数缓存复用”问题：它不改变训练产物，只测量用代表 MLP 做共享层替换后，硬件需要缓存的 MLP 权重能减少多少，以及画质实际掉多少。
+  </div>
+</main>
+</body>
+</html>

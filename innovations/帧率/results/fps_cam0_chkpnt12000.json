@@ -1,0 +1,39 @@
+{
+  "ckpt_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\mmlphuman-master\\_full_avrex_lbn1\\chkpnt12000.pth",
+  "data_dir": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\avatarrex_lbn1",
+  "cameras_json": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\mmlphuman-master\\_full_avrex_lbn1\\cameras.json",
+  "pose_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\avatarrex_lbn1\\smpl_params.npz",
+  "frames": 500,
+  "repeats": 3,
+  "warmup_frames": 8,
+  "image_width": 1500,
+  "image_height": 2048,
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.4.1+cu121",
+  "cuda_available": true,
+  "use_test_pca": false,
+  "camera_results": [
+    {
+      "cam_id": 0,
+      "frames": 500,
+      "warmup_frames": 8,
+      "repeats": 3,
+      "elapsed_ms_runs": [
+        2518.01708984375,
+        2322.1279296875,
+        2305.591064453125
+      ],
+      "fps_runs": [
+        198.56894618257988,
+        215.3197477226362,
+        216.86412985756326
+      ],
+      "fps_mean": 210.25094125425977,
+      "fps_stdev": 8.284444688118231,
+      "elapsed_ms_mean": 2381.9120279947915
+    }
+  ],
+  "fps_mean_over_cameras": 210.25094125425977,
+  "fps_min_over_cameras": 210.25094125425977,
+  "fps_max_over_cameras": 210.25094125425977
+}

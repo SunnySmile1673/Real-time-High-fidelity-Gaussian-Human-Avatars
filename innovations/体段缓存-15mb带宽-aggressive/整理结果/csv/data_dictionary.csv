@@ -1,0 +1,13 @@
+﻿file,description
+summary_primary.csv,Primary single-method summary exported by the experiment runner.
+summary_report_all_methods.csv,"Method-level comparison parsed from the experiment report: baseline, unscheduled cache, and 15 MB scheduled cache."
+summary_scheduler.csv,"Scheduler-only aggregate statistics, including queue length, latency, deadline, and stale-cache metrics."
+frame_detail.csv,"Main per-frame wide table joining render cache trace, PSNR/SSIM, and scheduler simulation fields."
+per_image_metrics.csv,Per-frame reconstruction quality metrics from rendered images.
+per_frame_bandwidth.csv,Per-frame render bandwidth/cache/scheduler event table from the actual render path.
+cache_trace.csv,Original render cache trace with per-body-part hit/miss states and distances.
+scheduler_trace.csv,"Scheduler simulation per-frame traffic, queue, and deadline trace."
+part_state_long.csv,Long-form cache hit table: one row per frame and body part.
+task_trace_render.csv,Actual render scheduler jobs/chunks with latency and deadline fields.
+task_trace_simulation.csv,Scheduler simulation tasks/chunks with latency and deadline fields.
+json_summary_flat.csv,Flattened JSON summaries and metadata for auditability.

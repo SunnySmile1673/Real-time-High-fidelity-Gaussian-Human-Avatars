@@ -1,0 +1,27 @@
+{
+  "staggered_medium_w8": {
+    "base_variant": "async_prefetch_medium",
+    "prefetch_window": 8,
+    "policy": "cold_start_prefill_plus_deadline_greedy_lowest_load"
+  },
+  "staggered_medium_w16": {
+    "base_variant": "async_prefetch_medium",
+    "prefetch_window": 16,
+    "policy": "cold_start_prefill_plus_deadline_greedy_lowest_load"
+  },
+  "staggered_medium_w24": {
+    "base_variant": "async_prefetch_medium",
+    "prefetch_window": 24,
+    "policy": "cold_start_prefill_plus_deadline_greedy_lowest_load"
+  },
+  "staggered_aggressive_w12": {
+    "base_variant": "async_prefetch_aggressive",
+    "prefetch_window": 12,
+    "policy": "cold_start_prefill_plus_deadline_greedy_lowest_load"
+  },
+  "staggered_aggressive_w16": {
+    "base_variant": "async_prefetch_aggressive",
+    "prefetch_window": 16,
+    "policy": "cold_start_prefill_plus_deadline_greedy_lowest_load"
+  }
+}
