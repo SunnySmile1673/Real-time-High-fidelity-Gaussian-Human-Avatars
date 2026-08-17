@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "method": "baseline",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/baseline",
+      "num_images": 80,
+      "psnr": 28.736702691222867,
+      "ssim": 0.9774848978065485,
+      "lpips": NaN
+    },
+    {
+      "method": "conservative",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/conservative",
+      "num_images": 80,
+      "psnr": 28.73555054224854,
+      "ssim": 0.9774830278509021,
+      "lpips": NaN
+    },
+    {
+      "method": "medium",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/medium",
+      "num_images": 80,
+      "psnr": 28.705772536830818,
+      "ssim": 0.9774102964688349,
+      "lpips": NaN
+    },
+    {
+      "method": "aggressive",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/aggressive",
+      "num_images": 80,
+      "psnr": 27.125227709045863,
+      "ssim": 0.9520662097922156,
+      "lpips": NaN
+    }
+  ]
+}

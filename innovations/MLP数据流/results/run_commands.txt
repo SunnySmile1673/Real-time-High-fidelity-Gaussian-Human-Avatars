@@ -1,0 +1,2 @@
+/root/miniconda3/envs/mmlphuman/bin/python /root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment/代码/run_white_jacket_vectorized_dataflow.py
+/root/miniconda3/envs/mmlphuman/bin/python /root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment/代码/finalize_white_jacket_manifest.py /root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment

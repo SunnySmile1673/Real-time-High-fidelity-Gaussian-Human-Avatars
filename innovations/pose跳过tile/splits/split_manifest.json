@@ -1,0 +1,2922 @@
+{
+  "splits": [
+    {
+      "name": "train_fit_sanity",
+      "start": 0,
+      "end": 79,
+      "cameras": [
+        0
+      ],
+      "purpose": "sanity only, not a final conclusion"
+    },
+    {
+      "name": "validation",
+      "start": 900,
+      "end": 979,
+      "cameras": [
+        0
+      ],
+      "purpose": "model selection only"
+    },
+    {
+      "name": "main_test",
+      "start": 1680,
+      "end": 1759,
+      "cameras": [
+        0
+      ],
+      "purpose": "final core result"
+    },
+    {
+      "name": "stress_motion",
+      "start": 2320,
+      "end": 2399,
+      "cameras": [
+        0
+      ],
+      "purpose": "held-out later motion stress test"
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "subject02:0:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 0,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000000.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000000.jpg"
+    },
+    {
+      "sample_id": "subject02:1:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 1,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000001.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000001.jpg"
+    },
+    {
+      "sample_id": "subject02:2:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 2,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000002.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000002.jpg"
+    },
+    {
+      "sample_id": "subject02:3:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 3,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000003.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000003.jpg"
+    },
+    {
+      "sample_id": "subject02:4:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 4,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000004.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000004.jpg"
+    },
+    {
+      "sample_id": "subject02:5:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 5,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000005.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000005.jpg"
+    },
+    {
+      "sample_id": "subject02:6:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 6,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000006.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000006.jpg"
+    },
+    {
+      "sample_id": "subject02:7:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 7,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000007.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000007.jpg"
+    },
+    {
+      "sample_id": "subject02:8:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 8,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000008.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000008.jpg"
+    },
+    {
+      "sample_id": "subject02:9:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 9,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000009.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000009.jpg"
+    },
+    {
+      "sample_id": "subject02:10:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 10,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000010.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000010.jpg"
+    },
+    {
+      "sample_id": "subject02:11:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 11,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000011.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000011.jpg"
+    },
+    {
+      "sample_id": "subject02:12:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 12,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000012.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000012.jpg"
+    },
+    {
+      "sample_id": "subject02:13:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 13,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000013.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000013.jpg"
+    },
+    {
+      "sample_id": "subject02:14:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 14,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000014.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000014.jpg"
+    },
+    {
+      "sample_id": "subject02:15:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 15,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000015.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000015.jpg"
+    },
+    {
+      "sample_id": "subject02:16:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 16,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000016.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000016.jpg"
+    },
+    {
+      "sample_id": "subject02:17:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 17,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000017.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000017.jpg"
+    },
+    {
+      "sample_id": "subject02:18:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 18,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000018.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000018.jpg"
+    },
+    {
+      "sample_id": "subject02:19:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 19,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000019.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000019.jpg"
+    },
+    {
+      "sample_id": "subject02:20:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 20,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000020.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000020.jpg"
+    },
+    {
+      "sample_id": "subject02:21:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 21,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000021.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000021.jpg"
+    },
+    {
+      "sample_id": "subject02:22:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 22,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000022.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000022.jpg"
+    },
+    {
+      "sample_id": "subject02:23:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 23,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000023.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000023.jpg"
+    },
+    {
+      "sample_id": "subject02:24:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 24,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000024.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000024.jpg"
+    },
+    {
+      "sample_id": "subject02:25:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 25,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000025.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000025.jpg"
+    },
+    {
+      "sample_id": "subject02:26:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 26,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000026.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000026.jpg"
+    },
+    {
+      "sample_id": "subject02:27:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 27,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000027.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000027.jpg"
+    },
+    {
+      "sample_id": "subject02:28:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 28,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000028.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000028.jpg"
+    },
+    {
+      "sample_id": "subject02:29:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 29,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000029.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000029.jpg"
+    },
+    {
+      "sample_id": "subject02:30:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 30,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000030.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000030.jpg"
+    },
+    {
+      "sample_id": "subject02:31:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 31,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000031.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000031.jpg"
+    },
+    {
+      "sample_id": "subject02:32:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 32,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000032.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000032.jpg"
+    },
+    {
+      "sample_id": "subject02:33:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 33,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000033.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000033.jpg"
+    },
+    {
+      "sample_id": "subject02:34:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 34,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000034.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000034.jpg"
+    },
+    {
+      "sample_id": "subject02:35:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 35,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000035.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000035.jpg"
+    },
+    {
+      "sample_id": "subject02:36:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 36,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000036.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000036.jpg"
+    },
+    {
+      "sample_id": "subject02:37:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 37,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000037.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000037.jpg"
+    },
+    {
+      "sample_id": "subject02:38:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 38,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000038.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000038.jpg"
+    },
+    {
+      "sample_id": "subject02:39:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 39,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000039.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000039.jpg"
+    },
+    {
+      "sample_id": "subject02:40:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 40,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000040.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000040.jpg"
+    },
+    {
+      "sample_id": "subject02:41:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 41,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000041.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000041.jpg"
+    },
+    {
+      "sample_id": "subject02:42:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 42,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000042.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000042.jpg"
+    },
+    {
+      "sample_id": "subject02:43:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 43,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000043.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000043.jpg"
+    },
+    {
+      "sample_id": "subject02:44:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 44,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000044.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000044.jpg"
+    },
+    {
+      "sample_id": "subject02:45:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 45,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000045.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000045.jpg"
+    },
+    {
+      "sample_id": "subject02:46:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 46,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000046.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000046.jpg"
+    },
+    {
+      "sample_id": "subject02:47:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 47,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000047.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000047.jpg"
+    },
+    {
+      "sample_id": "subject02:48:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 48,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000048.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000048.jpg"
+    },
+    {
+      "sample_id": "subject02:49:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 49,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000049.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000049.jpg"
+    },
+    {
+      "sample_id": "subject02:50:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 50,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000050.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000050.jpg"
+    },
+    {
+      "sample_id": "subject02:51:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 51,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000051.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000051.jpg"
+    },
+    {
+      "sample_id": "subject02:52:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 52,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000052.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000052.jpg"
+    },
+    {
+      "sample_id": "subject02:53:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 53,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000053.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000053.jpg"
+    },
+    {
+      "sample_id": "subject02:54:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 54,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000054.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000054.jpg"
+    },
+    {
+      "sample_id": "subject02:55:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 55,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000055.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000055.jpg"
+    },
+    {
+      "sample_id": "subject02:56:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 56,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000056.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000056.jpg"
+    },
+    {
+      "sample_id": "subject02:57:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 57,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000057.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000057.jpg"
+    },
+    {
+      "sample_id": "subject02:58:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 58,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000058.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000058.jpg"
+    },
+    {
+      "sample_id": "subject02:59:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 59,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000059.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000059.jpg"
+    },
+    {
+      "sample_id": "subject02:60:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 60,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000060.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000060.jpg"
+    },
+    {
+      "sample_id": "subject02:61:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 61,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000061.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000061.jpg"
+    },
+    {
+      "sample_id": "subject02:62:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 62,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000062.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000062.jpg"
+    },
+    {
+      "sample_id": "subject02:63:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 63,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000063.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000063.jpg"
+    },
+    {
+      "sample_id": "subject02:64:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 64,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000064.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000064.jpg"
+    },
+    {
+      "sample_id": "subject02:65:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 65,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000065.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000065.jpg"
+    },
+    {
+      "sample_id": "subject02:66:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 66,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000066.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000066.jpg"
+    },
+    {
+      "sample_id": "subject02:67:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 67,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000067.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000067.jpg"
+    },
+    {
+      "sample_id": "subject02:68:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 68,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000068.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000068.jpg"
+    },
+    {
+      "sample_id": "subject02:69:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 69,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000069.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000069.jpg"
+    },
+    {
+      "sample_id": "subject02:70:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 70,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000070.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000070.jpg"
+    },
+    {
+      "sample_id": "subject02:71:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 71,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000071.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000071.jpg"
+    },
+    {
+      "sample_id": "subject02:72:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 72,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000072.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000072.jpg"
+    },
+    {
+      "sample_id": "subject02:73:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 73,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000073.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000073.jpg"
+    },
+    {
+      "sample_id": "subject02:74:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 74,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000074.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000074.jpg"
+    },
+    {
+      "sample_id": "subject02:75:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 75,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000075.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000075.jpg"
+    },
+    {
+      "sample_id": "subject02:76:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 76,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000076.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000076.jpg"
+    },
+    {
+      "sample_id": "subject02:77:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 77,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000077.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000077.jpg"
+    },
+    {
+      "sample_id": "subject02:78:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 78,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000078.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000078.jpg"
+    },
+    {
+      "sample_id": "subject02:79:0",
+      "subject": "subject02_white_jacket",
+      "split": "train_fit_sanity",
+      "frame_id": 79,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000079.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000079.jpg"
+    },
+    {
+      "sample_id": "subject02:900:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 900,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000900.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000900.jpg"
+    },
+    {
+      "sample_id": "subject02:901:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 901,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000901.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000901.jpg"
+    },
+    {
+      "sample_id": "subject02:902:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 902,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000902.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000902.jpg"
+    },
+    {
+      "sample_id": "subject02:903:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 903,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000903.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000903.jpg"
+    },
+    {
+      "sample_id": "subject02:904:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 904,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000904.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000904.jpg"
+    },
+    {
+      "sample_id": "subject02:905:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 905,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000905.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000905.jpg"
+    },
+    {
+      "sample_id": "subject02:906:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 906,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000906.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000906.jpg"
+    },
+    {
+      "sample_id": "subject02:907:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 907,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000907.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000907.jpg"
+    },
+    {
+      "sample_id": "subject02:908:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 908,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000908.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000908.jpg"
+    },
+    {
+      "sample_id": "subject02:909:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 909,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000909.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000909.jpg"
+    },
+    {
+      "sample_id": "subject02:910:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 910,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000910.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000910.jpg"
+    },
+    {
+      "sample_id": "subject02:911:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 911,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000911.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000911.jpg"
+    },
+    {
+      "sample_id": "subject02:912:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 912,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000912.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000912.jpg"
+    },
+    {
+      "sample_id": "subject02:913:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 913,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000913.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000913.jpg"
+    },
+    {
+      "sample_id": "subject02:914:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 914,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000914.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000914.jpg"
+    },
+    {
+      "sample_id": "subject02:915:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 915,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000915.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000915.jpg"
+    },
+    {
+      "sample_id": "subject02:916:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 916,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000916.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000916.jpg"
+    },
+    {
+      "sample_id": "subject02:917:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 917,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000917.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000917.jpg"
+    },
+    {
+      "sample_id": "subject02:918:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 918,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000918.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000918.jpg"
+    },
+    {
+      "sample_id": "subject02:919:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 919,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000919.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000919.jpg"
+    },
+    {
+      "sample_id": "subject02:920:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 920,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000920.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000920.jpg"
+    },
+    {
+      "sample_id": "subject02:921:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 921,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000921.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000921.jpg"
+    },
+    {
+      "sample_id": "subject02:922:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 922,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000922.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000922.jpg"
+    },
+    {
+      "sample_id": "subject02:923:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 923,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000923.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000923.jpg"
+    },
+    {
+      "sample_id": "subject02:924:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 924,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000924.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000924.jpg"
+    },
+    {
+      "sample_id": "subject02:925:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 925,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000925.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000925.jpg"
+    },
+    {
+      "sample_id": "subject02:926:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 926,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000926.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000926.jpg"
+    },
+    {
+      "sample_id": "subject02:927:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 927,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000927.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000927.jpg"
+    },
+    {
+      "sample_id": "subject02:928:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 928,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000928.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000928.jpg"
+    },
+    {
+      "sample_id": "subject02:929:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 929,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000929.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000929.jpg"
+    },
+    {
+      "sample_id": "subject02:930:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 930,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000930.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000930.jpg"
+    },
+    {
+      "sample_id": "subject02:931:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 931,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000931.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000931.jpg"
+    },
+    {
+      "sample_id": "subject02:932:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 932,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000932.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000932.jpg"
+    },
+    {
+      "sample_id": "subject02:933:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 933,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000933.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000933.jpg"
+    },
+    {
+      "sample_id": "subject02:934:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 934,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000934.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000934.jpg"
+    },
+    {
+      "sample_id": "subject02:935:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 935,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000935.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000935.jpg"
+    },
+    {
+      "sample_id": "subject02:936:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 936,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000936.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000936.jpg"
+    },
+    {
+      "sample_id": "subject02:937:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 937,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000937.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000937.jpg"
+    },
+    {
+      "sample_id": "subject02:938:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 938,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000938.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000938.jpg"
+    },
+    {
+      "sample_id": "subject02:939:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 939,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000939.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000939.jpg"
+    },
+    {
+      "sample_id": "subject02:940:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 940,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000940.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000940.jpg"
+    },
+    {
+      "sample_id": "subject02:941:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 941,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000941.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000941.jpg"
+    },
+    {
+      "sample_id": "subject02:942:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 942,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000942.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000942.jpg"
+    },
+    {
+      "sample_id": "subject02:943:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 943,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000943.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000943.jpg"
+    },
+    {
+      "sample_id": "subject02:944:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 944,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000944.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000944.jpg"
+    },
+    {
+      "sample_id": "subject02:945:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 945,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000945.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000945.jpg"
+    },
+    {
+      "sample_id": "subject02:946:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 946,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000946.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000946.jpg"
+    },
+    {
+      "sample_id": "subject02:947:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 947,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000947.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000947.jpg"
+    },
+    {
+      "sample_id": "subject02:948:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 948,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000948.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000948.jpg"
+    },
+    {
+      "sample_id": "subject02:949:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 949,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000949.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000949.jpg"
+    },
+    {
+      "sample_id": "subject02:950:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 950,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000950.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000950.jpg"
+    },
+    {
+      "sample_id": "subject02:951:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 951,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000951.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000951.jpg"
+    },
+    {
+      "sample_id": "subject02:952:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 952,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000952.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000952.jpg"
+    },
+    {
+      "sample_id": "subject02:953:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 953,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000953.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000953.jpg"
+    },
+    {
+      "sample_id": "subject02:954:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 954,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000954.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000954.jpg"
+    },
+    {
+      "sample_id": "subject02:955:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 955,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000955.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000955.jpg"
+    },
+    {
+      "sample_id": "subject02:956:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 956,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000956.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000956.jpg"
+    },
+    {
+      "sample_id": "subject02:957:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 957,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000957.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000957.jpg"
+    },
+    {
+      "sample_id": "subject02:958:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 958,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000958.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000958.jpg"
+    },
+    {
+      "sample_id": "subject02:959:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 959,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000959.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000959.jpg"
+    },
+    {
+      "sample_id": "subject02:960:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 960,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000960.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000960.jpg"
+    },
+    {
+      "sample_id": "subject02:961:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 961,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000961.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000961.jpg"
+    },
+    {
+      "sample_id": "subject02:962:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 962,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000962.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000962.jpg"
+    },
+    {
+      "sample_id": "subject02:963:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 963,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000963.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000963.jpg"
+    },
+    {
+      "sample_id": "subject02:964:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 964,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000964.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000964.jpg"
+    },
+    {
+      "sample_id": "subject02:965:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 965,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000965.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000965.jpg"
+    },
+    {
+      "sample_id": "subject02:966:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 966,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000966.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000966.jpg"
+    },
+    {
+      "sample_id": "subject02:967:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 967,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000967.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000967.jpg"
+    },
+    {
+      "sample_id": "subject02:968:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 968,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000968.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000968.jpg"
+    },
+    {
+      "sample_id": "subject02:969:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 969,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000969.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000969.jpg"
+    },
+    {
+      "sample_id": "subject02:970:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 970,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000970.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000970.jpg"
+    },
+    {
+      "sample_id": "subject02:971:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 971,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000971.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000971.jpg"
+    },
+    {
+      "sample_id": "subject02:972:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 972,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000972.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000972.jpg"
+    },
+    {
+      "sample_id": "subject02:973:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 973,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000973.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000973.jpg"
+    },
+    {
+      "sample_id": "subject02:974:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 974,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000974.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000974.jpg"
+    },
+    {
+      "sample_id": "subject02:975:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 975,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000975.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000975.jpg"
+    },
+    {
+      "sample_id": "subject02:976:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 976,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000976.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000976.jpg"
+    },
+    {
+      "sample_id": "subject02:977:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 977,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000977.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000977.jpg"
+    },
+    {
+      "sample_id": "subject02:978:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 978,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000978.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000978.jpg"
+    },
+    {
+      "sample_id": "subject02:979:0",
+      "subject": "subject02_white_jacket",
+      "split": "validation",
+      "frame_id": 979,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00000979.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00000979.jpg"
+    },
+    {
+      "sample_id": "subject02:1680:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1680,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001680.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001680.jpg"
+    },
+    {
+      "sample_id": "subject02:1681:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1681,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001681.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001681.jpg"
+    },
+    {
+      "sample_id": "subject02:1682:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1682,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001682.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001682.jpg"
+    },
+    {
+      "sample_id": "subject02:1683:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1683,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001683.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001683.jpg"
+    },
+    {
+      "sample_id": "subject02:1684:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1684,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001684.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001684.jpg"
+    },
+    {
+      "sample_id": "subject02:1685:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1685,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001685.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001685.jpg"
+    },
+    {
+      "sample_id": "subject02:1686:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1686,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001686.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001686.jpg"
+    },
+    {
+      "sample_id": "subject02:1687:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1687,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001687.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001687.jpg"
+    },
+    {
+      "sample_id": "subject02:1688:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1688,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001688.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001688.jpg"
+    },
+    {
+      "sample_id": "subject02:1689:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1689,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001689.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001689.jpg"
+    },
+    {
+      "sample_id": "subject02:1690:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1690,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001690.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001690.jpg"
+    },
+    {
+      "sample_id": "subject02:1691:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1691,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001691.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001691.jpg"
+    },
+    {
+      "sample_id": "subject02:1692:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1692,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001692.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001692.jpg"
+    },
+    {
+      "sample_id": "subject02:1693:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1693,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001693.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001693.jpg"
+    },
+    {
+      "sample_id": "subject02:1694:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1694,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001694.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001694.jpg"
+    },
+    {
+      "sample_id": "subject02:1695:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1695,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001695.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001695.jpg"
+    },
+    {
+      "sample_id": "subject02:1696:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1696,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001696.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001696.jpg"
+    },
+    {
+      "sample_id": "subject02:1697:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1697,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001697.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001697.jpg"
+    },
+    {
+      "sample_id": "subject02:1698:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1698,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001698.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001698.jpg"
+    },
+    {
+      "sample_id": "subject02:1699:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1699,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001699.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001699.jpg"
+    },
+    {
+      "sample_id": "subject02:1700:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1700,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001700.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001700.jpg"
+    },
+    {
+      "sample_id": "subject02:1701:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1701,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001701.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001701.jpg"
+    },
+    {
+      "sample_id": "subject02:1702:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1702,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001702.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001702.jpg"
+    },
+    {
+      "sample_id": "subject02:1703:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1703,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001703.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001703.jpg"
+    },
+    {
+      "sample_id": "subject02:1704:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1704,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001704.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001704.jpg"
+    },
+    {
+      "sample_id": "subject02:1705:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1705,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001705.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001705.jpg"
+    },
+    {
+      "sample_id": "subject02:1706:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1706,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001706.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001706.jpg"
+    },
+    {
+      "sample_id": "subject02:1707:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1707,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001707.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001707.jpg"
+    },
+    {
+      "sample_id": "subject02:1708:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1708,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001708.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001708.jpg"
+    },
+    {
+      "sample_id": "subject02:1709:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1709,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001709.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001709.jpg"
+    },
+    {
+      "sample_id": "subject02:1710:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1710,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001710.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001710.jpg"
+    },
+    {
+      "sample_id": "subject02:1711:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1711,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001711.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001711.jpg"
+    },
+    {
+      "sample_id": "subject02:1712:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1712,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001712.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001712.jpg"
+    },
+    {
+      "sample_id": "subject02:1713:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1713,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001713.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001713.jpg"
+    },
+    {
+      "sample_id": "subject02:1714:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1714,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001714.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001714.jpg"
+    },
+    {
+      "sample_id": "subject02:1715:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1715,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001715.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001715.jpg"
+    },
+    {
+      "sample_id": "subject02:1716:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1716,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001716.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001716.jpg"
+    },
+    {
+      "sample_id": "subject02:1717:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1717,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001717.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001717.jpg"
+    },
+    {
+      "sample_id": "subject02:1718:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1718,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001718.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001718.jpg"
+    },
+    {
+      "sample_id": "subject02:1719:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1719,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001719.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001719.jpg"
+    },
+    {
+      "sample_id": "subject02:1720:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1720,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001720.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001720.jpg"
+    },
+    {
+      "sample_id": "subject02:1721:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1721,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001721.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001721.jpg"
+    },
+    {
+      "sample_id": "subject02:1722:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1722,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001722.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001722.jpg"
+    },
+    {
+      "sample_id": "subject02:1723:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1723,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001723.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001723.jpg"
+    },
+    {
+      "sample_id": "subject02:1724:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1724,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001724.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001724.jpg"
+    },
+    {
+      "sample_id": "subject02:1725:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1725,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001725.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001725.jpg"
+    },
+    {
+      "sample_id": "subject02:1726:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1726,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001726.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001726.jpg"
+    },
+    {
+      "sample_id": "subject02:1727:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1727,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001727.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001727.jpg"
+    },
+    {
+      "sample_id": "subject02:1728:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1728,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001728.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001728.jpg"
+    },
+    {
+      "sample_id": "subject02:1729:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1729,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001729.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001729.jpg"
+    },
+    {
+      "sample_id": "subject02:1730:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1730,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001730.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001730.jpg"
+    },
+    {
+      "sample_id": "subject02:1731:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1731,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001731.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001731.jpg"
+    },
+    {
+      "sample_id": "subject02:1732:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1732,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001732.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001732.jpg"
+    },
+    {
+      "sample_id": "subject02:1733:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1733,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001733.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001733.jpg"
+    },
+    {
+      "sample_id": "subject02:1734:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1734,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001734.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001734.jpg"
+    },
+    {
+      "sample_id": "subject02:1735:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1735,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001735.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001735.jpg"
+    },
+    {
+      "sample_id": "subject02:1736:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1736,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001736.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001736.jpg"
+    },
+    {
+      "sample_id": "subject02:1737:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1737,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001737.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001737.jpg"
+    },
+    {
+      "sample_id": "subject02:1738:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1738,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001738.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001738.jpg"
+    },
+    {
+      "sample_id": "subject02:1739:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1739,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001739.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001739.jpg"
+    },
+    {
+      "sample_id": "subject02:1740:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1740,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001740.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001740.jpg"
+    },
+    {
+      "sample_id": "subject02:1741:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1741,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001741.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001741.jpg"
+    },
+    {
+      "sample_id": "subject02:1742:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1742,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001742.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001742.jpg"
+    },
+    {
+      "sample_id": "subject02:1743:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1743,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001743.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001743.jpg"
+    },
+    {
+      "sample_id": "subject02:1744:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1744,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001744.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001744.jpg"
+    },
+    {
+      "sample_id": "subject02:1745:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1745,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001745.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001745.jpg"
+    },
+    {
+      "sample_id": "subject02:1746:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1746,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001746.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001746.jpg"
+    },
+    {
+      "sample_id": "subject02:1747:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1747,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001747.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001747.jpg"
+    },
+    {
+      "sample_id": "subject02:1748:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1748,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001748.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001748.jpg"
+    },
+    {
+      "sample_id": "subject02:1749:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1749,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001749.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001749.jpg"
+    },
+    {
+      "sample_id": "subject02:1750:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1750,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001750.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001750.jpg"
+    },
+    {
+      "sample_id": "subject02:1751:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1751,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001751.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001751.jpg"
+    },
+    {
+      "sample_id": "subject02:1752:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1752,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001752.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001752.jpg"
+    },
+    {
+      "sample_id": "subject02:1753:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1753,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001753.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001753.jpg"
+    },
+    {
+      "sample_id": "subject02:1754:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1754,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001754.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001754.jpg"
+    },
+    {
+      "sample_id": "subject02:1755:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1755,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001755.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001755.jpg"
+    },
+    {
+      "sample_id": "subject02:1756:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1756,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001756.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001756.jpg"
+    },
+    {
+      "sample_id": "subject02:1757:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1757,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001757.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001757.jpg"
+    },
+    {
+      "sample_id": "subject02:1758:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1758,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001758.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001758.jpg"
+    },
+    {
+      "sample_id": "subject02:1759:0",
+      "subject": "subject02_white_jacket",
+      "split": "main_test",
+      "frame_id": 1759,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00001759.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00001759.jpg"
+    },
+    {
+      "sample_id": "subject02:2320:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2320,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002320.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002320.jpg"
+    },
+    {
+      "sample_id": "subject02:2321:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2321,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002321.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002321.jpg"
+    },
+    {
+      "sample_id": "subject02:2322:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2322,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002322.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002322.jpg"
+    },
+    {
+      "sample_id": "subject02:2323:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2323,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002323.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002323.jpg"
+    },
+    {
+      "sample_id": "subject02:2324:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2324,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002324.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002324.jpg"
+    },
+    {
+      "sample_id": "subject02:2325:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2325,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002325.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002325.jpg"
+    },
+    {
+      "sample_id": "subject02:2326:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2326,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002326.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002326.jpg"
+    },
+    {
+      "sample_id": "subject02:2327:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2327,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002327.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002327.jpg"
+    },
+    {
+      "sample_id": "subject02:2328:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2328,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002328.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002328.jpg"
+    },
+    {
+      "sample_id": "subject02:2329:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2329,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002329.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002329.jpg"
+    },
+    {
+      "sample_id": "subject02:2330:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2330,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002330.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002330.jpg"
+    },
+    {
+      "sample_id": "subject02:2331:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2331,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002331.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002331.jpg"
+    },
+    {
+      "sample_id": "subject02:2332:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2332,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002332.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002332.jpg"
+    },
+    {
+      "sample_id": "subject02:2333:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2333,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002333.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002333.jpg"
+    },
+    {
+      "sample_id": "subject02:2334:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2334,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002334.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002334.jpg"
+    },
+    {
+      "sample_id": "subject02:2335:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2335,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002335.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002335.jpg"
+    },
+    {
+      "sample_id": "subject02:2336:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2336,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002336.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002336.jpg"
+    },
+    {
+      "sample_id": "subject02:2337:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2337,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002337.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002337.jpg"
+    },
+    {
+      "sample_id": "subject02:2338:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2338,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002338.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002338.jpg"
+    },
+    {
+      "sample_id": "subject02:2339:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2339,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002339.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002339.jpg"
+    },
+    {
+      "sample_id": "subject02:2340:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2340,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002340.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002340.jpg"
+    },
+    {
+      "sample_id": "subject02:2341:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2341,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002341.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002341.jpg"
+    },
+    {
+      "sample_id": "subject02:2342:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2342,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002342.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002342.jpg"
+    },
+    {
+      "sample_id": "subject02:2343:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2343,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002343.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002343.jpg"
+    },
+    {
+      "sample_id": "subject02:2344:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2344,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002344.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002344.jpg"
+    },
+    {
+      "sample_id": "subject02:2345:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2345,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002345.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002345.jpg"
+    },
+    {
+      "sample_id": "subject02:2346:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2346,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002346.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002346.jpg"
+    },
+    {
+      "sample_id": "subject02:2347:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2347,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002347.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002347.jpg"
+    },
+    {
+      "sample_id": "subject02:2348:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2348,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002348.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002348.jpg"
+    },
+    {
+      "sample_id": "subject02:2349:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2349,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002349.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002349.jpg"
+    },
+    {
+      "sample_id": "subject02:2350:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2350,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002350.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002350.jpg"
+    },
+    {
+      "sample_id": "subject02:2351:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2351,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002351.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002351.jpg"
+    },
+    {
+      "sample_id": "subject02:2352:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2352,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002352.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002352.jpg"
+    },
+    {
+      "sample_id": "subject02:2353:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2353,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002353.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002353.jpg"
+    },
+    {
+      "sample_id": "subject02:2354:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2354,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002354.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002354.jpg"
+    },
+    {
+      "sample_id": "subject02:2355:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2355,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002355.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002355.jpg"
+    },
+    {
+      "sample_id": "subject02:2356:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2356,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002356.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002356.jpg"
+    },
+    {
+      "sample_id": "subject02:2357:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2357,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002357.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002357.jpg"
+    },
+    {
+      "sample_id": "subject02:2358:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2358,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002358.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002358.jpg"
+    },
+    {
+      "sample_id": "subject02:2359:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2359,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002359.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002359.jpg"
+    },
+    {
+      "sample_id": "subject02:2360:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2360,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002360.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002360.jpg"
+    },
+    {
+      "sample_id": "subject02:2361:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2361,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002361.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002361.jpg"
+    },
+    {
+      "sample_id": "subject02:2362:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2362,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002362.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002362.jpg"
+    },
+    {
+      "sample_id": "subject02:2363:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2363,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002363.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002363.jpg"
+    },
+    {
+      "sample_id": "subject02:2364:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2364,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002364.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002364.jpg"
+    },
+    {
+      "sample_id": "subject02:2365:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2365,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002365.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002365.jpg"
+    },
+    {
+      "sample_id": "subject02:2366:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2366,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002366.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002366.jpg"
+    },
+    {
+      "sample_id": "subject02:2367:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2367,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002367.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002367.jpg"
+    },
+    {
+      "sample_id": "subject02:2368:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2368,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002368.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002368.jpg"
+    },
+    {
+      "sample_id": "subject02:2369:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2369,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002369.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002369.jpg"
+    },
+    {
+      "sample_id": "subject02:2370:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2370,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002370.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002370.jpg"
+    },
+    {
+      "sample_id": "subject02:2371:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2371,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002371.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002371.jpg"
+    },
+    {
+      "sample_id": "subject02:2372:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2372,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002372.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002372.jpg"
+    },
+    {
+      "sample_id": "subject02:2373:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2373,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002373.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002373.jpg"
+    },
+    {
+      "sample_id": "subject02:2374:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2374,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002374.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002374.jpg"
+    },
+    {
+      "sample_id": "subject02:2375:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2375,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002375.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002375.jpg"
+    },
+    {
+      "sample_id": "subject02:2376:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2376,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002376.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002376.jpg"
+    },
+    {
+      "sample_id": "subject02:2377:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2377,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002377.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002377.jpg"
+    },
+    {
+      "sample_id": "subject02:2378:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2378,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002378.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002378.jpg"
+    },
+    {
+      "sample_id": "subject02:2379:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2379,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002379.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002379.jpg"
+    },
+    {
+      "sample_id": "subject02:2380:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2380,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002380.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002380.jpg"
+    },
+    {
+      "sample_id": "subject02:2381:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2381,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002381.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002381.jpg"
+    },
+    {
+      "sample_id": "subject02:2382:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2382,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002382.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002382.jpg"
+    },
+    {
+      "sample_id": "subject02:2383:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2383,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002383.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002383.jpg"
+    },
+    {
+      "sample_id": "subject02:2384:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2384,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002384.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002384.jpg"
+    },
+    {
+      "sample_id": "subject02:2385:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2385,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002385.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002385.jpg"
+    },
+    {
+      "sample_id": "subject02:2386:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2386,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002386.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002386.jpg"
+    },
+    {
+      "sample_id": "subject02:2387:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2387,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002387.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002387.jpg"
+    },
+    {
+      "sample_id": "subject02:2388:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2388,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002388.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002388.jpg"
+    },
+    {
+      "sample_id": "subject02:2389:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2389,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002389.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002389.jpg"
+    },
+    {
+      "sample_id": "subject02:2390:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2390,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002390.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002390.jpg"
+    },
+    {
+      "sample_id": "subject02:2391:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2391,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002391.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002391.jpg"
+    },
+    {
+      "sample_id": "subject02:2392:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2392,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002392.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002392.jpg"
+    },
+    {
+      "sample_id": "subject02:2393:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2393,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002393.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002393.jpg"
+    },
+    {
+      "sample_id": "subject02:2394:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2394,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002394.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002394.jpg"
+    },
+    {
+      "sample_id": "subject02:2395:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2395,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002395.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002395.jpg"
+    },
+    {
+      "sample_id": "subject02:2396:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2396,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002396.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002396.jpg"
+    },
+    {
+      "sample_id": "subject02:2397:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2397,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002397.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002397.jpg"
+    },
+    {
+      "sample_id": "subject02:2398:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2398,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002398.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002398.jpg"
+    },
+    {
+      "sample_id": "subject02:2399:0",
+      "subject": "subject02_white_jacket",
+      "split": "stress_motion",
+      "frame_id": 2399,
+      "cam_id": 0,
+      "image_path": "/root/autodl-tmp/dataset/subject02/subject02/images/cam00/00002399.jpg",
+      "mask_path": "/root/autodl-tmp/dataset/subject02/subject02/masks/cam00/00002399.jpg"
+    }
+  ]
+}

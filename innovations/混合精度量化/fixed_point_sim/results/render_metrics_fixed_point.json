@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "method": "baseline",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_fixed_point_experiment/renders/baseline",
+      "num_images": 80,
+      "psnr": 28.736702691222867,
+      "ssim": 0.9774848978065485,
+      "lpips": NaN
+    },
+    {
+      "method": "conservative",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_fixed_point_experiment/renders/conservative",
+      "num_images": 80,
+      "psnr": 28.736820429664526,
+      "ssim": 0.9774744207263758,
+      "lpips": NaN
+    },
+    {
+      "method": "medium",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_fixed_point_experiment/renders/medium",
+      "num_images": 80,
+      "psnr": 28.704682379333953,
+      "ssim": 0.9773716741548946,
+      "lpips": NaN
+    },
+    {
+      "method": "aggressive",
+      "return_code": 0,
+      "render_dir": "/root/autodl-tmp/mmlphuman/mixed_precision_fixed_point_experiment/renders/aggressive",
+      "num_images": 80,
+      "psnr": 12.836986641441035,
+      "ssim": 0.9108254452853173,
+      "lpips": NaN
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿layer,blocks,slot_weights,real_weights,padding_weights,slot_utilization
+W1,19200,1228800,1228800,0,1.0
+W2,4800,307200,288000,19200,0.9375
+TOTAL,24000,1536000,1516800,19200,0.9875

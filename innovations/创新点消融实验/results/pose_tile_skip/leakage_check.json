@@ -1,0 +1,19 @@
+{
+  "sample_count": 320,
+  "split_counts": {
+    "train_fit_sanity": 80,
+    "validation": 80,
+    "main_test": 80,
+    "stress_motion": 80
+  },
+  "overlaps_first10": {
+    "main_test__stress_motion": [],
+    "main_test__train_fit_sanity": [],
+    "main_test__validation": [],
+    "stress_motion__train_fit_sanity": [],
+    "stress_motion__validation": [],
+    "train_fit_sanity__validation": []
+  },
+  "pass": true,
+  "note": "Only cam00 is available for this white-jacket checkpoint; held-out camera stress is not claimed."
+}

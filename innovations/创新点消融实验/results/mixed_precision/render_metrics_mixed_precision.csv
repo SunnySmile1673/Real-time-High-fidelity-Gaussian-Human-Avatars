@@ -1,0 +1,5 @@
+lpips,method,num_images,psnr,render_dir,return_code,ssim
+nan,baseline,80,28.736702691222867,/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/baseline,0,0.9774848978065485
+nan,conservative,80,28.73555054224854,/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/conservative,0,0.9774830278509021
+nan,medium,80,28.705772536830818,/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/medium,0,0.9774102964688349
+nan,aggressive,80,27.125227709045863,/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/renders/aggressive,0,0.9520662097922156

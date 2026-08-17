@@ -1,0 +1,442 @@
+\documentclass[11pt,a4paper]{ctexart}
+
+\usepackage[a4paper,margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{titlesec}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  urlcolor=blue!55!black,
+  citecolor=blue!55!black
+}
+
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.35em}
+\renewcommand{\arraystretch}{1.28}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\pagestyle{fancy}
+\setlength{\headheight}{14pt}
+\fancyhf{}
+\lhead{Pose-render 3D Gaussian Avatar Hardware Dataflow}
+\rhead{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  framerule=0.3pt,
+  rulecolor=\color{gray!35},
+  backgroundcolor=\color{gray!8},
+  columns=fullflexible,
+  keepspaces=true
+}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\vx}{\bm{x}}
+\newcommand{\vw}{\bm{w}}
+\newcommand{\vtheta}{\bm{\theta}}
+\newcommand{\vdelta}{\bm{\delta}}
+\newcommand{\matG}{\bm{G}}
+\newcommand{\matR}{\bm{R}}
+\newcommand{\matSigma}{\bm{\Sigma}}
+
+\title{\bfseries Pose-render 3D Gaussian Avatar\\硬件数据流与计算公式第一版}
+\author{面向推理硬件的数据流架构草案}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文档根据项目源码与码本实验结果，整理从 MLP 输出 15+15 维 basis 系数到最终 posed Gaussian 参数输出的主要计算公式和整体硬件数据流。本文只确定总输入、总输出、核心公式和第一版数据流架构，不定义具体总线、寄存器、握手协议和接口时序。
+\end{abstract}
+
+\section{设计边界}
+
+本文档面向推理硬件。输入一帧人体姿势后，硬件生成该帧所有 Gaussian 的渲染参数。根据源码与前期讨论，MLP 前端、KNN 权重预计算、码本压缩训练过程不在片上实时求解。片上重点处理从 MLP 输出系数到 posed Gaussian 参数输出的后端数据流。
+
+核心判断如下：
+\begin{itemize}[leftmargin=2em]
+  \item basis 求 delta 的主体是固定 $K=15$ 的加权乘加。
+  \item 采用码本创新点后，basis 表的片外带宽压力明显下降。
+  \item 后端更可能被 LBS 的矩阵混合和矩阵变换限制。
+  \item 第一版硬件适合采用可变 $K$ 的加权乘加阵列，在 $K=3$、$K=15$、$K=4$ 三种模式间切换。
+\end{itemize}
+
+\section{总输入与总输出}
+
+\begin{longtable}{L{0.16\linewidth}L{0.26\linewidth}L{0.49\linewidth}}
+\toprule
+类别 & 内容 & 说明 \\
+\midrule
+动态输入 & pose $\vtheta$ & 当前帧 SMPL/SMPL-X 姿势。源码中 \texttt{get\_joint\_features} 提取 21 个关节的 63 维姿势特征。 \\
+MLP 输出 & anchor feature $\bm{A}_j\in\R^{30}$ & 每个 anchor MLP 输出 30 维。前 15 维为 Gaussian 属性 basis 系数，后 15 维为控制点位移 basis 系数。 \\
+静态表 & anchor / CP / Gaussian KNN index 与 weight & 在 canonical 空间由 \texttt{knn\_points} 预计算。运行时可直接使用归一化权重，避免片上除法。 \\
+静态表 & Gaussian 初始参数 & $\vx^0_g$、scale、rotation、opacity、SH、\texttt{xyz\_offset} 等。 \\
+静态表 & basis 或 codebook + index & 原始 dense basis 可替换为分属性 codebook + index。 \\
+动态输入 & bone transforms $\matG_b$ & 由当前 pose 和骨架层级得到的骨骼变换矩阵，可由前级模块提供。 \\
+总输出 & posed Gaussian parameters & posed mean $\vx_g^{posed}$、covariance $\matSigma_g^{posed}$、opacity、SH/color 等，送入后续 Gaussian rasterizer。 \\
+\bottomrule
+\end{longtable}
+
+\section{符号约定}
+
+\begin{table}[h]
+\centering
+\caption{主要符号}
+\begin{tabular}{L{0.18\linewidth}L{0.70\linewidth}}
+\toprule
+符号 & 含义 \\
+\midrule
+$N$ & Gaussian 数量。硬件文档目标约 200K，码本实验 checkpoint 中约 20K。 \\
+$F$ & anchor 数量，文档中为 300。 \\
+$C$ & control point 数量，文档中为 10K。 \\
+$B$ & basis 数量，源码中 \texttt{num\_basis = num\_vt\_basis = 15}。 \\
+$K_a$ & anchor 插值邻居数，源码为 3。 \\
+$K_c$ & control point 到 Gaussian 插值邻居数，源码为 3。 \\
+$K_{lbs}$ & LBS 稀疏骨骼数，硬件建议取 4。源码原写法可为 dense weights。 \\
+$\bm{A}_j$ & 第 $j$ 个 anchor MLP 输出的 30 维向量。 \\
+$\bm{u}_j$ & $\bm{A}_j[0:15]$，Gaussian 属性 basis 系数。 \\
+$\bm{v}_j$ & $\bm{A}_j[15:30]$，控制点位移 basis 系数。 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{总体数据流架构}
+
+总体数据流可概括为：
+
+\begin{lstlisting}
+pose theta
+  -> Anchor MLP array
+  -> A_j[30] for each anchor
+  -> split: u_j[15] for Gaussian attributes,
+            v_j[15] for control-point displacement
+
+Path A: Gaussian attributes
+  u_j -> 3NN anchor-to-Gaussian interpolation -> w_g[15]
+      -> K=15 basis MAC -> delta scale/rot/opacity/SH
+      -> residual add -> canonical Gaussian attributes
+
+Path B: position displacement
+  v_j -> 3NN anchor-to-control-point interpolation -> w_c[15]
+      -> K=15 dxyz basis MAC -> control-point displacement
+      -> 3NN control-point-to-Gaussian interpolation -> Gaussian dxyz
+      -> residual add -> canonical Gaussian xyz
+
+Path C: LBS
+  canonical xyz/rotation/scale -> K=4 bone transform weighted mix
+      -> matrix-vector xyz transform
+      -> covariance construction and R * cov * R^T
+      -> posed Gaussian output
+\end{lstlisting}
+
+硬件主线建议采用同一类可变 $K$ 加权乘加阵列。$K=3$ 用于两类 3NN 插值，$K=15$ 用于 basis 混合，$K=4$ 用于稀疏 LBS 骨骼矩阵混合。
+
+\section{Anchor MLP 输出与系数拆分}
+
+源码中 MLP 结构为：
+\begin{equation}
+63 \rightarrow 512 \rightarrow 256 \rightarrow 256 \rightarrow 256 \rightarrow 30 .
+\end{equation}
+
+每个 anchor MLP 接收同一帧姿势特征，输出一个 30 维向量：
+\begin{equation}
+\bm{A}_j = \mathrm{MLP}_j(\vtheta_{\mathrm{feat}}), \qquad \bm{A}_j \in \R^{30}.
+\end{equation}
+
+然后拆成两段：
+\begin{align}
+\bm{u}_j &= \bm{A}_j[0:15], \qquad \bm{u}_j \in \R^{15}, \\
+\bm{v}_j &= \bm{A}_j[15:30], \qquad \bm{v}_j \in \R^{15}.
+\end{align}
+
+其中 $\bm{u}_j$ 控制 Gaussian 属性 basis，$\bm{v}_j$ 控制 control point 位移 basis。
+
+\section{3NN 系数插值公式}
+
+源码 \texttt{prepare\_interpolating\_weights} 中使用 canonical 坐标计算 KNN index 和距离反比归一化权重。因为 Gaussian 初始位置、anchor 坐标和 control point 坐标均为 canonical 静态坐标，所以这些 index 与 weight 可离线预计算。
+
+\subsection{Gaussian 属性系数插值}
+
+设 $\mathcal{N}_a(g)$ 为 Gaussian $g$ 的 3 个最近 anchor。归一化距离权重为 $\alpha_{gj}$，则：
+\begin{equation}
+\bm{w}^{attr}_g
+= \sum_{j\in\mathcal{N}_a(g)} \alpha_{gj}\bm{u}_j,
+\qquad
+\bm{w}^{attr}_g \in \R^{15}.
+\end{equation}
+
+其中：
+\begin{equation}
+\sum_{j\in\mathcal{N}_a(g)}\alpha_{gj}=1.
+\end{equation}
+
+\subsection{Control point 位移系数插值}
+
+设 $\mathcal{N}_a(c)$ 为 control point $c$ 的 3 个最近 anchor。归一化距离权重为 $\beta_{cj}$，则：
+\begin{equation}
+\bm{w}^{pos}_c
+= \sum_{j\in\mathcal{N}_a(c)} \beta_{cj}\bm{v}_j,
+\qquad
+\bm{w}^{pos}_c \in \R^{15}.
+\end{equation}
+
+其中：
+\begin{equation}
+\sum_{j\in\mathcal{N}_a(c)}\beta_{cj}=1.
+\end{equation}
+
+这两个步骤本质都是 $K=3$ 的 gather + weighted sum。
+
+\section{\texorpdfstring{$K=15$}{K=15} basis 求 delta 公式}
+
+对任意对象 $q$ 和任意属性 $p$，设 15 维系数为 $\bm{w}_q$，第 $k$ 个 basis 向量为 $\bm{B}_{p,q,k}$，输出维度为 $L_p$。则第 $l$ 维 delta 为：
+\begin{equation}
+\Delta p_{q,l}
+= \sum_{k=0}^{14} w_q[k] \cdot B_{p,q,k,l},
+\qquad l=0,1,\ldots,L_p-1.
+\end{equation}
+
+向量形式为：
+\begin{equation}
+\Delta \bm{p}_q
+= \sum_{k=0}^{14} w_q[k] \cdot \bm{B}_{p,q,k}.
+\end{equation}
+
+如果使用 5 个三路并行单元，可拆成：
+\begin{align}
+\bm{s}_0 &= c_0\bm{b}_0 + c_1\bm{b}_1 + c_2\bm{b}_2, \\
+\bm{s}_1 &= c_3\bm{b}_3 + c_4\bm{b}_4 + c_5\bm{b}_5, \\
+\bm{s}_2 &= c_6\bm{b}_6 + c_7\bm{b}_7 + c_8\bm{b}_8, \\
+\bm{s}_3 &= c_9\bm{b}_9 + c_{10}\bm{b}_{10} + c_{11}\bm{b}_{11}, \\
+\bm{s}_4 &= c_{12}\bm{b}_{12} + c_{13}\bm{b}_{13} + c_{14}\bm{b}_{14}, \\
+\Delta \bm{p} &= \bm{s}_0+\bm{s}_1+\bm{s}_2+\bm{s}_3+\bm{s}_4.
+\end{align}
+
+若输出维度为 $L_p$，每个对象需要：
+\begin{equation}
+15L_p \text{ 次乘法}, \qquad 14L_p \text{ 次加法}.
+\end{equation}
+
+\section{Gaussian 属性 delta}
+
+源码中的 Gaussian 属性 basis 对应如下。
+
+\begin{table}[h]
+\centering
+\caption{Gaussian 属性 basis 公式}
+\begin{tabular}{L{0.16\linewidth}L{0.20\linewidth}L{0.18\linewidth}L{0.34\linewidth}}
+\toprule
+属性 & 源码张量 & shape & 公式 \\
+\midrule
+scale & \texttt{scaling\_bs} & $[N,15,3]$ &
+$\Delta s_{g,l}=\sum_k w^{attr}_g[k]S_{g,k,l}$ \\
+rotation & \texttt{rotation\_bs} & $[N,15,4]$ &
+$\Delta r_{g,l}=\sum_k w^{attr}_g[k]R_{g,k,l}$ \\
+opacity & \texttt{opacity\_bs} & $[N,15]$ &
+$\Delta o_g=\sum_k w^{attr}_g[k]O_{g,k}$ \\
+SH0 & \texttt{sh0\_bs} & $[N,15,1,3]$ &
+$\Delta h^0_{g,x,y}=\sum_k w^{attr}_g[k]H^0_{g,k,x,y}$ \\
+SHN & \texttt{shN\_bs} & $[N,15,3,3]$ &
+$\Delta h^N_{g,x,y}=\sum_k w^{attr}_g[k]H^N_{g,k,x,y}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+属性 delta 加回初始参数：
+\begin{equation}
+\bm{p}^{cano}_g = \bm{p}^{0}_g + \Delta \bm{p}_g.
+\end{equation}
+
+本文档只确定 residual add 前后的数据流，不展开 \texttt{exp}、\texttt{sigmoid}、\texttt{normalize} 等后处理。
+
+\section{控制点位移与 Gaussian dxyz}
+
+控制点位移 basis 的公式与 Gaussian 属性 basis 相同，只是对象从 Gaussian 变为 control point，输出维度为 3。
+
+设 \texttt{dxyz\_bs} 为 $\bm{D}_{c,k}\in\R^3$，则：
+\begin{equation}
+\Delta \vx_c
+= \sum_{k=0}^{14} w^{pos}_c[k]\bm{D}_{c,k}.
+\end{equation}
+
+加回控制点初始位移：
+\begin{equation}
+\vx^{disp}_c = \vx^{disp,0}_c + \Delta \vx_c.
+\end{equation}
+
+随后每个 Gaussian 从 3 个 control point 插值得到自己的位移。设 $\mathcal{N}_c(g)$ 为 Gaussian $g$ 的 3 个最近 control point，归一化权重为 $\gamma_{gc}$，则：
+\begin{equation}
+\Delta \vx_g
+= \sum_{c\in\mathcal{N}_c(g)} \gamma_{gc}\vx^{disp}_c,
+\qquad
+\sum_{c\in\mathcal{N}_c(g)}\gamma_{gc}=1.
+\end{equation}
+
+canonical Gaussian 位置为：
+\begin{equation}
+\vx^{cano}_g
+= \vx^0_g + \Delta \vx_g + \tanh(\vx^{offset}_g)\cdot 0.008.
+\end{equation}
+
+源码当前写法使用 \texttt{invdist} 后再除以 \texttt{sum(invdist)}。硬件建议直接使用离线归一化后的 $\gamma_{gc}$ 权重。
+
+\section{LBS 计算公式}
+
+LBS 第一阶段是把多个骨骼变换矩阵按权重混合。硬件方案采用 $K_{lbs}=4$ 稀疏骨骼，避免源码 dense 权重带来的全骨骼混合开销。
+
+设 Gaussian $g$ 对应的 4 个骨骼集合为 $\mathcal{S}_g$，骨骼权重为 $\lambda_{gb}$，骨骼变换矩阵为 $\matG_b\in\R^{4\times4}$。混合矩阵为：
+\begin{equation}
+\matG^{mix}_g
+= \sum_{b\in\mathcal{S}_g}\lambda_{gb}\matG_b,
+\qquad |\mathcal{S}_g|=4,
+\qquad \matG^{mix}_g\in\R^{4\times4}.
+\end{equation}
+
+位置变换为：
+\begin{equation}
+\tilde{\vx}^{posed}_g
+= \matG^{mix}_g
+\begin{bmatrix}
+x^{cano}_g\\
+y^{cano}_g\\
+z^{cano}_g\\
+1
+\end{bmatrix}.
+\end{equation}
+
+取前三维得到最终位置：
+\begin{equation}
+\vx^{posed}_g
+= \left(\tilde{\vx}^{posed}_{g,0},
+\tilde{\vx}^{posed}_{g,1},
+\tilde{\vx}^{posed}_{g,2}\right)^T.
+\end{equation}
+
+协方差变换使用 $\matG^{mix}_g$ 左上角 $3\times3$ 旋转部分：
+\begin{equation}
+\matR^{mix}_g = \matG^{mix}_g[0:3,0:3].
+\end{equation}
+
+由 canonical rotation 与 scale 构造 canonical covariance：
+\begin{equation}
+\matSigma^{cano}_g
+= \mathrm{Covariance}(\bm{r}^{cano}_g,\bm{s}^{cano}_g).
+\end{equation}
+
+posed covariance 为：
+\begin{equation}
+\matSigma^{posed}_g
+= \matR^{mix}_g \matSigma^{cano}_g
+\left(\matR^{mix}_g\right)^T.
+\end{equation}
+
+\section{码本创新点对数据流的影响}
+
+码本实验说明 Stage 5 basis 的主要压力是存储和带宽，而不是公式复杂度。码本化后，basis 仍然进入同样的 $K=15$ MAC，只是 dense basis 读取变成 index 读取加 codebook 查表。
+
+\begin{table}[h]
+\centering
+\caption{码本实验结果摘要}
+\begin{tabular}{L{0.19\linewidth}L{0.26\linewidth}L{0.14\linewidth}L{0.16\linewidth}L{0.12\linewidth}}
+\toprule
+配置 & 被压缩 basis & 原始大小 & 码本表示大小 & 压缩倍率 \\
+\midrule
+\texttt{sh\_only} & \texttt{sh0\_bs + shN\_bs} & 13.733 MiB & 0.578 MiB & 23.76x \\
+\texttt{sh\_opacity} & SH + opacity & 14.877 MiB & 0.865 MiB & 17.21x \\
+\texttt{sh\_opacity}\newline\texttt{\_scaling} & SH + opacity + scaling & 18.311 MiB & 1.152 MiB & 15.89x \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+两种 basis 读取路径为：
+\begin{align}
+\text{dense path:}\quad
+&\text{basis address} \rightarrow \text{full basis vector} \rightarrow K=15\ \mathrm{MAC}, \\
+\text{codebook path:}\quad
+&\text{index address} \rightarrow \text{code id} \rightarrow \text{codebook lookup}
+\rightarrow K=15\ \mathrm{MAC}.
+\end{align}
+
+因此码本化不会改变主要公式，但会显著改变片上存储和片外带宽需求。采用码本后，LBS 的矩阵混合和矩阵变换更容易成为后端主要计算瓶颈。
+
+\section{推荐第一版硬件架构}
+
+\begin{longtable}{L{0.23\linewidth}L{0.25\linewidth}L{0.12\linewidth}L{0.29\linewidth}}
+\toprule
+模块 & 功能 & 主要 $K$ 值 & 说明 \\
+\midrule
+Task Scheduler & 按阶段调度 Gaussian/control point 任务 & N/A & 决定当前阵列运行 $K=3$、$K=15$ 还是 $K=4$。 \\
+Index/Weight Buffer & 保存离线 KNN/LBS index 和 weight & 3/4/15 & KNN 权重直接使用归一化值。 \\
+Codebook/Basis Buffer & 保存 dense basis 或 codebook & 15 & 优先支持 codebook + index 流。 \\
+5x3 Weighted MAC Array & 核心加权求和阵列 & 3/15/4 & 5 个三路 PE。$K=15$ 时五组全开，$K=3$ 时可用一组，$K=4$ 时用两组或分时。 \\
+Intermediate On-chip Buffer & 缓存 basis delta 与 canonical 参数 & N/A & basis 完成后直接片上转交 LBS。 \\
+LBS Matrix Mix Unit & 骨骼矩阵加权混合 & 4 & 可复用 Weighted MAC Array 计算 4 个 $4\times4$ 矩阵加权和。 \\
+Matrix Transform Unit & xyz 和 covariance 变换 & N/A & 执行 $\matG\vx$ 和 $\matR\matSigma\matR^T$。 \\
+Output Packer & 组织输出给 rasterizer & N/A & 输出 posed xyz/cov/opacity/SH 等。 \\
+\bottomrule
+\end{longtable}
+
+\section{建议的数据流执行顺序}
+
+\begin{enumerate}[leftmargin=2em]
+  \item 运行 anchor MLP，产生 $\bm{A}_j\in\R^{30}$。
+  \item $K=3$ 插值 $\bm{u}_j$ 到每个 Gaussian，产生 $\bm{w}^{attr}_g\in\R^{15}$。
+  \item $K=15$ basis MAC 计算 Gaussian 属性 delta。
+  \item $K=3$ 插值 $\bm{v}_j$ 到每个 control point，产生 $\bm{w}^{pos}_c\in\R^{15}$。
+  \item $K=15$ dxyz basis MAC 计算 control point 位移。
+  \item $K=3$ 将 control point 位移插值到 Gaussian。
+  \item 将 canonical Gaussian 参数缓存在片上。
+  \item 将 Weighted MAC Array 切换到 $K=4$，执行 LBS 矩阵混合。
+  \item 执行 xyz 和 covariance 的矩阵变换。
+  \item 打包 posed Gaussian 输出。
+\end{enumerate}
+
+这个顺序的核心思想是：basis 阶段先生成 canonical 参数，并尽量缓存在片上；随后同一套加权 MAC 阵列切换为 $K=4$ 模式服务 LBS。由于码本化缓解了 basis 访存，硬件资源应更多关注 LBS 阶段的矩阵数据复用和矩阵变换吞吐。
+
+\section{当前架构判断}
+
+\begin{table}[h]
+\centering
+\caption{第一版架构判断}
+\begin{tabular}{L{0.32\linewidth}L{0.56\linewidth}}
+\toprule
+问题 & 判断 \\
+\midrule
+basis 乘加是否复杂 & 公式简单，是固定 $K=15$ 的小规模向量加权求和。 \\
+basis 是否一定是瓶颈 & dense basis 时容易是访存瓶颈；码本化后压力大幅下降。 \\
+LBS 是否应成为优化重点 & 是。$K=4$ 矩阵混合、$\matG\vx$、$\matR\matSigma\matR^T$ 都无法被 basis 码本压掉。 \\
+第一版核心单元 & 5 个三路 Weighted MAC PE，支持 $K=3/K=15/K=4$ 复用。 \\
+第一版架构策略 & 先算 basis delta 并片上缓存，再切换到 $K=4$ LBS。 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{源码与实验依据}
+
+主要依据文件：
+\begin{itemize}[leftmargin=2em]
+  \item \texttt{mmlphuman-master/scene/mlp.py}
+  \item \texttt{mmlphuman-master/scene/gaussian\_model.py}
+  \item \texttt{Avatargit/innovations/码本/实验报告-Stage5码本压缩-120k.md}
+  \item \texttt{Avatargit/innovations/码本/results/basis\_size\_baseline.md}
+  \item \texttt{Avatargit/innovations/码本/results/codebook\_stats.csv}
+\end{itemize}
+
+\end{document}

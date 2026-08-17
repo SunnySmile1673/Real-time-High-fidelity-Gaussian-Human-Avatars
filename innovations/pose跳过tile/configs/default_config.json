@@ -1,0 +1,27 @@
+{
+  "repo_dir": "/root/autodl-tmp/mmlphuman",
+  "data_dir": "/root/autodl-tmp/dataset/subject02/subject02",
+  "model_dir": "/root/autodl-tmp/models/white_jacket_man_full",
+  "out_dir": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment",
+  "smpl_model_path": "/root/autodl-tmp/mmlphuman/smpl_model/smplx/SMPLX_NEUTRAL.npz",
+  "tile_sizes": [
+    16,
+    32
+  ],
+  "dilations": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "radius_px": [
+    12,
+    20,
+    32,
+    48
+  ],
+  "gt_min_fg_pixels": 1,
+  "seed": 20260718,
+  "max_frames_per_split": 0,
+  "device": "cuda"
+}

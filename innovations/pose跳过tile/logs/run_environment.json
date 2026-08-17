@@ -1,0 +1,14 @@
+{
+  "time": "2026-07-18 13:24:46",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.31",
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "torch": "2.4.1+cu121",
+  "cuda_available": true,
+  "device": "cuda",
+  "argv": [
+    "code/run_pose_tile_skip_experiment.py",
+    "--out_dir",
+    "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment"
+  ],
+  "script_sha256": "1e706bf43e1ee7824d1c37d3d53dc92159121cb4031b914b0fcc3ac8f873aa9b"
+}

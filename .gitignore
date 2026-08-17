@@ -24,6 +24,9 @@ env/
 *.err
 *.stdout
 *.stderr
+*.aux
+*.out
+paper_text_extracted.txt
 tmp/
 **/tmp/
 _trial_run/
@@ -44,7 +47,21 @@ source/mmlphuman-master/smpl_model/
 *.grd
 *.ply
 *.exe
+*.o
+*.so
+.ninja_deps
+.ninja_log
+build.ninja
 **/renders/
+**/renders_generalization*/
+**/torch_extensions/
+**/dataset_upload*/
+**/per_frame/
+
+# Large local rerun archives. Keep summarized reports/figures outside these folders.
+innovations/大小MLP-修正/fullgt_rerun/
+innovations/大小MLP-修正/white_jacket*/
+innovations/大小MLP-修正/results_generalization_v2/
 
 # Compressed archives
 *.zip

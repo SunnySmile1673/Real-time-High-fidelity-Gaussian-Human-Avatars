@@ -1,0 +1,2 @@
+clock_mhz,array_groups,lanes_per_group,pe_per_group,gaussians_N,control_points_V,anchors_F,basis_C,source,k3_tasks,k15_tasks,k4_tasks,k3_cycles,k15_cycles,k4_cycles,total_cycles,estimated_time_ms,lane_utilization,idle_cycle_ratio,stage_switch_count,data_source
+500,16,15,5,20000,10000,300,15,simulation based on checkpoint-scale tensor shapes; not RTL,510000,430000,320000,6375,26875,10000,43250,0.08650000000000001,0.8921001926782274,0.10789980732177262,5,simulation

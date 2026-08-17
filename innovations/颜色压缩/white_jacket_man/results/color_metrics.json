@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "method": "baseline",
+      "frames": 80,
+      "psnr": 32.9468696503624,
+      "ssim": 0.9907225382865421,
+      "lpips": NaN,
+      "total_ms": 4.209942384064197,
+      "color_ms": 1.5820635989308358,
+      "render_ms": 2.627878785133362,
+      "fps": 237.5329419673956,
+      "delta_psnr_vs_baseline": 0.0,
+      "delta_ssim_vs_baseline": 0.0,
+      "speedup_vs_baseline": 1.0,
+      "color_speedup_vs_baseline": 1.0
+    },
+    {
+      "method": "paper_color_lut",
+      "frames": 80,
+      "psnr": 29.546442848684592,
+      "ssim": 0.9776656965203845,
+      "lpips": NaN,
+      "total_ms": 3.8340839983895423,
+      "color_ms": 0.286926800198853,
+      "render_ms": 3.547157198190689,
+      "fps": 260.81849026261216,
+      "delta_psnr_vs_baseline": -3.40042680167781,
+      "delta_ssim_vs_baseline": -0.013056841766157623,
+      "speedup_vs_baseline": 1.098030816704206,
+      "color_speedup_vs_baseline": 5.513823030244632
+    },
+    {
+      "method": "sh0_only_static",
+      "frames": 80,
+      "psnr": 29.12790288184084,
+      "ssim": 0.9775964544042377,
+      "lpips": NaN,
+      "total_ms": 3.7448548055253923,
+      "color_ms": 0.19293800061568617,
+      "render_ms": 3.5519168049097063,
+      "fps": 267.0330498593798,
+      "delta_psnr_vs_baseline": -3.8189667685215625,
+      "delta_ssim_vs_baseline": -0.013126083882304407,
+      "speedup_vs_baseline": 1.124193754548931,
+      "color_speedup_vs_baseline": 8.199854843951417
+    }
+  ]
+}

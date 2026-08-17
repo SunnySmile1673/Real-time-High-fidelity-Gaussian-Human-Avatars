@@ -1,0 +1,61 @@
+{
+  "source_model_dir": "/root/autodl-tmp/models/white_jacket_man_full",
+  "source_gaussian_checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+  "render_rows": [
+    {
+      "method": "baseline",
+      "frames": 4,
+      "psnr": 34.03619719173945,
+      "ssim": 0.9917304592660462,
+      "lpips": NaN,
+      "fid": NaN,
+      "coeff_build_ms": 5.65260648727417,
+      "render_ms": 210.3845477104187,
+      "total_ms": 1138.3679509162903,
+      "fps": 0.7910762355308752,
+      "elapsed_sec": 5.056402683258057
+    },
+    {
+      "method": "optimized",
+      "frames": 4,
+      "psnr": 34.03619719173945,
+      "ssim": 0.9917304592660462,
+      "lpips": NaN,
+      "fid": NaN,
+      "coeff_build_ms": 2.7105212211608887,
+      "render_ms": 5.2304863929748535,
+      "total_ms": 928.2755851745605,
+      "fps": 0.9678680818038471,
+      "elapsed_sec": 4.132794618606567
+    }
+  ],
+  "pixel_differences": [
+    {
+      "frame_id": 0,
+      "mae_uint8": 0.0,
+      "max_abs_uint8": 0,
+      "identical": true
+    },
+    {
+      "frame_id": 20,
+      "mae_uint8": 0.0,
+      "max_abs_uint8": 0,
+      "identical": true
+    },
+    {
+      "frame_id": 40,
+      "mae_uint8": 0.0,
+      "max_abs_uint8": 0,
+      "identical": true
+    },
+    {
+      "frame_id": 60,
+      "mae_uint8": 0.0,
+      "max_abs_uint8": 0,
+      "identical": true
+    }
+  ],
+  "passed": true,
+  "timing_valid_for_speed_claim": false,
+  "timing_note": "baseline is first after CUDA extension load; do not compare timing"
+}

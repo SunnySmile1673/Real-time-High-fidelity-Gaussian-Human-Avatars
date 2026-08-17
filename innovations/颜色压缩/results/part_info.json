@@ -1,0 +1,11 @@
+{
+  "part_names": [
+    "torso",
+    "head_neck",
+    "left_arm",
+    "right_arm",
+    "left_leg",
+    "right_leg"
+  ],
+  "num_pose_bins": 16
+}

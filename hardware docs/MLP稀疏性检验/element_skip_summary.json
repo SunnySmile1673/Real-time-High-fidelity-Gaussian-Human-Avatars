@@ -1,0 +1,36 @@
+[
+  {
+    "quant_mode": "per_tensor",
+    "frame_count": 1000,
+    "w1_mac": 1228800,
+    "w2_mac": 288000,
+    "adapter_mac": 1516800,
+    "w1_int8_zero_rate": 0.06993245333433151,
+    "w2_int8_zero_rate": 0.11049652844667435,
+    "weight_only_saved_mac": 117756,
+    "weight_only_adapter_saved_rate": 0.07763449367088608,
+    "weight_only_total_mlp_saved_rate": 0.06691168448614444,
+    "hidden_zero_rate": 0.5257730484008789,
+    "w2_combined_skip_rate": 0.5714548230171204,
+    "w2_combined_saved_mac": 164579,
+    "w2_combined_adapter_saved_rate": 0.10850408755274261,
+    "w2_combined_total_mlp_saved_rate": 0.09351759673430796
+  },
+  {
+    "quant_mode": "per_anchor",
+    "frame_count": 1000,
+    "w1_mac": 1228800,
+    "w2_mac": 288000,
+    "adapter_mac": 1516800,
+    "w1_int8_zero_rate": 0.03200927749276161,
+    "w2_int8_zero_rate": 0.058993056416511536,
+    "weight_only_saved_mac": 56323,
+    "weight_only_adapter_saved_rate": 0.03713277953586498,
+    "weight_only_total_mlp_saved_rate": 0.03200403211142629,
+    "hidden_zero_rate": 0.5257730484008789,
+    "w2_combined_skip_rate": 0.5502667427062988,
+    "w2_combined_saved_mac": 158477,
+    "w2_combined_adapter_saved_rate": 0.10448114451476793,
+    "w2_combined_total_mlp_saved_rate": 0.09005029911266274
+  }
+]

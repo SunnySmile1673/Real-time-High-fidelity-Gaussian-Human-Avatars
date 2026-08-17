@@ -1,0 +1,11 @@
+{
+  "clock_mhz": 500,
+  "array_groups": 16,
+  "lanes_per_group": 15,
+  "pe_per_group": 5,
+  "gaussians_N": 20000,
+  "control_points_V": 10000,
+  "anchors_F": 300,
+  "basis_C": 15,
+  "source": "simulation based on checkpoint-scale tensor shapes; not RTL"
+}

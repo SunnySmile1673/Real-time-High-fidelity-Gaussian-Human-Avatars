@@ -1,0 +1,159 @@
+{
+  "model_identity": {
+    "name": "white jacket man",
+    "source_model_dir": "/root/autodl-tmp/models/white_jacket_man_full",
+    "source_gaussian_checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+    "source_gaussian_checkpoint_sha256": "137762035c7bf8b025e5b4c2c62bda6f826393617b88e4ea4b0a2c27c88fa27d",
+    "small_mlp_checkpoint": "/root/autodl-tmp/mmlphuman/small_mlp_sparsity_white_jacket_20260806/results_generalization_v2/checkpoints/smallmlp_medium.pth",
+    "small_mlp_checkpoint_sha256": "b3ea20631bd68e1bfe6c731431013aa456b3bcc95d35c30448d07e45baf33152"
+  },
+  "source_gaussian_checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+  "small_mlp_checkpoint": "/root/autodl-tmp/mmlphuman/small_mlp_sparsity_white_jacket_20260806/results_generalization_v2/checkpoints/smallmlp_medium.pth",
+  "fp32": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "max_abs_error": 0.0,
+    "output_shape": [
+      1000,
+      300,
+      30
+    ],
+    "frame_count": 1000,
+    "mae_threshold": 1e-06,
+    "max_abs_error_threshold": 1e-05,
+    "passed": true
+  },
+  "fixed": {
+    "scheme": {
+      "weight": "INT8 symmetric per tensor/layer",
+      "activation": "INT12 dynamic symmetric",
+      "accumulator": "INT32 saturated",
+      "coefficient": "INT12"
+    },
+    "frame_count": 100,
+    "fp32_vs_original_int": {
+      "mae": 0.06818678994208685,
+      "rmse": 0.09729950694243526,
+      "max_abs_error": 1.5192808586886324
+    },
+    "fp32_vs_vectorized_int": {
+      "mae": 0.06818678994208685,
+      "rmse": 0.09729950694243526,
+      "max_abs_error": 1.5192808586886324
+    },
+    "int_baseline_vs_vectorized": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "max_abs_error": 0.0
+    },
+    "max_abs_integer_accumulator": 1045172.0,
+    "int32_overflow_observed": false,
+    "passed": true,
+    "quantization_error_is_not_dataflow_error": true
+  },
+  "anchor": {
+    "part_counts": {
+      "torso": 96,
+      "head_neck": 31,
+      "left_arm": 30,
+      "right_arm": 29,
+      "left_leg": 57,
+      "right_leg": 57
+    },
+    "original_part_id_switches": 238,
+    "reordered_part_id_switches": 5,
+    "switch_reduction_ratio": 0.9789915966386554,
+    "tail_padding_to_4_anchors": {
+      "torso": 0,
+      "head_neck": 1,
+      "left_arm": 2,
+      "right_arm": 3,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "writeback_table_packed_bytes": 338,
+    "writeback_table_uint16_bytes": 600
+  },
+  "micro": {
+    "w1_micro_ops": 19200,
+    "w2_micro_ops": 4800,
+    "total_micro_ops": 24000,
+    "expanded_table_16B_bytes": 384000,
+    "expanded_table_32B_bytes": 768000,
+    "expanded_table_16B_KiB": 375.0,
+    "expanded_table_32B_KiB": 750.0,
+    "adapter_real_int8_weight_bytes": 1516800,
+    "expanded_16B_to_adapter_weight_ratio": 0.25316455696202533,
+    "expanded_32B_to_adapter_weight_ratio": 0.5063291139240507,
+    "compressed_descriptor_bytes": 5544,
+    "compressed_descriptor_definition": "300x16B anchor + 6x24B part + 300xuint16 writeback",
+    "compression_options": [
+      "loop descriptor",
+      "per-anchor descriptor",
+      "part-level descriptor"
+    ]
+  },
+  "rom_weight_max_abs_error": 0.0,
+  "render": {
+    "source_model_dir": "/root/autodl-tmp/models/white_jacket_man_full",
+    "source_gaussian_checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+    "render_rows": [
+      {
+        "method": "baseline",
+        "frames": 4,
+        "psnr": 34.03619719173945,
+        "ssim": 0.9917304592660462,
+        "lpips": NaN,
+        "fid": NaN,
+        "coeff_build_ms": 5.65260648727417,
+        "render_ms": 210.3845477104187,
+        "total_ms": 1138.3679509162903,
+        "fps": 0.7910762355308752,
+        "elapsed_sec": 5.056402683258057
+      },
+      {
+        "method": "optimized",
+        "frames": 4,
+        "psnr": 34.03619719173945,
+        "ssim": 0.9917304592660462,
+        "lpips": NaN,
+        "fid": NaN,
+        "coeff_build_ms": 2.7105212211608887,
+        "render_ms": 5.2304863929748535,
+        "total_ms": 928.2755851745605,
+        "fps": 0.9678680818038471,
+        "elapsed_sec": 4.132794618606567
+      }
+    ],
+    "pixel_differences": [
+      {
+        "frame_id": 0,
+        "mae_uint8": 0.0,
+        "max_abs_uint8": 0,
+        "identical": true
+      },
+      {
+        "frame_id": 20,
+        "mae_uint8": 0.0,
+        "max_abs_uint8": 0,
+        "identical": true
+      },
+      {
+        "frame_id": 40,
+        "mae_uint8": 0.0,
+        "max_abs_uint8": 0,
+        "identical": true
+      },
+      {
+        "frame_id": 60,
+        "mae_uint8": 0.0,
+        "max_abs_uint8": 0,
+        "identical": true
+      }
+    ],
+    "passed": true,
+    "timing_valid_for_speed_claim": false,
+    "timing_note": "baseline is first after CUDA extension load; do not compare timing"
+  },
+  "overall_passed": true
+}

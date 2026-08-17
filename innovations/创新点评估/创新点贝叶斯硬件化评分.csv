@@ -1,0 +1,5 @@
+innovation,dataflow_stage,representative_condition,benefit_evidence,cost_evidence,bayesian_benefit_score,hardware_difficulty_score,hardware_novelty_score,composite_score,rank
+pose跳过tile,Step8之后的3DGS tile渲染输入筛选,pose_joint_capsule tile16 dilation3 radius20,全split安全配置平均跳过85.3182% tile且测试中无false negative; mask约756B/frame,需要pose到tile mask生成和渲染器tile gating,86,50,88,75.7,1
+大小MLP,Step3 Anchor MLP权重读取与系数生成,white_jacket_paper_config_cam00 smallmlp_medium,FP16权重从182.034MB/frame降到3.561144MB/frame; 理论降低51.1167x; 平均PSNR下降0.835633dB,需要替换MLP组织并重新蒸馏训练; 有一定画质泛化风险,90,65,82,71.5,2
+Basis码本化,Step5 Basis组合参数存储与读取,sh_opacity_scaling / k sweep,Basis相关表项空间节省约75%-97%; 渲染PSNR基本不降且sh_opacity_scaling为28.763101 vs baseline 28.736703,需要码本查表/反量化和索引存储; 对异常属性有量化误差风险,78,42,70,70.0,3
+体段缓存,Step3-5部位级时间复用和片外带宽调度,cache_aggressive_15mb_scheduled,平均权重带宽13.004954MB/frame; 峰值14.847404MB/frame满足15MB预算; 相对88.2024MB/frame平均降低6.782216x,PSNR从29.554220降到27.590599; deadline miss 40/80; 需要缓存一致性和调度队列,74,78,80,59.9,4

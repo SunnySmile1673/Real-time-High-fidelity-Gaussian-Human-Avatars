@@ -1,0 +1,20 @@
+{
+  "split": "validation",
+  "method": "pose_joint_capsule",
+  "tile_size": 16,
+  "dilation": 3,
+  "radius_px": 20,
+  "frames": 80,
+  "recall_mean": 1.0,
+  "recall_min": 1.0,
+  "precision_mean": 0.5254346260420004,
+  "fn_frame_rate": 0.0,
+  "fn_tiles_mean": 0.0,
+  "fn_tiles_p95": 0.0,
+  "fn_tiles_max": 0.0,
+  "active_tile_ratio_mean": 0.16582547949735452,
+  "active_tile_ratio_p95": 0.17709986772486774,
+  "skip_tile_ratio_mean": 0.8341745205026456,
+  "mask_bytes_bitpacked": 756.0,
+  "selection_pool": "deployment_safe"
+}

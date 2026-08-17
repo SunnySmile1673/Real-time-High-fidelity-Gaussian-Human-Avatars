@@ -1,0 +1,28 @@
+{
+  "scheme": {
+    "weight": "INT8 symmetric per tensor/layer",
+    "activation": "INT12 dynamic symmetric",
+    "accumulator": "INT32 saturated",
+    "coefficient": "INT12"
+  },
+  "frame_count": 100,
+  "fp32_vs_original_int": {
+    "mae": 0.06818678994208685,
+    "rmse": 0.09729950694243526,
+    "max_abs_error": 1.5192808586886324
+  },
+  "fp32_vs_vectorized_int": {
+    "mae": 0.06818678994208685,
+    "rmse": 0.09729950694243526,
+    "max_abs_error": 1.5192808586886324
+  },
+  "int_baseline_vs_vectorized": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "max_abs_error": 0.0
+  },
+  "max_abs_integer_accumulator": 1045172.0,
+  "int32_overflow_observed": false,
+  "passed": true,
+  "quantization_error_is_not_dataflow_error": true
+}

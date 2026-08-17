@@ -1,0 +1,30 @@
+{
+  "array": "16 lane x 4 neuron",
+  "frequency_or_fps_claimed": false,
+  "rows": [
+    {
+      "layer": "W1",
+      "cycles_per_anchor": 64,
+      "total_cycles": 19200,
+      "effective_macs": 1228800,
+      "padding_macs": 0,
+      "array_slot_utilization": 1.0
+    },
+    {
+      "layer": "W2",
+      "cycles_per_anchor": 16,
+      "total_cycles": 4800,
+      "effective_macs": 288000,
+      "padding_macs": 19200,
+      "array_slot_utilization": 0.9375
+    },
+    {
+      "layer": "TOTAL",
+      "cycles_per_anchor": 80,
+      "total_cycles": 24000,
+      "effective_macs": 1516800,
+      "padding_macs": 19200,
+      "array_slot_utilization": 0.9875
+    }
+  ]
+}

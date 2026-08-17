@@ -1,0 +1,23 @@
+{
+  "part_counts": {
+    "torso": 96,
+    "head_neck": 31,
+    "left_arm": 30,
+    "right_arm": 29,
+    "left_leg": 57,
+    "right_leg": 57
+  },
+  "original_part_id_switches": 238,
+  "reordered_part_id_switches": 5,
+  "switch_reduction_ratio": 0.9789915966386554,
+  "tail_padding_to_4_anchors": {
+    "torso": 0,
+    "head_neck": 1,
+    "left_arm": 2,
+    "right_arm": 3,
+    "left_leg": 3,
+    "right_leg": 3
+  },
+  "writeback_table_packed_bytes": 338,
+  "writeback_table_uint16_bytes": 600
+}

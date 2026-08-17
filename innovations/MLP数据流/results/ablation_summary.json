@@ -1,0 +1,67 @@
+[
+  {
+    "configuration": "baseline",
+    "rom_layout": false,
+    "anchor_reorder": false,
+    "micro_op_table": false,
+    "part_feature_switches": 238,
+    "physical_weight_continuity_ratio": 0.9375006180779392,
+    "mean_weight_burst_words": 16,
+    "micro_op_expanded_bytes": 0,
+    "micro_op_compressed_bytes": 0,
+    "adapter_cycles": 24000,
+    "array_slot_utilization": 0.9875
+  },
+  {
+    "configuration": "ablation_rom_layout",
+    "rom_layout": true,
+    "anchor_reorder": false,
+    "micro_op_table": false,
+    "part_feature_switches": 238,
+    "physical_weight_continuity_ratio": 1.0,
+    "mean_weight_burst_words": 64,
+    "micro_op_expanded_bytes": 0,
+    "micro_op_compressed_bytes": 0,
+    "adapter_cycles": 24000,
+    "array_slot_utilization": 0.9875
+  },
+  {
+    "configuration": "ablation_anchor_reorder",
+    "rom_layout": false,
+    "anchor_reorder": true,
+    "micro_op_table": false,
+    "part_feature_switches": 5,
+    "physical_weight_continuity_ratio": 0.9375006180779392,
+    "mean_weight_burst_words": 16,
+    "micro_op_expanded_bytes": 0,
+    "micro_op_compressed_bytes": 0,
+    "adapter_cycles": 24000,
+    "array_slot_utilization": 0.9875
+  },
+  {
+    "configuration": "ablation_micro_op",
+    "rom_layout": false,
+    "anchor_reorder": false,
+    "micro_op_table": true,
+    "part_feature_switches": 238,
+    "physical_weight_continuity_ratio": 0.9375006180779392,
+    "mean_weight_burst_words": 16,
+    "micro_op_expanded_bytes": 384000,
+    "micro_op_compressed_bytes": 5544,
+    "adapter_cycles": 24000,
+    "array_slot_utilization": 0.9875
+  },
+  {
+    "configuration": "full",
+    "rom_layout": true,
+    "anchor_reorder": true,
+    "micro_op_table": true,
+    "part_feature_switches": 5,
+    "physical_weight_continuity_ratio": 1.0,
+    "mean_weight_burst_words": 64,
+    "micro_op_expanded_bytes": 384000,
+    "micro_op_compressed_bytes": 5544,
+    "adapter_cycles": 24000,
+    "array_slot_utilization": 0.9875
+  }
+]

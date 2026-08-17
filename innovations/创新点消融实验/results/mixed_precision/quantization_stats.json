@@ -1,0 +1,2022 @@
+{
+  "schemes": {
+    "conservative": {
+      "smpl_pose_input": 16,
+      "pose_mlp_weight": 16,
+      "pose_mlp_activation": 16,
+      "pose_mlp_accumulator": 32,
+      "mlp_output_coeff": 16,
+      "feature_interp_weight": 16,
+      "feature_interp_accumulator": 32,
+      "knn_neighbor_index": 16,
+      "dxyz_bs": 16,
+      "_xyz": 16,
+      "xyz_offset": 16,
+      "dxyz_vt": 16,
+      "lbs_weights": 16,
+      "lbs_transform_matrix": 16,
+      "lbs_xyz_accumulator": 32,
+      "_scaling": 16,
+      "_rotation": 16,
+      "_opacity": 16,
+      "_sh0": 16,
+      "_shN": 16,
+      "scaling_bs": 16,
+      "rotation_bs": 16,
+      "opacity_bs": 16,
+      "sh0_bs": 16,
+      "shN_bs": 16,
+      "basis_accumulator": 32,
+      "canonical_scaling_output": 16,
+      "canonical_rotation_output": 16,
+      "canonical_opacity_output": 16,
+      "canonical_sh_output": 16,
+      "covariance_input_rotation": 16,
+      "covariance_input_scaling": 16,
+      "covars_output": 16,
+      "renderer_means": 16,
+      "renderer_covars": 16,
+      "renderer_opacity": 16,
+      "renderer_color": 16
+    },
+    "medium": {
+      "smpl_pose_input": 16,
+      "pose_mlp_weight": 8,
+      "pose_mlp_activation": 12,
+      "pose_mlp_accumulator": 32,
+      "mlp_output_coeff": 12,
+      "feature_interp_weight": 12,
+      "feature_interp_accumulator": 32,
+      "knn_neighbor_index": 16,
+      "dxyz_bs": 16,
+      "_xyz": 16,
+      "xyz_offset": 16,
+      "dxyz_vt": 16,
+      "lbs_weights": 12,
+      "lbs_transform_matrix": 16,
+      "lbs_xyz_accumulator": 32,
+      "_scaling": 12,
+      "_rotation": 12,
+      "_opacity": 8,
+      "_sh0": 12,
+      "_shN": 8,
+      "scaling_bs": 12,
+      "rotation_bs": 12,
+      "opacity_bs": 8,
+      "sh0_bs": 12,
+      "shN_bs": 8,
+      "basis_accumulator": 32,
+      "canonical_scaling_output": 12,
+      "canonical_rotation_output": 12,
+      "canonical_opacity_output": 8,
+      "canonical_sh_output": 12,
+      "covariance_input_rotation": 12,
+      "covariance_input_scaling": 12,
+      "covars_output": 16,
+      "renderer_means": 16,
+      "renderer_covars": 16,
+      "renderer_opacity": 8,
+      "renderer_color": 8
+    },
+    "aggressive": {
+      "smpl_pose_input": 12,
+      "pose_mlp_weight": 4,
+      "pose_mlp_activation": 8,
+      "pose_mlp_accumulator": 24,
+      "mlp_output_coeff": 8,
+      "feature_interp_weight": 8,
+      "feature_interp_accumulator": 24,
+      "knn_neighbor_index": 16,
+      "dxyz_bs": 12,
+      "_xyz": 16,
+      "xyz_offset": 12,
+      "dxyz_vt": 12,
+      "lbs_weights": 8,
+      "lbs_transform_matrix": 12,
+      "lbs_xyz_accumulator": 24,
+      "_scaling": 8,
+      "_rotation": 8,
+      "_opacity": 8,
+      "_sh0": 8,
+      "_shN": 6,
+      "scaling_bs": 8,
+      "rotation_bs": 8,
+      "opacity_bs": 6,
+      "sh0_bs": 8,
+      "shN_bs": 6,
+      "basis_accumulator": 24,
+      "canonical_scaling_output": 8,
+      "canonical_rotation_output": 8,
+      "canonical_opacity_output": 8,
+      "canonical_sh_output": 8,
+      "covariance_input_rotation": 8,
+      "covariance_input_scaling": 8,
+      "covars_output": 12,
+      "renderer_means": 16,
+      "renderer_covars": 12,
+      "renderer_opacity": 8,
+      "renderer_color": 8
+    }
+  },
+  "tensor_rows": [
+    {
+      "tensor": "encoder_feat_params.layers.0.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        512,
+        63
+      ],
+      "numel": 9676800,
+      "dense_mib": 36.9140625,
+      "stored_mib": 18.45703125,
+      "compression_ratio": 2.0,
+      "scale": 4.640593499497316e-05,
+      "mse": 1.794608628369332e-10,
+      "mae": 1.1602588529058266e-05,
+      "max_abs_error": 2.3245811462402344e-05,
+      "source_max_abs": 1.5205832719802856,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.0.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        512
+      ],
+      "numel": 153600,
+      "dense_mib": 0.5859375,
+      "stored_mib": 0.29296875,
+      "compression_ratio": 2.0,
+      "scale": 9.662763867302709e-06,
+      "mse": 7.803532993400086e-12,
+      "mae": 2.4199503059207927e-06,
+      "max_abs_error": 4.842877388000488e-06,
+      "source_max_abs": 0.31661978363990784,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.2.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        256,
+        512
+      ],
+      "numel": 39321600,
+      "dense_mib": 150.0,
+      "stored_mib": 75.0,
+      "compression_ratio": 2.0,
+      "scale": 2.5331040859498905e-05,
+      "mse": 5.3480078004986e-11,
+      "mae": 6.333666533464566e-06,
+      "max_abs_error": 1.2695789337158203e-05,
+      "source_max_abs": 0.8300222158432007,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.2.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.146484375,
+      "compression_ratio": 2.0,
+      "scale": 1.1220508438589066e-05,
+      "mse": 1.0477853827628447e-11,
+      "mae": 2.8046270017512143e-06,
+      "max_abs_error": 5.617737770080566e-06,
+      "source_max_abs": 0.3676624000072479,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.4.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "numel": 19660800,
+      "dense_mib": 75.0,
+      "stored_mib": 37.5,
+      "compression_ratio": 2.0,
+      "scale": 2.3451199823912076e-05,
+      "mse": 4.583043319850155e-11,
+      "mae": 5.8628829719964415e-06,
+      "max_abs_error": 1.1742115020751953e-05,
+      "source_max_abs": 0.768425464630127,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.4.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.146484375,
+      "compression_ratio": 2.0,
+      "scale": 1.6006416523136784e-05,
+      "mse": 2.134504031858775e-11,
+      "mae": 3.996650320914341e-06,
+      "max_abs_error": 8.009374141693115e-06,
+      "source_max_abs": 0.524482250213623,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.6.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "numel": 19660800,
+      "dense_mib": 75.0,
+      "stored_mib": 37.5,
+      "compression_ratio": 2.0,
+      "scale": 2.812830810344306e-05,
+      "mse": 6.594142593074892e-11,
+      "mae": 7.0321993916877545e-06,
+      "max_abs_error": 1.4096498489379883e-05,
+      "source_max_abs": 0.9216802716255188,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.6.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.146484375,
+      "compression_ratio": 2.0,
+      "scale": 1.9468268189194635e-05,
+      "mse": 3.1747045964314324e-11,
+      "mae": 4.886145234195283e-06,
+      "max_abs_error": 9.745359420776367e-06,
+      "source_max_abs": 0.6379167437553406,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.8.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        30,
+        256
+      ],
+      "numel": 2304000,
+      "dense_mib": 8.7890625,
+      "stored_mib": 4.39453125,
+      "compression_ratio": 2.0,
+      "scale": 2.9399249319896767e-05,
+      "mse": 7.203154739343631e-11,
+      "mae": 7.350145097007044e-06,
+      "max_abs_error": 1.4722347259521484e-05,
+      "source_max_abs": 0.9633252024650574,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.8.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 16,
+      "shape": [
+        300,
+        30
+      ],
+      "numel": 9000,
+      "dense_mib": 0.034332275390625,
+      "stored_mib": 0.0171661376953125,
+      "compression_ratio": 2.0,
+      "scale": 3.02042458191067e-05,
+      "mse": 7.563291659629101e-11,
+      "mae": 7.534591077273944e-06,
+      "max_abs_error": 1.5139579772949219e-05,
+      "source_max_abs": 0.9897025227546692,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_xyz",
+      "spec": "_xyz",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 3.656968608542685e-05,
+      "mse": 1.1163214796994225e-10,
+      "mae": 9.14511656446848e-06,
+      "max_abs_error": 1.8298625946044922e-05,
+      "source_max_abs": 1.1982789039611816,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "xyz_offset",
+      "spec": "xyz_offset",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 0.00027515772741140037,
+      "mse": 6.339222480278295e-09,
+      "mae": 6.897428829688579e-05,
+      "max_abs_error": 0.00013780593872070312,
+      "source_max_abs": 9.016093254089355,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "dxyz_vt",
+      "spec": "dxyz_vt",
+      "bits": 16,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.11444091796875,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 2.0,
+      "scale": 1.6693798125665152e-06,
+      "mse": 2.3261484427029855e-13,
+      "mae": 4.1801297356869327e-07,
+      "max_abs_error": 8.349306881427765e-07,
+      "source_max_abs": 0.054700568318367004,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_scaling",
+      "spec": "_scaling",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 0.00024782603910532725,
+      "mse": 5.106126188536564e-09,
+      "mae": 6.18510675849393e-05,
+      "max_abs_error": 0.0001239776611328125,
+      "source_max_abs": 8.120515823364258,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_rotation",
+      "spec": "_rotation",
+      "bits": 16,
+      "shape": [
+        20000,
+        4
+      ],
+      "numel": 80000,
+      "dense_mib": 0.30517578125,
+      "stored_mib": 0.152587890625,
+      "compression_ratio": 2.0,
+      "scale": 5.6969987413657426e-05,
+      "mse": 2.711388336074094e-10,
+      "mae": 1.4266359357861802e-05,
+      "max_abs_error": 2.855062484741211e-05,
+      "source_max_abs": 1.866735577583313,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_opacity",
+      "spec": "_opacity",
+      "bits": 16,
+      "shape": [
+        20000
+      ],
+      "numel": 20000,
+      "dense_mib": 0.0762939453125,
+      "stored_mib": 0.03814697265625,
+      "compression_ratio": 2.0,
+      "scale": 0.00020701140069829123,
+      "mse": 3.5777891760346847e-09,
+      "mae": 5.187612259760499e-05,
+      "max_abs_error": 0.00010371208190917969,
+      "source_max_abs": 6.783142566680908,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_sh0",
+      "spec": "_sh0",
+      "bits": 16,
+      "shape": [
+        20000,
+        1,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 4.0354103529373605e-05,
+      "mse": 1.3621256900187007e-10,
+      "mae": 1.0107522939506453e-05,
+      "max_abs_error": 2.0205974578857422e-05,
+      "source_max_abs": 1.3222829103469849,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_shN",
+      "spec": "_shN",
+      "bits": 16,
+      "shape": [
+        20000,
+        3,
+        3
+      ],
+      "numel": 180000,
+      "dense_mib": 0.6866455078125,
+      "stored_mib": 0.34332275390625,
+      "compression_ratio": 2.0,
+      "scale": 0.0,
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": 0.0,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "dxyz_bs",
+      "spec": "dxyz_bs",
+      "bits": 16,
+      "shape": [
+        10000,
+        15,
+        3
+      ],
+      "numel": 450000,
+      "dense_mib": 1.71661376953125,
+      "stored_mib": 0.858306884765625,
+      "compression_ratio": 2.0,
+      "scale": 9.07291854366878e-07,
+      "mse": 6.863051251436436e-14,
+      "mae": 2.2689521017582592e-07,
+      "max_abs_error": 4.540197551250458e-07,
+      "source_max_abs": 0.02972923219203949,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "sh0_bs",
+      "spec": "sh0_bs",
+      "bits": 16,
+      "shape": [
+        20000,
+        15,
+        1,
+        3
+      ],
+      "numel": 900000,
+      "dense_mib": 3.4332275390625,
+      "stored_mib": 1.71661376953125,
+      "compression_ratio": 2.0,
+      "scale": 8.180231346174378e-06,
+      "mse": 5.585431856608425e-12,
+      "mae": 2.0465697616600664e-06,
+      "max_abs_error": 4.0978193283081055e-06,
+      "source_max_abs": 0.2680416405200958,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "shN_bs",
+      "spec": "shN_bs",
+      "bits": 16,
+      "shape": [
+        20000,
+        15,
+        3,
+        3
+      ],
+      "numel": 2700000,
+      "dense_mib": 10.2996826171875,
+      "stored_mib": 5.14984130859375,
+      "compression_ratio": 2.0,
+      "scale": 0.0,
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": 0.0,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "scaling_bs",
+      "spec": "scaling_bs",
+      "bits": 16,
+      "shape": [
+        20000,
+        15,
+        3
+      ],
+      "numel": 900000,
+      "dense_mib": 3.4332275390625,
+      "stored_mib": 1.71661376953125,
+      "compression_ratio": 2.0,
+      "scale": 2.7769006713467636e-05,
+      "mse": 6.428477195008497e-11,
+      "mae": 6.943531388969859e-06,
+      "max_abs_error": 1.3902783393859863e-05,
+      "source_max_abs": 0.9099070429801941,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "rotation_bs",
+      "spec": "rotation_bs",
+      "bits": 16,
+      "shape": [
+        20000,
+        15,
+        4
+      ],
+      "numel": 1200000,
+      "dense_mib": 4.57763671875,
+      "stored_mib": 2.288818359375,
+      "compression_ratio": 2.0,
+      "scale": 9.684471439812462e-06,
+      "mse": 7.818389165248352e-12,
+      "mae": 2.421493491056026e-06,
+      "max_abs_error": 4.850327968597412e-06,
+      "source_max_abs": 0.31733107566833496,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "opacity_bs",
+      "spec": "opacity_bs",
+      "bits": 16,
+      "shape": [
+        20000,
+        15
+      ],
+      "numel": 300000,
+      "dense_mib": 1.1444091796875,
+      "stored_mib": 0.57220458984375,
+      "compression_ratio": 2.0,
+      "scale": 3.374486213004429e-05,
+      "mse": 9.502629932933715e-11,
+      "mae": 8.440932106168475e-06,
+      "max_abs_error": 1.6883015632629395e-05,
+      "source_max_abs": 1.1057178974151611,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "_weights",
+      "spec": "lbs_weights",
+      "bits": 16,
+      "shape": [
+        20000,
+        55
+      ],
+      "numel": 1100000,
+      "dense_mib": 4.1961669921875,
+      "stored_mib": 2.09808349609375,
+      "compression_ratio": 2.0,
+      "scale": 3.045440451409865e-05,
+      "mse": 2.218097407136188e-11,
+      "mae": 2.469491391821066e-06,
+      "max_abs_error": 1.52587890625e-05,
+      "source_max_abs": 0.9978994727134705,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_gs_invdist",
+      "spec": "feature_interp_weight",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 1.4188249372463149,
+      "mse": 0.1680450588464737,
+      "mae": 0.3550528585910797,
+      "max_abs_error": 0.70941162109375,
+      "source_max_abs": 46490.63671875,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_gsft_wght",
+      "spec": "feature_interp_weight",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 2.997897529666081e-05,
+      "mse": 7.512062499825944e-11,
+      "mae": 7.509074748668354e-06,
+      "max_abs_error": 1.5020370483398438e-05,
+      "source_max_abs": 0.9823210835456848,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_vtft_wght",
+      "spec": "feature_interp_weight",
+      "bits": 16,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.11444091796875,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 2.0,
+      "scale": 3.0292558630752575e-05,
+      "mse": 7.605015922562686e-11,
+      "mae": 7.5506077337195165e-06,
+      "max_abs_error": 1.5169382095336914e-05,
+      "source_max_abs": 0.9925962686538696,
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_vt",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        10000,
+        7
+      ],
+      "numel": 70000,
+      "dense_mib": 0.5340576171875,
+      "stored_mib": 0.133514404296875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_gs",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.457763671875,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_gsft",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.457763671875,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "nbr_vtft",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "conservative"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.0.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        512,
+        63
+      ],
+      "numel": 9676800,
+      "dense_mib": 36.9140625,
+      "stored_mib": 9.228515625,
+      "compression_ratio": 4.0,
+      "scale": 0.011973096629766028,
+      "mse": 1.1923980309802573e-05,
+      "mae": 0.002987697022035718,
+      "max_abs_error": 0.005986571311950684,
+      "source_max_abs": 1.5205832719802856,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.0.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        512
+      ],
+      "numel": 153600,
+      "dense_mib": 0.5859375,
+      "stored_mib": 0.146484375,
+      "compression_ratio": 4.0,
+      "scale": 0.0024930691625189593,
+      "mse": 5.180642688173975e-07,
+      "mae": 0.0006233907770365477,
+      "max_abs_error": 0.0012465231120586395,
+      "source_max_abs": 0.31661978363990784,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.2.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        256,
+        512
+      ],
+      "numel": 39321600,
+      "dense_mib": 150.0,
+      "stored_mib": 37.5,
+      "compression_ratio": 4.0,
+      "scale": 0.00653560799876536,
+      "mse": 3.5580849271354964e-06,
+      "mae": 0.001634735963307321,
+      "max_abs_error": 0.003267809748649597,
+      "source_max_abs": 0.8300222158432007,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.2.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.0732421875,
+      "compression_ratio": 4.0,
+      "scale": 0.0028949795276161255,
+      "mse": 7.017891903160489e-07,
+      "mae": 0.000725812220480293,
+      "max_abs_error": 0.0014474429190158844,
+      "source_max_abs": 0.3676624000072479,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.4.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "numel": 19660800,
+      "dense_mib": 75.0,
+      "stored_mib": 18.75,
+      "compression_ratio": 4.0,
+      "scale": 0.006050594209686039,
+      "mse": 3.050779469049303e-06,
+      "mae": 0.0015103297773748636,
+      "max_abs_error": 0.003025297075510025,
+      "source_max_abs": 0.768425464630127,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.4.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.0732421875,
+      "compression_ratio": 4.0,
+      "scale": 0.004129781497745063,
+      "mse": 1.422317723154265e-06,
+      "mae": 0.0010323786409571767,
+      "max_abs_error": 0.0020648762583732605,
+      "source_max_abs": 0.524482250213623,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.6.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "numel": 19660800,
+      "dense_mib": 75.0,
+      "stored_mib": 18.75,
+      "compression_ratio": 4.0,
+      "scale": 0.0072573249734292815,
+      "mse": 4.371162958705099e-06,
+      "mae": 0.0018091591773554683,
+      "max_abs_error": 0.003628663718700409,
+      "source_max_abs": 0.9216802716255188,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.6.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.0732421875,
+      "compression_ratio": 4.0,
+      "scale": 0.005022966486262524,
+      "mse": 2.103443648593384e-06,
+      "mae": 0.001256394200026989,
+      "max_abs_error": 0.002511456608772278,
+      "source_max_abs": 0.6379167437553406,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.8.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        30,
+        256
+      ],
+      "numel": 2304000,
+      "dense_mib": 8.7890625,
+      "stored_mib": 2.197265625,
+      "compression_ratio": 4.0,
+      "scale": 0.007585237814685491,
+      "mse": 4.797313522431068e-06,
+      "mae": 0.0018969757948070765,
+      "max_abs_error": 0.0037926174700260162,
+      "source_max_abs": 0.9633252024650574,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.8.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 8,
+      "shape": [
+        300,
+        30
+      ],
+      "numel": 9000,
+      "dense_mib": 0.034332275390625,
+      "stored_mib": 0.00858306884765625,
+      "compression_ratio": 4.0,
+      "scale": 0.007792933250036765,
+      "mse": 5.054344001109712e-06,
+      "mae": 0.001942747738212347,
+      "max_abs_error": 0.003895781934261322,
+      "source_max_abs": 0.9897025227546692,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_xyz",
+      "spec": "_xyz",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 3.656968608542685e-05,
+      "mse": 1.1163214796994225e-10,
+      "mae": 9.14511656446848e-06,
+      "max_abs_error": 1.8298625946044922e-05,
+      "source_max_abs": 1.1982789039611816,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "xyz_offset",
+      "spec": "xyz_offset",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 0.00027515772741140037,
+      "mse": 6.339222480278295e-09,
+      "mae": 6.897428829688579e-05,
+      "max_abs_error": 0.00013780593872070312,
+      "source_max_abs": 9.016093254089355,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "dxyz_vt",
+      "spec": "dxyz_vt",
+      "bits": 16,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.11444091796875,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 2.0,
+      "scale": 1.6693798125665152e-06,
+      "mse": 2.3261484427029855e-13,
+      "mae": 4.1801297356869327e-07,
+      "max_abs_error": 8.349306881427765e-07,
+      "source_max_abs": 0.054700568318367004,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_scaling",
+      "spec": "_scaling",
+      "bits": 12,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.0858306884765625,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0039670326445355435,
+      "mse": 1.3102729781167e-06,
+      "mae": 0.0009908612119033933,
+      "max_abs_error": 0.001983642578125,
+      "source_max_abs": 8.120515823364258,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_rotation",
+      "spec": "_rotation",
+      "bits": 12,
+      "shape": [
+        20000,
+        4
+      ],
+      "numel": 80000,
+      "dense_mib": 0.30517578125,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0009119372631086043,
+      "mse": 6.967044186012572e-08,
+      "mae": 0.00022857540170662105,
+      "max_abs_error": 0.0004559755325317383,
+      "source_max_abs": 1.866735577583313,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_opacity",
+      "spec": "_opacity",
+      "bits": 8,
+      "shape": [
+        20000
+      ],
+      "numel": 20000,
+      "dense_mib": 0.0762939453125,
+      "stored_mib": 0.019073486328125,
+      "compression_ratio": 4.0,
+      "scale": 0.05341057139118825,
+      "mse": 0.0002356059558223933,
+      "mae": 0.013295764103531837,
+      "max_abs_error": 0.02670419216156006,
+      "source_max_abs": 6.783142566680908,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_sh0",
+      "spec": "_sh0",
+      "bits": 12,
+      "shape": [
+        20000,
+        1,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.0858306884765625,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0006459613631397093,
+      "mse": 3.510373858262028e-08,
+      "mae": 0.00016235197836067528,
+      "max_abs_error": 0.0003229975700378418,
+      "source_max_abs": 1.3222829103469849,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_shN",
+      "spec": "_shN",
+      "bits": 8,
+      "shape": [
+        20000,
+        3,
+        3
+      ],
+      "numel": 180000,
+      "dense_mib": 0.6866455078125,
+      "stored_mib": 0.171661376953125,
+      "compression_ratio": 4.0,
+      "scale": 0.0,
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": 0.0,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "dxyz_bs",
+      "spec": "dxyz_bs",
+      "bits": 16,
+      "shape": [
+        10000,
+        15,
+        3
+      ],
+      "numel": 450000,
+      "dense_mib": 1.71661376953125,
+      "stored_mib": 0.858306884765625,
+      "compression_ratio": 2.0,
+      "scale": 9.07291854366878e-07,
+      "mse": 6.863051251436436e-14,
+      "mae": 2.2689521017582592e-07,
+      "max_abs_error": 4.540197551250458e-07,
+      "source_max_abs": 0.02972923219203949,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "sh0_bs",
+      "spec": "sh0_bs",
+      "bits": 12,
+      "shape": [
+        20000,
+        15,
+        1,
+        3
+      ],
+      "numel": 900000,
+      "dense_mib": 3.4332275390625,
+      "stored_mib": 1.2874603271484375,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0001309436446116736,
+      "mse": 1.4296938077862364e-09,
+      "mae": 3.2746400393079966e-05,
+      "max_abs_error": 6.54757022857666e-05,
+      "source_max_abs": 0.2680416405200958,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "shN_bs",
+      "spec": "shN_bs",
+      "bits": 8,
+      "shape": [
+        20000,
+        15,
+        3,
+        3
+      ],
+      "numel": 2700000,
+      "dense_mib": 10.2996826171875,
+      "stored_mib": 2.574920654296875,
+      "compression_ratio": 4.0,
+      "scale": 0.0,
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": 0.0,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "scaling_bs",
+      "spec": "scaling_bs",
+      "bits": 12,
+      "shape": [
+        20000,
+        15,
+        3
+      ],
+      "numel": 900000,
+      "dense_mib": 3.4332275390625,
+      "stored_mib": 1.2874603271484375,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0004445075930533435,
+      "mse": 1.6474363206953058e-08,
+      "mae": 0.000111156958155334,
+      "max_abs_error": 0.00022225826978683472,
+      "source_max_abs": 0.9099070429801941,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "rotation_bs",
+      "spec": "rotation_bs",
+      "bits": 12,
+      "shape": [
+        20000,
+        15,
+        4
+      ],
+      "numel": 1200000,
+      "dense_mib": 4.57763671875,
+      "stored_mib": 1.71661376953125,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0001550225088755911,
+      "mse": 2.00489314039487e-09,
+      "mae": 3.878185452776961e-05,
+      "max_abs_error": 7.751584053039551e-05,
+      "source_max_abs": 0.31733107566833496,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "opacity_bs",
+      "spec": "opacity_bs",
+      "bits": 8,
+      "shape": [
+        20000,
+        15
+      ],
+      "numel": 300000,
+      "dense_mib": 1.1444091796875,
+      "stored_mib": 0.286102294921875,
+      "compression_ratio": 4.0,
+      "scale": 0.008706440137127253,
+      "mse": 6.318534815363819e-06,
+      "mae": 0.002177322283387184,
+      "max_abs_error": 0.004353217780590057,
+      "source_max_abs": 1.1057178974151611,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "_weights",
+      "spec": "lbs_weights",
+      "bits": 12,
+      "shape": [
+        20000,
+        55
+      ],
+      "numel": 1100000,
+      "dense_mib": 4.1961669921875,
+      "stored_mib": 1.5735626220703125,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.0004874936359127848,
+      "mse": 2.8568067911294293e-09,
+      "mae": 2.023095657932572e-05,
+      "max_abs_error": 0.00024374306667596102,
+      "source_max_abs": 0.9978994727134705,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_gs_invdist",
+      "spec": "feature_interp_weight",
+      "bits": 12,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.0858306884765625,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 22.711595856741575,
+      "mse": 43.35416793823242,
+      "mae": 5.712502956390381,
+      "max_abs_error": 11.355674743652344,
+      "source_max_abs": 46490.63671875,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_gsft_wght",
+      "spec": "feature_interp_weight",
+      "bits": 12,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.0858306884765625,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.00047988328458509275,
+      "mse": 1.9279394081195278e-08,
+      "mae": 0.00012011498620267957,
+      "max_abs_error": 0.00023996829986572266,
+      "source_max_abs": 0.9823210835456848,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_vtft_wght",
+      "spec": "feature_interp_weight",
+      "bits": 12,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.11444091796875,
+      "stored_mib": 0.04291534423828125,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.00048490291580550543,
+      "mse": 1.9373853632487226e-08,
+      "mae": 0.00012044892355334014,
+      "max_abs_error": 0.00024245679378509521,
+      "source_max_abs": 0.9925962686538696,
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_vt",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        10000,
+        7
+      ],
+      "numel": 70000,
+      "dense_mib": 0.5340576171875,
+      "stored_mib": 0.133514404296875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_gs",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.457763671875,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_gsft",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.457763671875,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "medium"
+    },
+    {
+      "tensor": "nbr_vtft",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "medium"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.0.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        512,
+        63
+      ],
+      "numel": 9676800,
+      "dense_mib": 36.9140625,
+      "stored_mib": 4.6142578125,
+      "compression_ratio": 8.0,
+      "scale": 0.21722618171146937,
+      "mse": 0.003972235135734081,
+      "mae": 0.05465332046151161,
+      "max_abs_error": 0.10861308127641678,
+      "source_max_abs": 1.5205832719802856,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.0.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        512
+      ],
+      "numel": 153600,
+      "dense_mib": 0.5859375,
+      "stored_mib": 0.0732421875,
+      "compression_ratio": 8.0,
+      "scale": 0.045231397662843974,
+      "mse": 0.0001706847979221493,
+      "mae": 0.011308280751109123,
+      "max_abs_error": 0.02261560782790184,
+      "source_max_abs": 0.31661978363990784,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.2.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        256,
+        512
+      ],
+      "numel": 39321600,
+      "dense_mib": 150.0,
+      "stored_mib": 18.75,
+      "compression_ratio": 8.0,
+      "scale": 0.11857460226331439,
+      "mse": 0.0008473366615362465,
+      "mae": 0.02458541840314865,
+      "max_abs_error": 0.05928730219602585,
+      "source_max_abs": 0.8300222158432007,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.2.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.03662109375,
+      "compression_ratio": 8.0,
+      "scale": 0.05252320000103542,
+      "mse": 0.00022182732936926186,
+      "mae": 0.012795703485608101,
+      "max_abs_error": 0.02626095712184906,
+      "source_max_abs": 0.3676624000072479,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.4.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "numel": 19660800,
+      "dense_mib": 75.0,
+      "stored_mib": 9.375,
+      "compression_ratio": 8.0,
+      "scale": 0.10977506637573242,
+      "mse": 0.0010626532603055239,
+      "mae": 0.02833203598856926,
+      "max_abs_error": 0.05488753318786621,
+      "source_max_abs": 0.768425464630127,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.4.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.03662109375,
+      "compression_ratio": 8.0,
+      "scale": 0.07492603574480329,
+      "mse": 0.00046062201727181673,
+      "mae": 0.018518781289458275,
+      "max_abs_error": 0.03746270388364792,
+      "source_max_abs": 0.524482250213623,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.6.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "numel": 19660800,
+      "dense_mib": 75.0,
+      "stored_mib": 9.375,
+      "compression_ratio": 8.0,
+      "scale": 0.13166861023221696,
+      "mse": 0.0012918896973133087,
+      "mae": 0.030921194702386856,
+      "max_abs_error": 0.06583429872989655,
+      "source_max_abs": 0.9216802716255188,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.6.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        256
+      ],
+      "numel": 76800,
+      "dense_mib": 0.29296875,
+      "stored_mib": 0.03662109375,
+      "compression_ratio": 8.0,
+      "scale": 0.09113096339362008,
+      "mse": 0.0007297449046745896,
+      "mae": 0.023651981726288795,
+      "max_abs_error": 0.04556484892964363,
+      "source_max_abs": 0.6379167437553406,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.8.weight",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        30,
+        256
+      ],
+      "numel": 2304000,
+      "dense_mib": 8.7890625,
+      "stored_mib": 1.0986328125,
+      "compression_ratio": 8.0,
+      "scale": 0.13761788606643677,
+      "mse": 0.001406692317686975,
+      "mae": 0.032044343650341034,
+      "max_abs_error": 0.06880892813205719,
+      "source_max_abs": 0.9633252024650574,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "encoder_feat_params.layers.8.bias",
+      "spec": "pose_mlp_weight",
+      "bits": 4,
+      "shape": [
+        300,
+        30
+      ],
+      "numel": 9000,
+      "dense_mib": 0.034332275390625,
+      "stored_mib": 0.004291534423828125,
+      "compression_ratio": 8.0,
+      "scale": 0.14138607467923844,
+      "mse": 0.0016446443041786551,
+      "mae": 0.03505770489573479,
+      "max_abs_error": 0.07068422436714172,
+      "source_max_abs": 0.9897025227546692,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_xyz",
+      "spec": "_xyz",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 2.0,
+      "scale": 3.656968608542685e-05,
+      "mse": 1.1163214796994225e-10,
+      "mae": 9.14511656446848e-06,
+      "max_abs_error": 1.8298625946044922e-05,
+      "source_max_abs": 1.1982789039611816,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "xyz_offset",
+      "spec": "xyz_offset",
+      "bits": 12,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.0858306884765625,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 0.004404539938490159,
+      "mse": 1.6142053027579095e-06,
+      "mae": 0.001098657725378871,
+      "max_abs_error": 0.002202272415161133,
+      "source_max_abs": 9.016093254089355,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "dxyz_vt",
+      "spec": "dxyz_vt",
+      "bits": 12,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.11444091796875,
+      "stored_mib": 0.04291534423828125,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 2.6722309877072305e-05,
+      "mse": 5.91501223001778e-11,
+      "mae": 6.653481705143349e-06,
+      "max_abs_error": 1.3360957382246852e-05,
+      "source_max_abs": 0.054700568318367004,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_scaling",
+      "spec": "_scaling",
+      "bits": 8,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": 0.06394106947530911,
+      "mse": 0.00034025360946543515,
+      "mae": 0.01597217284142971,
+      "max_abs_error": 0.03197050094604492,
+      "source_max_abs": 8.120515823364258,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_rotation",
+      "spec": "_rotation",
+      "bits": 8,
+      "shape": [
+        20000,
+        4
+      ],
+      "numel": 80000,
+      "dense_mib": 0.30517578125,
+      "stored_mib": 0.0762939453125,
+      "compression_ratio": 4.0,
+      "scale": 0.014698705335301676,
+      "mse": 1.798633275029715e-05,
+      "mae": 0.0036722603254020214,
+      "max_abs_error": 0.007349267601966858,
+      "source_max_abs": 1.866735577583313,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_opacity",
+      "spec": "_opacity",
+      "bits": 8,
+      "shape": [
+        20000
+      ],
+      "numel": 20000,
+      "dense_mib": 0.0762939453125,
+      "stored_mib": 0.019073486328125,
+      "compression_ratio": 4.0,
+      "scale": 0.05341057139118825,
+      "mse": 0.0002356059558223933,
+      "mae": 0.013295764103531837,
+      "max_abs_error": 0.02670419216156006,
+      "source_max_abs": 6.783142566680908,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_sh0",
+      "spec": "_sh0",
+      "bits": 8,
+      "shape": [
+        20000,
+        1,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": 0.010411676459425078,
+      "mse": 9.04106127563864e-06,
+      "mae": 0.00260619237087667,
+      "max_abs_error": 0.005205810070037842,
+      "source_max_abs": 1.3222829103469849,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_shN",
+      "spec": "_shN",
+      "bits": 6,
+      "shape": [
+        20000,
+        3,
+        3
+      ],
+      "numel": 180000,
+      "dense_mib": 0.6866455078125,
+      "stored_mib": 0.12874603271484375,
+      "compression_ratio": 5.333333333333333,
+      "scale": 0.0,
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": 0.0,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "dxyz_bs",
+      "spec": "dxyz_bs",
+      "bits": 12,
+      "shape": [
+        10000,
+        15,
+        3
+      ],
+      "numel": 450000,
+      "dense_mib": 1.71661376953125,
+      "stored_mib": 0.6437301635742188,
+      "compression_ratio": 2.6666666666666665,
+      "scale": 1.4523318120195159e-05,
+      "mse": 1.7575307528772122e-11,
+      "mae": 3.630847231761436e-06,
+      "max_abs_error": 7.26175494492054e-06,
+      "source_max_abs": 0.02972923219203949,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "sh0_bs",
+      "spec": "sh0_bs",
+      "bits": 8,
+      "shape": [
+        20000,
+        15,
+        1,
+        3
+      ],
+      "numel": 900000,
+      "dense_mib": 3.4332275390625,
+      "stored_mib": 0.858306884765625,
+      "compression_ratio": 4.0,
+      "scale": 0.002110564098583432,
+      "mse": 3.710994178618421e-07,
+      "mae": 0.0005275287549011409,
+      "max_abs_error": 0.0010552778840065002,
+      "source_max_abs": 0.2680416405200958,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "shN_bs",
+      "spec": "shN_bs",
+      "bits": 6,
+      "shape": [
+        20000,
+        15,
+        3,
+        3
+      ],
+      "numel": 2700000,
+      "dense_mib": 10.2996826171875,
+      "stored_mib": 1.9311904907226562,
+      "compression_ratio": 5.333333333333333,
+      "scale": 0.0,
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": 0.0,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "scaling_bs",
+      "spec": "scaling_bs",
+      "bits": 8,
+      "shape": [
+        20000,
+        15,
+        3
+      ],
+      "numel": 900000,
+      "dense_mib": 3.4332275390625,
+      "stored_mib": 0.858306884765625,
+      "compression_ratio": 4.0,
+      "scale": 0.00716462238567082,
+      "mse": 4.272534624760738e-06,
+      "mae": 0.0017900369130074978,
+      "max_abs_error": 0.003582313656806946,
+      "source_max_abs": 0.9099070429801941,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "rotation_bs",
+      "spec": "rotation_bs",
+      "bits": 8,
+      "shape": [
+        20000,
+        15,
+        4
+      ],
+      "numel": 1200000,
+      "dense_mib": 4.57763671875,
+      "stored_mib": 1.1444091796875,
+      "compression_ratio": 4.0,
+      "scale": 0.002498669887152244,
+      "mse": 5.205758952797623e-07,
+      "mae": 0.000624803185928613,
+      "max_abs_error": 0.0012493319809436798,
+      "source_max_abs": 0.31733107566833496,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "opacity_bs",
+      "spec": "opacity_bs",
+      "bits": 6,
+      "shape": [
+        20000,
+        15
+      ],
+      "numel": 300000,
+      "dense_mib": 1.1444091796875,
+      "stored_mib": 0.21457672119140625,
+      "compression_ratio": 5.333333333333333,
+      "scale": 0.03566831927145681,
+      "mse": 0.00010657338134478778,
+      "mae": 0.008948360569775105,
+      "max_abs_error": 0.017834126949310303,
+      "source_max_abs": 1.1057178974151611,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "_weights",
+      "spec": "lbs_weights",
+      "bits": 8,
+      "shape": [
+        20000,
+        55
+      ],
+      "numel": 1100000,
+      "dense_mib": 4.1961669921875,
+      "stored_mib": 1.049041748046875,
+      "compression_ratio": 4.0,
+      "scale": 0.007857476163098193,
+      "mse": 4.3641696834129107e-07,
+      "mae": 0.00018474138050805777,
+      "max_abs_error": 0.003928720951080322,
+      "source_max_abs": 0.9978994727134705,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_gs_invdist",
+      "spec": "feature_interp_weight",
+      "bits": 8,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": 366.06800565944883,
+      "mse": 13295.0185546875,
+      "mae": 110.2260513305664,
+      "max_abs_error": 183.01605224609375,
+      "source_max_abs": 46490.63671875,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_gsft_wght",
+      "spec": "feature_interp_weight",
+      "bits": 8,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": 0.007734811681462085,
+      "mse": 4.969041583535727e-06,
+      "mae": 0.0019290545023977757,
+      "max_abs_error": 0.0038672983646392822,
+      "source_max_abs": 0.9823210835456848,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_vtft_wght",
+      "spec": "feature_interp_weight",
+      "bits": 8,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.11444091796875,
+      "stored_mib": 0.0286102294921875,
+      "compression_ratio": 4.0,
+      "scale": 0.007815718650817871,
+      "mse": 5.077478363091359e-06,
+      "mae": 0.0019505366217345,
+      "max_abs_error": 0.003907829523086548,
+      "source_max_abs": 0.9925962686538696,
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_vt",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        10000,
+        7
+      ],
+      "numel": 70000,
+      "dense_mib": 0.5340576171875,
+      "stored_mib": 0.133514404296875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_gs",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.457763671875,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_gsft",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        20000,
+        3
+      ],
+      "numel": 60000,
+      "dense_mib": 0.457763671875,
+      "stored_mib": 0.11444091796875,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "aggressive"
+    },
+    {
+      "tensor": "nbr_vtft",
+      "spec": "knn_neighbor_index",
+      "bits": 16,
+      "shape": [
+        10000,
+        3
+      ],
+      "numel": 30000,
+      "dense_mib": 0.2288818359375,
+      "stored_mib": 0.057220458984375,
+      "compression_ratio": 4.0,
+      "scale": "",
+      "mse": 0.0,
+      "mae": 0.0,
+      "max_abs_error": 0.0,
+      "source_max_abs": "",
+      "scheme": "aggressive"
+    }
+  ],
+  "summary_rows": [
+    {
+      "scheme": "baseline",
+      "dense_mib": 0.0,
+      "stored_mib": 0.0,
+      "compression_ratio": 1.0,
+      "space_saved_percent": 0.0
+    },
+    {
+      "scheme": "conservative",
+      "dense_mib": 380.3520202636719,
+      "stored_mib": 189.7563934326172,
+      "compression_ratio": 2.004422688391448,
+      "space_saved_percent": 50.11032324711404
+    },
+    {
+      "scheme": "medium",
+      "dense_mib": 380.3520202636719,
+      "stored_mib": 97.78213500976562,
+      "compression_ratio": 3.8897905044278858,
+      "space_saved_percent": 74.29167460659734
+    },
+    {
+      "scheme": "aggressive",
+      "dense_mib": 380.3520202636719,
+      "stored_mib": 51.244258880615234,
+      "compression_ratio": 7.42233429797054,
+      "space_saved_percent": 86.52714954817615
+    }
+  ],
+  "variant_model_dirs": {
+    "baseline": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/model_dirs/baseline",
+    "conservative": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/model_dirs/conservative",
+    "medium": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/model_dirs/medium",
+    "aggressive": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/model_dirs/aggressive"
+  }
+}

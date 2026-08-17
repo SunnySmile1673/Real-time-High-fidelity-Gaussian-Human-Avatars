@@ -1,0 +1,4 @@
+﻿comparison,mae,rmse,max_abs_error
+FP32_baseline_vs_original_INT,0.06818678994208685,0.09729950694243526,1.5192808586886324
+FP32_baseline_vs_vectorized_INT,0.06818678994208685,0.09729950694243526,1.5192808586886324
+original_INT_vs_vectorized_INT,0.0,0.0,0.0

@@ -1,0 +1,244 @@
+{
+  "created_at": "2026-08-01 19:59:31",
+  "hostname": "autodl-container-408647b09e-793fa746",
+  "workspace": "/root/autodl-tmp/mmlphuman",
+  "experiment_dir": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment",
+  "checkpoint_scope": "12w checkpoint artifacts: chkpnt120000.pth",
+  "data_policy": "No fabricated data. Existing results and simulations are explicitly labeled.",
+  "copied_files": [
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/results/small_mlp_render_metrics.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/small_mlp/small_mlp_render_metrics.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/results/small_mlp_resource_summary.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/small_mlp/small_mlp_resource_summary.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/results/small_mlp_coeff_metrics.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/small_mlp/small_mlp_coeff_metrics.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/results/small_mlp_summary.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/small_mlp/small_mlp_summary.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/results/render_metrics_codebook.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/codebook/render_metrics_codebook.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/results/codebook_stats.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/codebook/codebook_stats.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/results/codebook_stats.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/codebook/codebook_stats.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/results/basis_size_baseline.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/codebook/basis_size_baseline.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/results/render_metrics_mixed_precision.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/mixed_precision/render_metrics_mixed_precision.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/results/quantization_storage_summary.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/mixed_precision/quantization_storage_summary.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/results/quantization_tensor_stats.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/mixed_precision/quantization_tensor_stats.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/results/quantization_stats.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/mixed_precision/quantization_stats.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/results/summary.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/part_cache/summary.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/results/summary.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/part_cache/summary.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/results/cache_trace_baseline.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/per_frame/cache/cache_trace_baseline.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/results/cache_trace_cache_aggressive.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/per_frame/cache/cache_trace_cache_aggressive.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/results/cache_trace_cache_medium.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/per_frame/cache/cache_trace_cache_medium.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/results/cache_trace_cache_safe.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/per_frame/cache/cache_trace_cache_safe.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/results/summary_metrics.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/pose_tile_skip/summary_metrics.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/results/per_frame_metrics.csv",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/pose_tile_skip/per_frame_metrics.csv"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/results/leakage_check.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/pose_tile_skip/leakage_check.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/configs/final_config.json",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/results/pose_tile_skip/final_config.json"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/figures/comparison_00000000.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/codebook_comparison_00000000.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/figures/comparison_00000020.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/codebook_comparison_00000020.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/figures/comparison_00000040.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/codebook_comparison_00000040.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/figures/comparison_00000060.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/codebook_comparison_00000060.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/figures/comparison_00000000.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/mixed_precision_comparison_00000000.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/figures/comparison_00000020.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/mixed_precision_comparison_00000020.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/figures/comparison_00000040.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/mixed_precision_comparison_00000040.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/figures/comparison_00000060.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/mixed_precision_comparison_00000060.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/figures/comparison_00000000.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/small_mlp_comparison_00000000.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/figures/comparison_00000020.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/small_mlp_comparison_00000020.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/figures/comparison_00000040.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/small_mlp_comparison_00000040.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/figures/comparison_00000060.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/small_mlp_comparison_00000060.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/figures/comparison_00000000.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/part_cache_comparison_00000000.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/figures/comparison_00000020.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/part_cache_comparison_00000020.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/figures/comparison_00000040.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/part_cache_comparison_00000040.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/figures/comparison_00000060.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/part_cache_comparison_00000060.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/main_test_pose_joint_capsule_00001680_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_main_test_pose_joint_capsule_00001680_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/stress_motion_pose_joint_capsule_00002320_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_stress_motion_pose_joint_capsule_00002320_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/train_fit_sanity_pose_joint_capsule_00000000_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_train_fit_sanity_pose_joint_capsule_00000000_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/validation_pose_joint_capsule_00000900_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_validation_pose_joint_capsule_00000900_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/validation_pose_joint_capsule_00000919_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_validation_pose_joint_capsule_00000919_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/validation_pose_joint_capsule_00000920_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_validation_pose_joint_capsule_00000920_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/validation_pose_joint_capsule_00000921_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_validation_pose_joint_capsule_00000921_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/validation_pose_joint_capsule_00000967_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_validation_pose_joint_capsule_00000967_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/figures/validation_pose_joint_capsule_00000969_cam00_overlay.png",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/figures/pose_tile_skip_validation_pose_joint_capsule_00000969_cam00_overlay.png"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/run_codebook_experiment.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/codebook/run_codebook_experiment.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/codebook_experiment/codebook_experiment_tools.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/codebook/codebook_experiment_tools.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/run_mixed_precision_quant_experiment.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/mixed_precision/run_mixed_precision_quant_experiment.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/mixed_precision_quant_experiment/mixed_precision_quant_tools.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/mixed_precision/mixed_precision_quant_tools.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/small_mlp_experiment/代码/small_mlp_experiment.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/small_mlp/small_mlp_experiment.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/run_runtime_part_pose_cache_experiment.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/part_cache/run_runtime_part_pose_cache_experiment.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/runtime_part_pose_cache_experiment/runtime_part_pose_cache.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/part_cache/runtime_part_pose_cache.py"
+    },
+    {
+      "src": "/root/autodl-tmp/mmlphuman/pose_tile_skip_experiment/code/run_pose_tile_skip_experiment.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/pose_tile_skip/run_pose_tile_skip_experiment.py"
+    },
+    {
+      "src": "innovation_ablation_experiment/代码/summary/run_innovation_ablation_summary.py",
+      "dst": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/代码/summary/run_innovation_ablation_summary.py",
+      "note": "same file, skipped copy"
+    }
+  ],
+  "commands": [
+    "python innovation_ablation_experiment/代码/summary/run_innovation_ablation_summary.py"
+  ],
+  "notes": [
+    "E7 white jacket combined pipeline has actual-render PSNR/SSIM from the combined script.",
+    "Other full combined pipeline variants are not filled unless actually run.",
+    "Variable-K metrics are cycle-level simulation, not RTL synthesis.",
+    "LPIPS/FID remain N/A where source experiments did not compute them."
+  ]
+}

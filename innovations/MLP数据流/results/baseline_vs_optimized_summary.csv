@@ -1,0 +1,7 @@
+﻿metric,baseline,optimized,unit
+part_id_switches,238,5,switches/frame
+weight_continuity_ratio,0.9375006180779392,1.0,ratio
+mean_weight_burst,16,64,INT8 words/transaction
+runtime_address_fields,5,2,estimated fields
+part_feature_external_loads,300,6,vectors/frame
+adapter_cycles,24000,24000,theoretical cycles

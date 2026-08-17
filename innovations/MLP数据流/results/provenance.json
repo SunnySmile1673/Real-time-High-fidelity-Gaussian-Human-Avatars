@@ -1,0 +1,28 @@
+{
+  "experiment": "white jacket man pose-part-aware vectorized MLP dataflow",
+  "started_utc": "2026-08-11T12:27:30.522904+00:00",
+  "small_mlp_checkpoint": "/root/autodl-tmp/mmlphuman/small_mlp_sparsity_white_jacket_20260806/results_generalization_v2/checkpoints/smallmlp_medium.pth",
+  "small_mlp_checkpoint_sha256": "b3ea20631bd68e1bfe6c731431013aa456b3bcc95d35c30448d07e45baf33152",
+  "source_gaussian_checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+  "source_gaussian_checkpoint_sha256": "137762035c7bf8b025e5b4c2c62bda6f826393617b88e4ea4b0a2c27c88fa27d",
+  "source_model_config": "/root/autodl-tmp/models/white_jacket_man_full/config.yaml",
+  "script_path": "/root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment/代码/run_white_jacket_vectorized_dataflow.py",
+  "script_sha256": "72ad21bd8d9b47e74d425463b68ded3be05151bdf0d5006224e2f237fa8ed2bb",
+  "run_command": "/root/miniconda3/envs/mmlphuman/bin/python /root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment/代码/run_white_jacket_vectorized_dataflow.py",
+  "python_executable": "/root/miniconda3/envs/mmlphuman/bin/python",
+  "python_version": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "platform": "Linux-5.15.0-91-generic-x86_64-with-glibc2.31",
+  "torch_version": "2.4.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "original_sources_modified": false,
+  "finished_utc": "2026-08-11T12:27:48.792156+00:00",
+  "overall_passed": true,
+  "output_root": "/root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment",
+  "manifest_finalized_utc": "2026-08-11T12:27:49.840759+00:00",
+  "manifest_finalizer": {
+    "path": "/root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment/代码/finalize_white_jacket_manifest.py",
+    "sha256": "ad89c2fd74a9542bfe22be1407089428dd01e98853604d831d459e4287e2f0ac",
+    "command": "/root/miniconda3/envs/mmlphuman/bin/python /root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment/代码/finalize_white_jacket_manifest.py /root/autodl-tmp/mmlphuman/vectorized_mlp_dataflow_white_jacket_experiment"
+  }
+}

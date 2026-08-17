@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "name": "dxyz_bs",
+      "shape": [
+        10000,
+        15,
+        3
+      ],
+      "dtype": "torch.float32",
+      "numel": 450000,
+      "bytes": 1800000,
+      "mb": 1.71661376953125
+    },
+    {
+      "name": "sh0_bs",
+      "shape": [
+        20000,
+        15,
+        1,
+        3
+      ],
+      "dtype": "torch.float32",
+      "numel": 900000,
+      "bytes": 3600000,
+      "mb": 3.4332275390625
+    },
+    {
+      "name": "shN_bs",
+      "shape": [
+        20000,
+        15,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "numel": 2700000,
+      "bytes": 10800000,
+      "mb": 10.2996826171875
+    },
+    {
+      "name": "scaling_bs",
+      "shape": [
+        20000,
+        15,
+        3
+      ],
+      "dtype": "torch.float32",
+      "numel": 900000,
+      "bytes": 3600000,
+      "mb": 3.4332275390625
+    },
+    {
+      "name": "rotation_bs",
+      "shape": [
+        20000,
+        15,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1200000,
+      "bytes": 4800000,
+      "mb": 4.57763671875
+    },
+    {
+      "name": "opacity_bs",
+      "shape": [
+        20000,
+        15
+      ],
+      "dtype": "torch.float32",
+      "numel": 300000,
+      "bytes": 1200000,
+      "mb": 1.1444091796875
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+seed: 0
+detect_anomaly: false
+test_iterations: []
+checkpoint_iterations:
+- 40000
+- 80000
+smpl_pkl_path: ./smpl_model/smplx/SMPLX_NEUTRAL.npz
+background:
+- 1.0
+- 1.0
+- 1.0
+random_background: true
+train_cam_ids:
+- 0
+num_train_frame: 1901
+begin_ith_frame: 0
+frame_interval: 1
+image_scaling: 1
+data_in_memory: false
+num_workers: 4
+test:
+  cam_ids:
+  - 0
+  num_frame: 80
+  begin_ith_frame: 0
+  frame_interval: 1
+  image_scaling: 1
+  is_test: false
+  test_speed: false
+iterations: 120000
+position_lr: 0.00016
+opacity_lr: 0.0005
+scaling_lr: 0.0005
+rotation_lr: 0.0005
+color_lr: 0.0005
+xyz_offset_lr: 0.001
+encoder_lr: 0.0005
+iteration_sh_degree: 250000
+lambda_lpips: 0.1
+iteration_lpips: 39000
+iteration_lpips_random_patch: 300000
+lambda_scaling: 1
+scaling_threshold: 0.01
+lambda_dxyz_smooth: 0.1
+init_num_gs: 200000
+num_verts: 10000
+num_features: 300
+iteration_dxyz_basis: 2000
+iteration_gsparam_basis: 2000
+data_dir: /root/autodl-tmp/dataset/subject02/subject02
+out_dir: /root/autodl-tmp/models/white_jacket_man_full
+ip: 127.0.0.1
+port: 23666

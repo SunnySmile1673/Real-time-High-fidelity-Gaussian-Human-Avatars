@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-08-01 19:56:58",
+  "host": "autodl-container-408647b09e-793fa746",
+  "repo_dir": "/root/autodl-tmp/mmlphuman",
+  "source_model_dir": "/root/autodl-tmp/models/white_jacket_man_full",
+  "checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+  "data_dir": "/root/autodl-tmp/dataset/subject02/subject02",
+  "num_render_frames": 80,
+  "cam_id": 0,
+  "baseline_model_dir": "/root/autodl-tmp/models/white_jacket_man_full",
+  "combined_model_dir": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/combined_pipeline/model_dirs/balanced_all_innovations",
+  "small_mlp_script": "/root/autodl-tmp/mmlphuman/small_mlp_generalization_v2_paper_config_cam00.py",
+  "student_checkpoint": "/root/autodl-tmp/mmlphuman/small_mlp_paper_config_cam00_white_jacket_120k/results_generalization_v2/checkpoints/smallmlp_medium.pth",
+  "cache_preset": "cache_medium",
+  "image_quality_data_source": "actual_render",
+  "variable_k_data_source": "existing_cycle_simulation",
+  "pose_tile_skip_data_source": "existing_pose_tile_skip_result",
+  "lpips_fid": "N/A; dependencies/official full evaluation path not run in this combined script"
+}

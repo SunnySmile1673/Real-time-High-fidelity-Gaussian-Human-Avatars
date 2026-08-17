@@ -1,0 +1,15 @@
+{
+  "source_checkpoint": "/root/autodl-tmp/models/white_jacket_man_full/chkpnt120000.pth",
+  "combined_model_dir": "/root/autodl-tmp/mmlphuman/innovation_ablation_experiment/combined_pipeline/model_dirs/balanced_all_innovations",
+  "mixed_precision_scheme": "medium",
+  "codebook_scheme": "sh_opacity",
+  "codebook_k": 128,
+  "quant_storage": {
+    "dense_mib": 654.3235778808594,
+    "stored_mib": 186.27357482910156,
+    "compression_ratio": 3.5127021021697504,
+    "space_saved_percent": 71.53188710815208
+  },
+  "codebook_storage_mib": 8.58941650390625,
+  "codebook_compression_ratio": 17.320523843699593
+}

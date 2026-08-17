@@ -1,0 +1,17 @@
+split,method,frames,psnr_mean,ssim_mean,psnr_drop_vs_baseline_mean,psnr_drop_vs_baseline_p95,psnr_drop_vs_baseline_max,ssim_drop_vs_baseline_mean,worst_frame_id_by_psnr_drop,fps
+train_fit_probe,baseline,80,21.401469851446908,0.9645066600839156,0.0,0.0,0.0,0.0,0,1.4736244449127704
+train_fit_probe,smallmlp_safe,80,21.413245458756336,0.9645124347823388,-0.011775607309429637,-0.0016215294962838918,0.0011543109456617628,-5.774698423197111e-06,34,1.471618894190749
+train_fit_probe,smallmlp_medium,80,21.400931209702314,0.9644973573930926,0.000538641744594015,0.014937891304764497,0.02102575241447724,9.302690823112524e-06,53,1.502833432026515
+train_fit_probe,smallmlp_aggressive,80,21.405154704537654,0.9644849505985762,-0.003684853090748863,0.013927977489053233,0.0161188486068653,2.1709485339381496e-05,34,1.4827363374028486
+near_heldout,baseline,0,nan,nan,nan,nan,nan,nan,-1,nan
+near_heldout,smallmlp_safe,0,nan,nan,nan,nan,nan,nan,-1,nan
+near_heldout,smallmlp_medium,0,nan,nan,nan,nan,nan,nan,-1,nan
+near_heldout,smallmlp_aggressive,0,nan,nan,nan,nan,nan,nan,-1,nan
+main_heldout_motion,baseline,0,nan,nan,nan,nan,nan,nan,-1,nan
+main_heldout_motion,smallmlp_safe,0,nan,nan,nan,nan,nan,nan,-1,nan
+main_heldout_motion,smallmlp_medium,0,nan,nan,nan,nan,nan,nan,-1,nan
+main_heldout_motion,smallmlp_aggressive,0,nan,nan,nan,nan,nan,nan,-1,nan
+stress_heldout_motion,baseline,0,nan,nan,nan,nan,nan,nan,-1,nan
+stress_heldout_motion,smallmlp_safe,0,nan,nan,nan,nan,nan,nan,-1,nan
+stress_heldout_motion,smallmlp_medium,0,nan,nan,nan,nan,nan,nan,-1,nan
+stress_heldout_motion,smallmlp_aggressive,0,nan,nan,nan,nan,nan,nan,-1,nan

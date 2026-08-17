@@ -1,0 +1,4 @@
+estimated_color_ops,method
+9600000,baseline
+600000,paper_color_lut
+600000,sh0_only_static

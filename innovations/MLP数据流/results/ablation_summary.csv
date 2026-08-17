@@ -1,0 +1,6 @@
+﻿configuration,rom_layout,anchor_reorder,micro_op_table,part_feature_switches,physical_weight_continuity_ratio,mean_weight_burst_words,micro_op_expanded_bytes,micro_op_compressed_bytes,adapter_cycles,array_slot_utilization
+baseline,False,False,False,238,0.9375006180779392,16,0,0,24000,0.9875
+ablation_rom_layout,True,False,False,238,1.0,64,0,0,24000,0.9875
+ablation_anchor_reorder,False,True,False,5,0.9375006180779392,16,0,0,24000,0.9875
+ablation_micro_op,False,False,True,238,0.9375006180779392,16,384000,5544,24000,0.9875
+full,True,True,True,5,1.0,64,384000,5544,24000,0.9875

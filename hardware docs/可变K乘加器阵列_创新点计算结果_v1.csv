@@ -1,0 +1,43 @@
+section,item,scenario,k_mode,value_shape,objects,output_elements_per_object,multiplications,cycles_per_16lane_group,assumed_groups,assumed_freq_mhz,time_ms,area_mac_lanes,area_saving_pct,time_overhead_pct,notes
+assumption,N_gaussians,baseline,,,,200000,,,,,,,,,"目标硬件文档中的 Gaussian 数量假设"
+assumption,C_control_points,baseline,,,,10000,,,,,,,,,"目标硬件文档中的 control point 数量假设"
+assumption,basis_count,baseline,,,,15,,,,,,,,,"源码 num_basis=num_vt_basis=15"
+assumption,mac_array_group,baseline,,,,16,,,,,,,,,"一个可变 K 阵列组含 16 个 MAC lane"
+assumption,parallel_groups,baseline,,,,16,,,,,,,,,"时间估计假设并行部署 16 个 16-lane 阵列组"
+assumption,frequency,baseline,,,,500,,,,,,,,,"时间估计假设工作频率 500 MHz"
+assumption,cycle_model,baseline,,,,,,,,,,,,,"所有时间均为理论 MAC 周期估算，不计片外访存等待、SRAM bank conflict、控制开销、pipeline flush、量化/反量化和特殊函数单元开销"
+assumption,area_model,baseline,,,,,,,,,,,,,"面积收益用 MAC lane 数量近似衡量，不代表总芯片面积；总面积还包含 SRAM、buffer、DMA、控制逻辑、特殊函数单元和互连"
+assumption,k15_mapping,baseline,K=15,,,,,,,,,,,,"K=15 模式用 16 个 lane 中的 15 个做 basis 加权乘加，1 个 lane 轮空"
+assumption,k3_mapping,baseline,K=3,,,,,,,,,,,,"K=3 模式将 15 个有效 lane 视作 5 个三路 PE，可并行处理 5 个独立 K=3 任务，1 个 lane 轮空"
+assumption,k4_mapping,baseline,K=4,,,,,,,,,,,,"K=4 LBS 矩阵混合时，16 个 lane 对应 4x4 矩阵的 16 个元素；对 4 个骨骼矩阵分 4 个累加周期完成"
+assumption,lbs_sparsity,baseline,K=4,,,,,,,,,,,,"LBS 采用硬件方案中的稀疏 K=4 骨骼权重；不按源码 dense skinning weights 估算"
+assumption,matrix_transform_unit,baseline,,,,16,,,,,,,,,"假设 xyz 变换和 covariance 变换由独立 Matrix Transform Unit 完成，并粗略等效为 16 个 MAC lane"
+assumption,codebook_effective_scenario,codebook_shN_skip_effective,,,,,,,,,,,,,"码本有效场景不是严格等同于真实运行一定跳过 shN；它基于 120k checkpoint 中 shN_bs MSE=0 的实验现象，估计 shN 相关计算可被跳过、压缩或极低成本处理"
+assumption,overlap_model,dedicated_arrays,,,,,,,,,,,,,"专用两套 weighted 阵列时，假设 basis/3NN weighted stages 和 LBS matrix mix 能跨 Gaussian 流水重叠，因此 weighted 时间近似取 max(basis_time,lbs_mix_time)"
+assumption,shared_model,shared_variable_K_array,,,,,,,,,,,,,"共享可变 K 阵列时，假设 basis/3NN weighted stages 与 LBS matrix mix 在同一阵列上分阶段串行执行，因此时间近似为二者相加"
+stage,A_anchor_to_gaussian_attr_coeff,baseline,K=3,vector15,200000,15,9000000,600000,16,500,0.075,,,,3NN 插值得到每个 Gaussian 的 15 维属性系数；5 个三路 PE 可并行处理 5 个 K=3 reduction
+stage,B_gaussian_attr_basis_delta,dense_all_attr,K=15,attr_dim20,200000,20,60000000,4000000,16,500,0.5,,,,属性维度按 scaling3+rotation4+opacity1+sh0_3+shN_9=20 估计
+stage,B_gaussian_attr_basis_delta,codebook_shN_skip_effective,K=15,attr_dim11,200000,11,33000000,2200000,16,500,0.275,,,,码本实验中 shN_bs 在 120k checkpoint 上 MSE=0；此行估计 shN 可跳过或极低成本时的有效计算
+stage,C_anchor_to_control_point_pos_coeff,baseline,K=3,vector15,10000,15,450000,30000,16,500,0.00375,,,,3NN 插值得到每个 control point 的 15 维位移系数
+stage,D_control_point_dxyz_basis_delta,baseline,K=15,vector3,10000,3,450000,30000,16,500,0.00375,,,,control point 的 dxyz basis 求 delta
+stage,E_control_point_to_gaussian_dxyz,baseline,K=3,vector3,200000,3,1800000,120000,16,500,0.015,,,,control point 位移插值到 Gaussian；权重建议离线归一化
+stage,F_LBS_bone_matrix_mix,sparse_K4,K=4,matrix4x4,200000,16,12800000,800000,16,500,0.1,,,,K=4 时 16 个 lane 对应 4x4 矩阵元素；每个元素累加 4 个骨骼，按 4 cycle/Gaussian 估计
+stage,G_LBS_xyz_transform,matrix_unit,not_weighted,matrix4xvector4,200000,3,2400000,200000,16,500,0.025,,,,不是加权混合；建议由 Matrix Transform Unit 完成；按每 Gaussian 12 乘法、16 lane 约 1 cycle 估计
+stage,H_LBS_covariance_transform,matrix_unit,not_weighted,3x3_two_matmul,200000,9,10800000,800000,16,500,0.1,,,,不是加权混合；R*cov*R^T 按两个 3x3 矩阵乘约 54 乘法、16 lane 约 4 cycle/Gaussian 估计
+subtotal,basis_related_weighted,dense_all_attr,K=3_and_K=15,mixed,210000,,71700000,4780000,16,500,0.5975,,,,A+B(dense)+C+D+E；代表 basis 与插值相关的 weighted MAC 总压力
+subtotal,basis_related_weighted,codebook_shN_skip_effective,K=3_and_K=15,mixed,210000,,44700000,2980000,16,500,0.3725,,,,A+B(codebook effective)+C+D+E；码本化后 basis 访存下降且 shN 可跳过时的有效估计
+subtotal,LBS_related_total,sparse_K4_plus_matrix,K=4_plus_matrix,mixed,200000,,26000000,1800000,16,500,0.225,,,,F+G+H；LBS 矩阵混合、xyz 变换和 covariance 变换总估计
+subtotal,weighted_array_total,dense_shared_schedule,K=3_K15_K4,mixed,,,84500000,5580000,16,500,0.6975,,,,A+B(dense)+C+D+E+F；同一套可变 K weighted array 串行跑 weighted stages
+subtotal,weighted_array_total,codebook_effective_shared_schedule,K=3_K15_K4,mixed,,,57500000,3780000,16,500,0.4725,,,,A+B(codebook effective)+C+D+E+F；码本有效场景下同一套可变 K weighted array 串行跑 weighted stages
+tradeoff,weighted_arrays_area,dedicated_basis_plus_lbs_mix,baseline,,,,,,,,,,32,0,,两套 weighted MAC 阵列：一套给 basis/3NN，一套给 LBS matrix mix；不含 Matrix Transform Unit
+tradeoff,weighted_arrays_area,shared_variable_K_array,baseline,,,,,,,,,,16,50,,一套 16-lane 可变 K 阵列复用 K=3/K=15/K=4；weighted MAC lane 面积约省 50%
+tradeoff,backend_mac_area_with_matrix_unit,dedicated_weighted_plus_matrix,baseline,,,,,,,,,,48,0,,假设 Matrix Transform Unit 也约 16 lane；总 MAC lane=16 basis +16 LBS mix +16 matrix
+tradeoff,backend_mac_area_with_matrix_unit,shared_weighted_plus_matrix,baseline,,,,,,,,,,32,33.333,,总 MAC lane=16 shared weighted +16 matrix；后端 MAC lane 面积约省 33.3%
+tradeoff,weighted_time,dense_dedicated_overlap,baseline,,,,,4780000,16,500,0.5975,,,0,"专用两套 weighted 阵列时，basis weighted stages 与 LBS matrix mix 可流水重叠；帧时间近似 max(0.5975ms,0.1ms)"
+tradeoff,weighted_time,dense_shared_variable_K,baseline,,,,,5580000,16,500,0.6975,,,16.736,"复用一套 weighted 阵列时，weighted stages 串行；比专用方案多约 0.1ms"
+tradeoff,weighted_time,codebook_dedicated_overlap,effective,,,,,2980000,16,500,0.3725,,,0,"码本有效场景下专用阵列 weighted 时间近似 max(0.3725ms,0.1ms)"
+tradeoff,weighted_time,codebook_shared_variable_K,effective,,,,,3780000,16,500,0.4725,,,26.846,"码本有效场景下复用阵列比专用方案多约 0.1ms，但省 weighted MAC lane 约 50%"
+tradeoff,total_backend_time,dense_dedicated_with_matrix,baseline,,,,,5780000,16,500,0.7225,,,0,"近似为 max(basis weighted,LBS mix)+matrix transform =0.5975+0.125ms"
+tradeoff,total_backend_time,dense_shared_with_matrix,baseline,,,,,6580000,16,500,0.8225,,,13.841,"共享 weighted array 后，总后端时间增加约 0.1ms；总 MAC lane 面积可省约 33.3%"
+tradeoff,total_backend_time,codebook_dedicated_with_matrix,effective,,,,,3980000,16,500,0.4975,,,0,"码本有效场景：max(0.3725,0.1)+0.125ms"
+tradeoff,total_backend_time,codebook_shared_with_matrix,effective,,,,,4780000,16,500,0.5975,,,20.101,"码本有效场景：共享 weighted array 后增加约 0.1ms；但 LBS 总压力已接近 basis 后端压力"

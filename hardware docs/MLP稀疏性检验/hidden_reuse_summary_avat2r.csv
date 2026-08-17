@@ -1,0 +1,7 @@
+method,scope,threshold,candidate_count,hit_count,hit_rate
+prev_anchor_hidden,all_parts,0.02,294000,0,0.0
+prev_anchor_hidden,all_parts,0.05,294000,0,0.0
+prev_anchor_hidden,all_parts,0.1,294000,0,0.0
+prev_anchor_hidden,all_parts,0.2,294000,0,0.0
+prev_anchor_hidden,all_parts,0.3,294000,0,0.0
+prev_anchor_hidden,all_parts,0.5,294000,0,0.0

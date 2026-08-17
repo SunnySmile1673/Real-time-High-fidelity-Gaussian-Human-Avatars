@@ -1,0 +1,6 @@
+﻿configuration,real_weight_reads_bytes,physical_rom_slot_reads_bytes,weight_continuity_ratio,mean_weight_burst_words,part_feature_external_loads_128xINT12,part_id_switches,part_feature_buffer_serves,hidden_writes_INT12,hidden_reads_INT12,coefficient_writes_INT12,writeback_uint16_bytes,micro_op_expanded_bytes,micro_op_compressed_bytes
+baseline,1516800,1516800,0.9375006180779392,16,300,238,300,9600,9600,9000,0,0,0
+ablation_rom_layout,1516800,1536000,1.0,64,300,238,300,9600,9600,9000,0,0,0
+ablation_anchor_reorder,1516800,1516800,0.9375006180779392,16,6,5,300,9600,9600,9000,600,0,0
+ablation_micro_op,1516800,1516800,0.9375006180779392,16,300,238,300,9600,9600,9000,0,384000,5544
+full,1516800,1536000,1.0,64,6,5,300,9600,9600,9000,600,384000,5544
