@@ -1,0 +1,6 @@
+﻿configuration,network_arithmetic,other_frontend_arithmetic,skeleton_dispatch_arithmetic,render_scalar_equivalents,projection_sort_prefix_list,temporal_geometry_split
+Baseline,182207025000,51811760000,0,522260645016,uncovered; not zero,not yet separated from other_frontend
+C1,9737986500,51811760000,0,522347885640,uncovered; not zero,not yet separated from other_frontend
+C2,45688275000,8654249631,0,521687424816,uncovered; not zero,not yet separated from other_frontend
+C1+C2,2446589532,8654249631,0,521799881400,uncovered; not zero,not yet separated from other_frontend
+C1+C2+C3,2446589532,8654249631,0,521799881400,uncovered; not zero,not yet separated from other_frontend

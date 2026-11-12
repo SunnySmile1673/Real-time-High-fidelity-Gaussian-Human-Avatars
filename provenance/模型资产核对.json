@@ -1,0 +1,169 @@
+[
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/black.json",
+    "asset": "checkpoint_sha256",
+    "expected_sha256": "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+    "matching_files": [
+      "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/chkpnt120000.pth"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/black.json",
+    "asset": "student_sha256",
+    "expected_sha256": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69",
+    "matching_files": [
+      "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/frozen_v11_a128.pt",
+      "assets/three_model_snapshot/frozen_students/black_a128.pt"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/black.json",
+    "asset": "bank_sha256",
+    "expected_sha256": "68d2833a86d7fcceff68c175f324fe393d106a7cd11192aa5505e45d19580af6",
+    "matching_files": [
+      "assets/three_model_snapshot/results/black/Full_K4_shared384_bank8.pt.gz",
+      "ours/full_pipeline/results/black/Full_K4_shared384_bank8.pt.gz"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/black.json",
+    "asset": "shared_sha256",
+    "expected_sha256": "3b3aac40f512e0127df3664cd0a79f52bbc04c1026d0bfdcdf630421e806dd6f",
+    "matching_files": [
+      "assets/three_model_snapshot/results/black/shared384.pt",
+      "ours/full_pipeline/results/black/shared384.pt"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/white.json",
+    "asset": "checkpoint_sha256",
+    "expected_sha256": "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+    "matching_files": [
+      "assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/chkpnt120000.pth"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/white.json",
+    "asset": "student_sha256",
+    "expected_sha256": "5eb6d291cf5ab9d56785993191bb74e469a7b3ad8a741757565f8a88a28d0c7e",
+    "matching_files": [
+      "assets/three_model_snapshot/frozen_students/white_a128.pt"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/white.json",
+    "asset": "bank_sha256",
+    "expected_sha256": "65d99399bd63dd403260ce1d986ccb059bded6174d8b4255b1a25d58a8dbd471",
+    "matching_files": [
+      "assets/three_model_snapshot/results/white/Full_K4_shared384_bank8.pt.gz",
+      "ours/full_pipeline/results/white/Full_K4_shared384_bank8.pt.gz"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/三模型完整链路PSNR_20261105/avat4r/white.json",
+    "asset": "shared_sha256",
+    "expected_sha256": "26ee38fbae6f2f9f942a9222492ecf257735ce8bf4db6333cefb0e28d4b73188",
+    "matching_files": [
+      "assets/three_model_snapshot/results/white/shared384.pt",
+      "ours/full_pipeline/results/white/shared384.pt"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0710/result.json",
+    "asset": "checkpoint_sha256",
+    "expected_sha256": "b0c1680631dd01fe2ade6458c56ef9bdedadef7f59c2f5c3fa06b9538933004b",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0710/result.json",
+    "asset": "student_sha256",
+    "expected_sha256": "12f5dc9e65c87a0b02462cf964c928dd134046b5d476b831fb07d9e0c2271e18",
+    "matching_files": [
+      "assets/three_model_snapshot/frozen_students/zzr_a128.pt"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0710/result.json",
+    "asset": "bank_sha256",
+    "expected_sha256": "961329ca7c395a9d75434defd0630366e89442a0e36c3969ac057bdfc9e35b42",
+    "matching_files": [
+      "assets/three_model_snapshot/results/zzr/Full_K4_shared384_bank8.pt.gz"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0710/result.json",
+    "asset": "shared384_sha256",
+    "expected_sha256": "360450b6cd5f63f812fe663e1f125e6c3d566e21b7565c01b431d69d1f4c9141",
+    "matching_files": [
+      "assets/three_model_snapshot/results/zzr/shared384.pt"
+    ],
+    "status": "included"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0714/result.json",
+    "asset": "checkpoint_sha256",
+    "expected_sha256": "794f688f95d00a4347e92b7a5faefcd6ee948b4c98e2bea68b2540dae32abef6",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0714/result.json",
+    "asset": "student_sha256",
+    "expected_sha256": "20c3050e3fd28ac0cdf8bc5238e197fe19b8ce8f7dcdc432fd32eb909dbf15e8",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0714/result.json",
+    "asset": "bank_sha256",
+    "expected_sha256": "a33bd59022eb4e487baf6d6fc547fbe8168d44cd0f52ad3c54fb3dae9d7dc1cb",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0714/result.json",
+    "asset": "shared384_sha256",
+    "expected_sha256": "f3bf104280eb4320f58598f8afca45ebdd0319df807a5127e686e4a74459779e",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0716/result.json",
+    "asset": "checkpoint_sha256",
+    "expected_sha256": "6979998850d7752fda487d152af72df8d700bcd1d30ec375b50edd09f05e8e56",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0716/result.json",
+    "asset": "student_sha256",
+    "expected_sha256": "0d61f2aa3697f25808840383e81fc50f314c601aa99359b774b7456633e4147d",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0716/result.json",
+    "asset": "bank_sha256",
+    "expected_sha256": "3192086b5d9acb2259b9941f9492bddf6e7c7483b9746d2737677c6f528b1f04",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  },
+  {
+    "result": "evidence/消融/ZZR三视角完整链路PSNR_20261107/0716/result.json",
+    "asset": "shared384_sha256",
+    "expected_sha256": "ad5996754cab42c659a42f1d8431375ebb86c1a63152a877c2271c2ca302b51f",
+    "matching_files": [],
+    "status": "retrieve_from_original_environment"
+  }
+]

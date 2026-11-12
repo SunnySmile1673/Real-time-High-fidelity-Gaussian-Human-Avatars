@@ -1,0 +1,1442 @@
+{
+  "Baseline": {
+    "all": {
+      "frontend_arithmetic_ops": {
+        "total": 234040474668,
+        "mean": 233806668,
+        "p95": 233806668,
+        "max": 233806668
+      },
+      "frontend_mac": {
+        "total": 114428314000,
+        "mean": 114314000,
+        "p95": 114314000,
+        "max": 114314000
+      },
+      "frontend_compare_elements": {
+        "total": 20020000,
+        "mean": 20000,
+        "p95": 20000,
+        "max": 20000
+      },
+      "frontend_convert_elements": {
+        "total": 1058057,
+        "mean": 1057,
+        "p95": 1057,
+        "max": 1057
+      },
+      "frontend_read_bytes": {
+        "total": 427258179348,
+        "mean": 426831348,
+        "p95": 426831348,
+        "max": 426831348
+      },
+      "frontend_write_bytes": {
+        "total": 32516712228,
+        "mean": 32484228,
+        "p95": 32484228,
+        "max": 32484228
+      },
+      "full_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 300300,
+        "mean": 300,
+        "p95": 300,
+        "max": 300
+      },
+      "network_weight_demand_bytes": {
+        "total": 364432068000,
+        "mean": 364068000,
+        "p95": 364068000,
+        "max": 364068000
+      },
+      "cache_live_bytes": {
+        "total": 33739440,
+        "mean": 33705.73426573427,
+        "p95": 33824,
+        "max": 33824
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 21414914609,
+        "mean": 21393521.087912086,
+        "p95": 22551182,
+        "max": 23689137
+      },
+      "tile_intersections": {
+        "total": 90037605,
+        "mean": 89947.65734265734,
+        "p95": 92727,
+        "max": 95522
+      },
+      "raster_arithmetic_ops": {
+        "total": 522260645016,
+        "mean": 521738906.1098901,
+        "p95": 549522768,
+        "max": 576833688
+      },
+      "vector_test_rounds": {
+        "total": 353067957,
+        "mean": 352715.2417582418,
+        "p95": 365914,
+        "max": 380533
+      },
+      "raster_contributions": {
+        "total": 3704170913,
+        "mean": 3700470.4425574425,
+        "p95": 4010260,
+        "max": 4290746
+      },
+      "alpha_passes": {
+        "total": 3721059548,
+        "mean": 3717342.205794206,
+        "p95": 4025709,
+        "max": 4303964
+      }
+    },
+    "full": {
+      "frontend_arithmetic_ops": {
+        "total": 234040474668,
+        "mean": 233806668,
+        "p95": 233806668,
+        "max": 233806668
+      },
+      "frontend_mac": {
+        "total": 114428314000,
+        "mean": 114314000,
+        "p95": 114314000,
+        "max": 114314000
+      },
+      "frontend_compare_elements": {
+        "total": 20020000,
+        "mean": 20000,
+        "p95": 20000,
+        "max": 20000
+      },
+      "frontend_convert_elements": {
+        "total": 1058057,
+        "mean": 1057,
+        "p95": 1057,
+        "max": 1057
+      },
+      "frontend_read_bytes": {
+        "total": 427258179348,
+        "mean": 426831348,
+        "p95": 426831348,
+        "max": 426831348
+      },
+      "frontend_write_bytes": {
+        "total": 32516712228,
+        "mean": 32484228,
+        "p95": 32484228,
+        "max": 32484228
+      },
+      "full_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 300300,
+        "mean": 300,
+        "p95": 300,
+        "max": 300
+      },
+      "network_weight_demand_bytes": {
+        "total": 364432068000,
+        "mean": 364068000,
+        "p95": 364068000,
+        "max": 364068000
+      },
+      "cache_live_bytes": {
+        "total": 33739440,
+        "mean": 33705.73426573427,
+        "p95": 33824,
+        "max": 33824
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 21414914609,
+        "mean": 21393521.087912086,
+        "p95": 22551182,
+        "max": 23689137
+      },
+      "tile_intersections": {
+        "total": 90037605,
+        "mean": 89947.65734265734,
+        "p95": 92727,
+        "max": 95522
+      },
+      "raster_arithmetic_ops": {
+        "total": 522260645016,
+        "mean": 521738906.1098901,
+        "p95": 549522768,
+        "max": 576833688
+      },
+      "vector_test_rounds": {
+        "total": 353067957,
+        "mean": 352715.2417582418,
+        "p95": 365914,
+        "max": 380533
+      },
+      "raster_contributions": {
+        "total": 3704170913,
+        "mean": 3700470.4425574425,
+        "p95": 4010260,
+        "max": 4290746
+      },
+      "alpha_passes": {
+        "total": 3721059548,
+        "mean": 3717342.205794206,
+        "p95": 4025709,
+        "max": 4303964
+      }
+    }
+  },
+  "C1": {
+    "all": {
+      "frontend_arithmetic_ops": {
+        "total": 61571436168,
+        "mean": 61509926.24175824,
+        "p95": 63407916,
+        "max": 63978612
+      },
+      "frontend_mac": {
+        "total": 28543116272,
+        "mean": 28514601.67032967,
+        "p95": 29456240,
+        "max": 29739376
+      },
+      "frontend_compare_elements": {
+        "total": 20320300,
+        "mean": 20300,
+        "p95": 20300,
+        "max": 20300
+      },
+      "frontend_convert_elements": {
+        "total": 1058057,
+        "mean": 1057,
+        "p95": 1057,
+        "max": 1057
+      },
+      "frontend_read_bytes": {
+        "total": 102754087744,
+        "mean": 102651436.3076923,
+        "p95": 106567728,
+        "max": 107745296
+      },
+      "frontend_write_bytes": {
+        "total": 46981677952,
+        "mean": 46934743.20879121,
+        "p95": 50848800,
+        "max": 52025696
+      },
+      "full_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 223663,
+        "mean": 223.43956043956044,
+        "p95": 270,
+        "max": 284
+      },
+      "network_weight_demand_bytes": {
+        "total": 19230243516,
+        "mean": 19211032.483516484,
+        "p95": 23007012,
+        "max": 24148404
+      },
+      "cache_live_bytes": {
+        "total": 33739440,
+        "mean": 33705.73426573427,
+        "p95": 33824,
+        "max": 33824
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 21418549635,
+        "mean": 21397152.48251748,
+        "p95": 22574429,
+        "max": 23648203
+      },
+      "tile_intersections": {
+        "total": 90159850,
+        "mean": 90069.78021978022,
+        "p95": 92885,
+        "max": 95566
+      },
+      "raster_arithmetic_ops": {
+        "total": 522347885640,
+        "mean": 521826059.5804196,
+        "p95": 550080696,
+        "max": 575851272
+      },
+      "vector_test_rounds": {
+        "total": 353416838,
+        "mean": 353063.7742257742,
+        "p95": 366524,
+        "max": 380589
+      },
+      "raster_contributions": {
+        "total": 3712842763,
+        "mean": 3709133.6293706293,
+        "p95": 4021035,
+        "max": 4310831
+      },
+      "alpha_passes": {
+        "total": 3730075895,
+        "mean": 3726349.5454545454,
+        "p95": 4036713,
+        "max": 4325175
+      }
+    },
+    "full": {
+      "frontend_arithmetic_ops": {
+        "total": 61571436168,
+        "mean": 61509926.24175824,
+        "p95": 63407916,
+        "max": 63978612
+      },
+      "frontend_mac": {
+        "total": 28543116272,
+        "mean": 28514601.67032967,
+        "p95": 29456240,
+        "max": 29739376
+      },
+      "frontend_compare_elements": {
+        "total": 20320300,
+        "mean": 20300,
+        "p95": 20300,
+        "max": 20300
+      },
+      "frontend_convert_elements": {
+        "total": 1058057,
+        "mean": 1057,
+        "p95": 1057,
+        "max": 1057
+      },
+      "frontend_read_bytes": {
+        "total": 102754087744,
+        "mean": 102651436.3076923,
+        "p95": 106567728,
+        "max": 107745296
+      },
+      "frontend_write_bytes": {
+        "total": 46981677952,
+        "mean": 46934743.20879121,
+        "p95": 50848800,
+        "max": 52025696
+      },
+      "full_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 223663,
+        "mean": 223.43956043956044,
+        "p95": 270,
+        "max": 284
+      },
+      "network_weight_demand_bytes": {
+        "total": 19230243516,
+        "mean": 19211032.483516484,
+        "p95": 23007012,
+        "max": 24148404
+      },
+      "cache_live_bytes": {
+        "total": 33739440,
+        "mean": 33705.73426573427,
+        "p95": 33824,
+        "max": 33824
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 21418549635,
+        "mean": 21397152.48251748,
+        "p95": 22574429,
+        "max": 23648203
+      },
+      "tile_intersections": {
+        "total": 90159850,
+        "mean": 90069.78021978022,
+        "p95": 92885,
+        "max": 95566
+      },
+      "raster_arithmetic_ops": {
+        "total": 522347885640,
+        "mean": 521826059.5804196,
+        "p95": 550080696,
+        "max": 575851272
+      },
+      "vector_test_rounds": {
+        "total": 353416838,
+        "mean": 353063.7742257742,
+        "p95": 366524,
+        "max": 380589
+      },
+      "raster_contributions": {
+        "total": 3712842763,
+        "mean": 3709133.6293706293,
+        "p95": 4021035,
+        "max": 4310831
+      },
+      "alpha_passes": {
+        "total": 3730075895,
+        "mean": 3726349.5454545454,
+        "p95": 4036713,
+        "max": 4325175
+      }
+    }
+  },
+  "C2": {
+    "all": {
+      "frontend_arithmetic_ops": {
+        "total": 54367994299,
+        "mean": 54313680.61838162,
+        "p95": 206105593,
+        "max": 206105593
+      },
+      "frontend_mac": {
+        "total": 25960494000,
+        "mean": 25934559.44055944,
+        "p95": 98961040,
+        "max": 98961040
+      },
+      "frontend_compare_elements": {
+        "total": 50123536,
+        "mean": 50073.46253746254,
+        "p95": 80162,
+        "max": 80162
+      },
+      "frontend_convert_elements": {
+        "total": 452781557,
+        "mean": 452329.2277722278,
+        "p95": 1562492,
+        "max": 1562492
+      },
+      "frontend_read_bytes": {
+        "total": 128104604580,
+        "mean": 127976627.95204796,
+        "p95": 465609072,
+        "max": 465609072
+      },
+      "frontend_write_bytes": {
+        "total": 20310204168,
+        "mean": 20289914.253746253,
+        "p95": 59972468,
+        "max": 59972468
+      },
+      "full_calls": {
+        "total": 251,
+        "mean": 0.25074925074925075,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 2,
+        "max": 2
+      },
+      "executed_adapters": {
+        "total": 75300,
+        "mean": 75.22477522477523,
+        "p95": 300,
+        "max": 300
+      },
+      "network_weight_demand_bytes": {
+        "total": 91381068000,
+        "mean": 91289778.22177823,
+        "p95": 364068000,
+        "max": 364068000
+      },
+      "cache_live_bytes": {
+        "total": 10137755908,
+        "mean": 10127628.27972028,
+        "p95": 11572960,
+        "max": 11572960
+      },
+      "lookahead_frames": {
+        "total": 1500,
+        "mean": 1.4985014985014986,
+        "p95": 3,
+        "max": 3
+      },
+      "raster_candidate_tests": {
+        "total": 21391030434,
+        "mean": 21369660.77322677,
+        "p95": 22432544,
+        "max": 23675366
+      },
+      "tile_intersections": {
+        "total": 90096708,
+        "mean": 90006.7012987013,
+        "p95": 92689,
+        "max": 97250
+      },
+      "raster_arithmetic_ops": {
+        "total": 521687424816,
+        "mean": 521166258.55744255,
+        "p95": 546675456,
+        "max": 576503184
+      },
+      "vector_test_rounds": {
+        "total": 353080686,
+        "mean": 352727.95804195805,
+        "p95": 365168,
+        "max": 382406
+      },
+      "raster_contributions": {
+        "total": 3700239842,
+        "mean": 3696543.298701299,
+        "p95": 3997468,
+        "max": 4291852
+      },
+      "alpha_passes": {
+        "total": 3717453840,
+        "mean": 3713740.0999001,
+        "p95": 4013007,
+        "max": 4305109
+      }
+    },
+    "full": {
+      "frontend_arithmetic_ops": {
+        "total": 200824049,
+        "mean": 800095.812749004,
+        "p95": 0,
+        "max": 200824049
+      },
+      "frontend_mac": {
+        "total": 96714000,
+        "mean": 385314.7410358566,
+        "p95": 0,
+        "max": 96714000
+      },
+      "frontend_compare_elements": {
+        "total": 20036,
+        "mean": 79.82470119521912,
+        "p95": 0,
+        "max": 20036
+      },
+      "frontend_convert_elements": {
+        "total": 1441057,
+        "mean": 5741.262948207172,
+        "p95": 0,
+        "max": 1441057
+      },
+      "frontend_read_bytes": {
+        "total": 443090580,
+        "mean": 1765301.1155378486,
+        "p95": 0,
+        "max": 443090580
+      },
+      "frontend_write_bytes": {
+        "total": 49437168,
+        "mean": 196960.82868525895,
+        "p95": 0,
+        "max": 49437168
+      },
+      "full_calls": {
+        "total": 1,
+        "mean": 0.00398406374501992,
+        "p95": 0,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1,
+        "mean": 0.00398406374501992,
+        "p95": 0,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 300,
+        "mean": 1.1952191235059761,
+        "p95": 0,
+        "max": 300
+      },
+      "network_weight_demand_bytes": {
+        "total": 364068000,
+        "mean": 1450470.1195219124,
+        "p95": 0,
+        "max": 364068000
+      },
+      "cache_live_bytes": {
+        "total": 1458110528,
+        "mean": 5809205.290836654,
+        "p95": 5809440,
+        "max": 5809440
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 5368782523,
+        "mean": 21389571.804780878,
+        "p95": 22479138,
+        "max": 23675366
+      },
+      "tile_intersections": {
+        "total": 22590655,
+        "mean": 90002.609561753,
+        "p95": 92762,
+        "max": 95509
+      },
+      "raster_arithmetic_ops": {
+        "total": 130932674952,
+        "mean": 521644123.314741,
+        "p95": 547793712,
+        "max": 576503184
+      },
+      "vector_test_rounds": {
+        "total": 88536753,
+        "mean": 352736.06772908365,
+        "p95": 365541,
+        "max": 380384
+      },
+      "raster_contributions": {
+        "total": 929358100,
+        "mean": 3702621.912350598,
+        "p95": 4010644,
+        "max": 4291852
+      },
+      "alpha_passes": {
+        "total": 933631516,
+        "mean": 3719647.474103586,
+        "p95": 4027130,
+        "max": 4305109
+      }
+    },
+    "predicted": {
+      "frontend_arithmetic_ops": {
+        "total": 54167170250,
+        "mean": 72222893.66666667,
+        "p95": 206105593,
+        "max": 206105593
+      },
+      "frontend_mac": {
+        "total": 25863780000,
+        "mean": 34485040,
+        "p95": 98961040,
+        "max": 98961040
+      },
+      "frontend_compare_elements": {
+        "total": 50103500,
+        "mean": 66804.66666666667,
+        "p95": 80162,
+        "max": 80162
+      },
+      "frontend_convert_elements": {
+        "total": 451340500,
+        "mean": 601787.3333333334,
+        "p95": 1562492,
+        "max": 1562492
+      },
+      "frontend_read_bytes": {
+        "total": 127661514000,
+        "mean": 170215352,
+        "p95": 465609072,
+        "max": 465609072
+      },
+      "frontend_write_bytes": {
+        "total": 20260767000,
+        "mean": 27014356,
+        "p95": 59972468,
+        "max": 59972468
+      },
+      "full_calls": {
+        "total": 250,
+        "mean": 0.3333333333333333,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1000,
+        "mean": 1.3333333333333333,
+        "p95": 2,
+        "max": 2
+      },
+      "executed_adapters": {
+        "total": 75000,
+        "mean": 100,
+        "p95": 300,
+        "max": 300
+      },
+      "network_weight_demand_bytes": {
+        "total": 91017000000,
+        "mean": 121356000,
+        "p95": 364068000,
+        "max": 364068000
+      },
+      "cache_live_bytes": {
+        "total": 8679645380,
+        "mean": 11572860.506666666,
+        "p95": 11572960,
+        "max": 11572960
+      },
+      "lookahead_frames": {
+        "total": 1500,
+        "mean": 2,
+        "p95": 3,
+        "max": 3
+      },
+      "raster_candidate_tests": {
+        "total": 16022247911,
+        "mean": 21362997.21466667,
+        "p95": 22432544,
+        "max": 23595966
+      },
+      "tile_intersections": {
+        "total": 67506053,
+        "mean": 90008.07066666667,
+        "p95": 92666,
+        "max": 97250
+      },
+      "raster_arithmetic_ops": {
+        "total": 390754749864,
+        "mean": 521006333.152,
+        "p95": 546675456,
+        "max": 574597584
+      },
+      "vector_test_rounds": {
+        "total": 264543933,
+        "mean": 352725.244,
+        "p95": 365025,
+        "max": 382406
+      },
+      "raster_contributions": {
+        "total": 2770881742,
+        "mean": 3694508.9893333334,
+        "p95": 3985804,
+        "max": 4284089
+      },
+      "alpha_passes": {
+        "total": 2783822324,
+        "mean": 3711763.0986666665,
+        "p95": 4001681,
+        "max": 4297506
+      }
+    }
+  },
+  "C1+C2": {
+    "all": {
+      "frontend_arithmetic_ops": {
+        "total": 11126308831,
+        "mean": 11115193.637362637,
+        "p95": 34810033,
+        "max": 36277537
+      },
+      "frontend_mac": {
+        "total": 4427224784,
+        "mean": 4422801.982017982,
+        "p95": 13658352,
+        "max": 14386416
+      },
+      "frontend_compare_elements": {
+        "total": 50198836,
+        "mean": 50148.68731268731,
+        "p95": 80462,
+        "max": 80462
+      },
+      "frontend_convert_elements": {
+        "total": 452781557,
+        "mean": 452329.2277722278,
+        "p95": 1562492,
+        "max": 1562492
+      },
+      "frontend_read_bytes": {
+        "total": 46745344232,
+        "mean": 46698645.586413585,
+        "p95": 143494988,
+        "max": 146523020
+      },
+      "frontend_write_bytes": {
+        "total": 23947175324,
+        "mean": 23923252.071928073,
+        "p95": 76487632,
+        "max": 79513936
+      },
+      "full_calls": {
+        "total": 251,
+        "mean": 0.25074925074925075,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 2,
+        "max": 2
+      },
+      "executed_adapters": {
+        "total": 56201,
+        "mean": 56.14485514485514,
+        "p95": 248,
+        "max": 284
+      },
+      "network_weight_demand_bytes": {
+        "total": 4831562580,
+        "mean": 4826735.844155844,
+        "p95": 21213396,
+        "max": 24148404
+      },
+      "cache_live_bytes": {
+        "total": 10137755908,
+        "mean": 10127628.27972028,
+        "p95": 11572960,
+        "max": 11572960
+      },
+      "lookahead_frames": {
+        "total": 1500,
+        "mean": 1.4985014985014986,
+        "p95": 3,
+        "max": 3
+      },
+      "raster_candidate_tests": {
+        "total": 21395716125,
+        "mean": 21374341.783216782,
+        "p95": 22456567,
+        "max": 23659725
+      },
+      "tile_intersections": {
+        "total": 90226040,
+        "mean": 90135.9040959041,
+        "p95": 92880,
+        "max": 97289
+      },
+      "raster_arithmetic_ops": {
+        "total": 521799881400,
+        "mean": 521278602.7972028,
+        "p95": 547252008,
+        "max": 576127800
+      },
+      "vector_test_rounds": {
+        "total": 353448297,
+        "mean": 353095.2017982018,
+        "p95": 365730,
+        "max": 383231
+      },
+      "raster_contributions": {
+        "total": 3708980416,
+        "mean": 3705275.140859141,
+        "p95": 4003892,
+        "max": 4310225
+      },
+      "alpha_passes": {
+        "total": 3726539809,
+        "mean": 3722816.992007992,
+        "p95": 4019670,
+        "max": 4324306
+      }
+    },
+    "full": {
+      "frontend_arithmetic_ops": {
+        "total": 30343769,
+        "mean": 120891.50996015937,
+        "p95": 0,
+        "max": 30343769
+      },
+      "frontend_mac": {
+        "total": 11815792,
+        "mean": 47074.86852589642,
+        "p95": 0,
+        "max": 11815792
+      },
+      "frontend_compare_elements": {
+        "total": 20336,
+        "mean": 81.0199203187251,
+        "p95": 0,
+        "max": 20336
+      },
+      "frontend_convert_elements": {
+        "total": 1441057,
+        "mean": 5741.262948207172,
+        "p95": 0,
+        "max": 1441057
+      },
+      "frontend_read_bytes": {
+        "total": 122658736,
+        "mean": 488680.22310756973,
+        "p95": 0,
+        "max": 122658736
+      },
+      "frontend_write_bytes": {
+        "total": 67633612,
+        "mean": 269456.62151394424,
+        "p95": 0,
+        "max": 67633612
+      },
+      "full_calls": {
+        "total": 1,
+        "mean": 0.00398406374501992,
+        "p95": 0,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1,
+        "mean": 0.00398406374501992,
+        "p95": 0,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 268,
+        "mean": 1.0677290836653386,
+        "p95": 0,
+        "max": 268
+      },
+      "network_weight_demand_bytes": {
+        "total": 22843956,
+        "mean": 91011.77689243028,
+        "p95": 0,
+        "max": 22843956
+      },
+      "cache_live_bytes": {
+        "total": 1458110528,
+        "mean": 5809205.290836654,
+        "p95": 5809440,
+        "max": 5809440
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 5370186035,
+        "mean": 21395163.486055776,
+        "p95": 22457369,
+        "max": 23659725
+      },
+      "tile_intersections": {
+        "total": 22624366,
+        "mean": 90136.91633466135,
+        "p95": 92947,
+        "max": 95667
+      },
+      "raster_arithmetic_ops": {
+        "total": 130966359240,
+        "mean": 521778323.66533864,
+        "p95": 547271256,
+        "max": 576127800
+      },
+      "vector_test_rounds": {
+        "total": 88638483,
+        "mean": 353141.3665338645,
+        "p95": 366078,
+        "max": 380858
+      },
+      "raster_contributions": {
+        "total": 931549939,
+        "mean": 3711354.338645418,
+        "p95": 4024843,
+        "max": 4310225
+      },
+      "alpha_passes": {
+        "total": 935912076,
+        "mean": 3728733.370517928,
+        "p95": 4041302,
+        "max": 4324306
+      }
+    },
+    "predicted": {
+      "frontend_arithmetic_ops": {
+        "total": 11095965062,
+        "mean": 14794620.082666667,
+        "p95": 34932325,
+        "max": 36277537
+      },
+      "frontend_mac": {
+        "total": 4415408992,
+        "mean": 5887211.989333333,
+        "p95": 13719024,
+        "max": 14386416
+      },
+      "frontend_compare_elements": {
+        "total": 50178500,
+        "mean": 66904.66666666667,
+        "p95": 80462,
+        "max": 80462
+      },
+      "frontend_convert_elements": {
+        "total": 451340500,
+        "mean": 601787.3333333334,
+        "p95": 1562492,
+        "max": 1562492
+      },
+      "frontend_read_bytes": {
+        "total": 46622685496,
+        "mean": 62163580.66133333,
+        "p95": 143747324,
+        "max": 146523020
+      },
+      "frontend_write_bytes": {
+        "total": 23879541712,
+        "mean": 31839388.949333332,
+        "p95": 76739824,
+        "max": 79513936
+      },
+      "full_calls": {
+        "total": 250,
+        "mean": 0.3333333333333333,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1000,
+        "mean": 1.3333333333333333,
+        "p95": 2,
+        "max": 2
+      },
+      "executed_adapters": {
+        "total": 55933,
+        "mean": 74.57733333333333,
+        "p95": 251,
+        "max": 284
+      },
+      "network_weight_demand_bytes": {
+        "total": 4808718624,
+        "mean": 6411624.832,
+        "p95": 21457980,
+        "max": 24148404
+      },
+      "cache_live_bytes": {
+        "total": 8679645380,
+        "mean": 11572860.506666666,
+        "p95": 11572960,
+        "max": 11572960
+      },
+      "lookahead_frames": {
+        "total": 1500,
+        "mean": 2,
+        "p95": 3,
+        "max": 3
+      },
+      "raster_candidate_tests": {
+        "total": 16025530090,
+        "mean": 21367373.453333333,
+        "p95": 22456567,
+        "max": 23591691
+      },
+      "tile_intersections": {
+        "total": 67601674,
+        "mean": 90135.56533333333,
+        "p95": 92850,
+        "max": 97289
+      },
+      "raster_arithmetic_ops": {
+        "total": 390833522160,
+        "mean": 521111362.88,
+        "p95": 547252008,
+        "max": 574494984
+      },
+      "vector_test_rounds": {
+        "total": 264809814,
+        "mean": 353079.752,
+        "p95": 365730,
+        "max": 383231
+      },
+      "raster_contributions": {
+        "total": 2777430477,
+        "mean": 3703240.636,
+        "p95": 4000134,
+        "max": 4302901
+      },
+      "alpha_passes": {
+        "total": 2790627733,
+        "mean": 3720836.9773333333,
+        "p95": 4016408,
+        "max": 4316976
+      }
+    }
+  },
+  "C1+C2+C3": {
+    "all": {
+      "frontend_arithmetic_ops": {
+        "total": 11126308831,
+        "mean": 11115193.637362637,
+        "p95": 34810033,
+        "max": 36277537
+      },
+      "frontend_mac": {
+        "total": 4427224784,
+        "mean": 4422801.982017982,
+        "p95": 13658352,
+        "max": 14386416
+      },
+      "frontend_compare_elements": {
+        "total": 50198836,
+        "mean": 50148.68731268731,
+        "p95": 80462,
+        "max": 80462
+      },
+      "frontend_convert_elements": {
+        "total": 452781557,
+        "mean": 452329.2277722278,
+        "p95": 1562492,
+        "max": 1562492
+      },
+      "frontend_read_bytes": {
+        "total": 46745344232,
+        "mean": 46698645.586413585,
+        "p95": 143494988,
+        "max": 146523020
+      },
+      "frontend_write_bytes": {
+        "total": 23947175324,
+        "mean": 23923252.071928073,
+        "p95": 76487632,
+        "max": 79513936
+      },
+      "full_calls": {
+        "total": 251,
+        "mean": 0.25074925074925075,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1001,
+        "mean": 1,
+        "p95": 2,
+        "max": 2
+      },
+      "executed_adapters": {
+        "total": 56201,
+        "mean": 56.14485514485514,
+        "p95": 248,
+        "max": 284
+      },
+      "network_weight_demand_bytes": {
+        "total": 4831562580,
+        "mean": 4826735.844155844,
+        "p95": 21213396,
+        "max": 24148404
+      },
+      "cache_live_bytes": {
+        "total": 10137755908,
+        "mean": 10127628.27972028,
+        "p95": 11572960,
+        "max": 11572960
+      },
+      "lookahead_frames": {
+        "total": 1500,
+        "mean": 1.4985014985014986,
+        "p95": 3,
+        "max": 3
+      },
+      "raster_candidate_tests": {
+        "total": 21395716125,
+        "mean": 21374341.783216782,
+        "p95": 22456567,
+        "max": 23659725
+      },
+      "tile_intersections": {
+        "total": 90226040,
+        "mean": 90135.9040959041,
+        "p95": 92880,
+        "max": 97289
+      },
+      "raster_arithmetic_ops": {
+        "total": 521799881400,
+        "mean": 521278602.7972028,
+        "p95": 547252008,
+        "max": 576127800
+      },
+      "vector_test_rounds": {
+        "total": 353448297,
+        "mean": 353095.2017982018,
+        "p95": 365730,
+        "max": 383231
+      },
+      "raster_contributions": {
+        "total": 3708980416,
+        "mean": 3705275.140859141,
+        "p95": 4003892,
+        "max": 4310225
+      },
+      "alpha_passes": {
+        "total": 3726539809,
+        "mean": 3722816.992007992,
+        "p95": 4019670,
+        "max": 4324306
+      }
+    },
+    "full": {
+      "frontend_arithmetic_ops": {
+        "total": 30343769,
+        "mean": 120891.50996015937,
+        "p95": 0,
+        "max": 30343769
+      },
+      "frontend_mac": {
+        "total": 11815792,
+        "mean": 47074.86852589642,
+        "p95": 0,
+        "max": 11815792
+      },
+      "frontend_compare_elements": {
+        "total": 20336,
+        "mean": 81.0199203187251,
+        "p95": 0,
+        "max": 20336
+      },
+      "frontend_convert_elements": {
+        "total": 1441057,
+        "mean": 5741.262948207172,
+        "p95": 0,
+        "max": 1441057
+      },
+      "frontend_read_bytes": {
+        "total": 122658736,
+        "mean": 488680.22310756973,
+        "p95": 0,
+        "max": 122658736
+      },
+      "frontend_write_bytes": {
+        "total": 67633612,
+        "mean": 269456.62151394424,
+        "p95": 0,
+        "max": 67633612
+      },
+      "full_calls": {
+        "total": 1,
+        "mean": 0.00398406374501992,
+        "p95": 0,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1,
+        "mean": 0.00398406374501992,
+        "p95": 0,
+        "max": 1
+      },
+      "executed_adapters": {
+        "total": 268,
+        "mean": 1.0677290836653386,
+        "p95": 0,
+        "max": 268
+      },
+      "network_weight_demand_bytes": {
+        "total": 22843956,
+        "mean": 91011.77689243028,
+        "p95": 0,
+        "max": 22843956
+      },
+      "cache_live_bytes": {
+        "total": 1458110528,
+        "mean": 5809205.290836654,
+        "p95": 5809440,
+        "max": 5809440
+      },
+      "lookahead_frames": {
+        "total": 0,
+        "mean": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "raster_candidate_tests": {
+        "total": 5370186035,
+        "mean": 21395163.486055776,
+        "p95": 22457369,
+        "max": 23659725
+      },
+      "tile_intersections": {
+        "total": 22624366,
+        "mean": 90136.91633466135,
+        "p95": 92947,
+        "max": 95667
+      },
+      "raster_arithmetic_ops": {
+        "total": 130966359240,
+        "mean": 521778323.66533864,
+        "p95": 547271256,
+        "max": 576127800
+      },
+      "vector_test_rounds": {
+        "total": 88638483,
+        "mean": 353141.3665338645,
+        "p95": 366078,
+        "max": 380858
+      },
+      "raster_contributions": {
+        "total": 931549939,
+        "mean": 3711354.338645418,
+        "p95": 4024843,
+        "max": 4310225
+      },
+      "alpha_passes": {
+        "total": 935912076,
+        "mean": 3728733.370517928,
+        "p95": 4041302,
+        "max": 4324306
+      }
+    },
+    "predicted": {
+      "frontend_arithmetic_ops": {
+        "total": 11095965062,
+        "mean": 14794620.082666667,
+        "p95": 34932325,
+        "max": 36277537
+      },
+      "frontend_mac": {
+        "total": 4415408992,
+        "mean": 5887211.989333333,
+        "p95": 13719024,
+        "max": 14386416
+      },
+      "frontend_compare_elements": {
+        "total": 50178500,
+        "mean": 66904.66666666667,
+        "p95": 80462,
+        "max": 80462
+      },
+      "frontend_convert_elements": {
+        "total": 451340500,
+        "mean": 601787.3333333334,
+        "p95": 1562492,
+        "max": 1562492
+      },
+      "frontend_read_bytes": {
+        "total": 46622685496,
+        "mean": 62163580.66133333,
+        "p95": 143747324,
+        "max": 146523020
+      },
+      "frontend_write_bytes": {
+        "total": 23879541712,
+        "mean": 31839388.949333332,
+        "p95": 76739824,
+        "max": 79513936
+      },
+      "full_calls": {
+        "total": 250,
+        "mean": 0.3333333333333333,
+        "p95": 1,
+        "max": 1
+      },
+      "bone_calls": {
+        "total": 1000,
+        "mean": 1.3333333333333333,
+        "p95": 2,
+        "max": 2
+      },
+      "executed_adapters": {
+        "total": 55933,
+        "mean": 74.57733333333333,
+        "p95": 251,
+        "max": 284
+      },
+      "network_weight_demand_bytes": {
+        "total": 4808718624,
+        "mean": 6411624.832,
+        "p95": 21457980,
+        "max": 24148404
+      },
+      "cache_live_bytes": {
+        "total": 8679645380,
+        "mean": 11572860.506666666,
+        "p95": 11572960,
+        "max": 11572960
+      },
+      "lookahead_frames": {
+        "total": 1500,
+        "mean": 2,
+        "p95": 3,
+        "max": 3
+      },
+      "raster_candidate_tests": {
+        "total": 16025530090,
+        "mean": 21367373.453333333,
+        "p95": 22456567,
+        "max": 23591691
+      },
+      "tile_intersections": {
+        "total": 67601674,
+        "mean": 90135.56533333333,
+        "p95": 92850,
+        "max": 97289
+      },
+      "raster_arithmetic_ops": {
+        "total": 390833522160,
+        "mean": 521111362.88,
+        "p95": 547252008,
+        "max": 574494984
+      },
+      "vector_test_rounds": {
+        "total": 264809814,
+        "mean": 353079.752,
+        "p95": 365730,
+        "max": 383231
+      },
+      "raster_contributions": {
+        "total": 2777430477,
+        "mean": 3703240.636,
+        "p95": 4000134,
+        "max": 4302901
+      },
+      "alpha_passes": {
+        "total": 2790627733,
+        "mean": 3720836.9773333333,
+        "p95": 4016408,
+        "max": 4316976
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+FIT_BANK Full_K2 0..1399
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Full_K2 validation 0 27.799085187179244
+QUALITY Full_K2 validation 25 25.706533776501868
+QUALITY Full_K2 test 0 28.34840541697773
+QUALITY Full_K2 test 25 27.581984674420816
+QUALITY Full_K2 test 50 28.721251035305432
+QUALITY Full_K2 test 75 29.557178420307828
+QUALITY Full_K2 test 100 28.484542498671196
+TIMING Full_K2 frontend 0 2.510019823908806
+TIMING Full_K2 frontend 1 2.503369528800249
+TIMING Full_K2 frontend 2 2.5197217520326376
+TIMING Full_K2 frontend 3 2.5446288008242846
+TIMING Full_K2 frontend 4 2.516337836161256
+TIMING Full_K2 frontend 5 2.5126895532011986
+TIMING Full_K2 frontend 6 2.502670718356967
+TIMING Full_K2 rgb 0 3.2486768569797277
+TIMING Full_K2 rgb 1 3.2435405757278204
+TIMING Full_K2 rgb 2 3.2453333605080843
+TIMING Full_K2 rgb 3 3.2539574429392815
+TIMING Full_K2 rgb 4 3.2781369518488646
+TIMING Full_K2 rgb 5 3.276617083698511
+TIMING Full_K2 rgb 6 3.2824644781649113
+COMPLETE_CONFIG Full_K2 305.4980104266905

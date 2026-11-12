@@ -1,0 +1,29 @@
+{
+  "protocol_gaps": [
+    "GT images absent",
+    "shared384 anchor vs top2 prediction motion"
+  ],
+  "workload": [
+    "projection type split",
+    "CUDA sort/prefix/list exact counts",
+    "CPU FK type/width split",
+    "temporal vs geometry stage split",
+    "integer indexing exact micro-operations",
+    "non-network Gaussian/static attribute deployment capacity not fully inventoried"
+  ],
+  "trace": [
+    "storage identity allocator reuse may produce conservative false dependencies; serialized model does not exploit them",
+    "last-use within frame only; cross-frame hardware lifetime not proven"
+  ],
+  "resources": [
+    "finite SRAM banks/ports/residency",
+    "mixed RTL format mapping",
+    "exact C3 sharing/control cost",
+    "500MHz physical timing"
+  ],
+  "area": [
+    "matching process/library coefficients",
+    "SRAM compiler/macros",
+    "control/interconnect synthesis"
+  ]
+}

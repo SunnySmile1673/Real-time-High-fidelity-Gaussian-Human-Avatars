@@ -1,0 +1,72 @@
+{
+  "G0/backpressure": {
+    "v6_cycles": 25501914,
+    "v5_cycles": 25501914,
+    "delta_cycles": 0
+  },
+  "G0/development": {
+    "v6_cycles": 25414490,
+    "v5_cycles": 25414490,
+    "delta_cycles": 0
+  },
+  "G0/cancel": {
+    "v6_cycles": 46491464,
+    "v5_cycles": null,
+    "delta_cycles": null
+  },
+  "G0/holdout": {
+    "v6_cycles": 25685767,
+    "v5_cycles": 25685767,
+    "delta_cycles": 0
+  },
+  "G1/development": {
+    "v6_cycles": 25842966,
+    "v5_cycles": 25842966,
+    "delta_cycles": 0
+  },
+  "G1/holdout": {
+    "v6_cycles": 25809652,
+    "v5_cycles": 25809652,
+    "delta_cycles": 0
+  },
+  "G2/development": {
+    "v6_cycles": 26267855,
+    "v5_cycles": 26267855,
+    "delta_cycles": 0
+  },
+  "G2/holdout": {
+    "v6_cycles": 26293784,
+    "v5_cycles": 26293784,
+    "delta_cycles": 0
+  },
+  "G3/development": {
+    "v6_cycles": 54208132,
+    "v5_cycles": 54208132,
+    "delta_cycles": 0
+  },
+  "G3/holdout": {
+    "v6_cycles": 53546667,
+    "v5_cycles": 53546667,
+    "delta_cycles": 0
+  },
+  "H0/development": {
+    "v6_cycles": 26296526,
+    "v5_cycles": 26296526,
+    "delta_cycles": 0
+  },
+  "H0/holdout": {
+    "v6_cycles": 26278580,
+    "v5_cycles": 26278580,
+    "delta_cycles": 0
+  },
+  "H1/development": {
+    "v6_cycles": 25774546,
+    "v5_cycles": 25774546,
+    "delta_cycles": 0
+  },
+  "H1/holdout": {
+    "v6_cycles": 25642846,
+    "v5_cycles": 25642846,
+    "delta_cycles": 0
+  }
+}

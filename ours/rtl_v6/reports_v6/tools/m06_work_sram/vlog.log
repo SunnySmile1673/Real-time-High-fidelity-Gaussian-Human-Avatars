@@ -1,0 +1,17 @@
+Model Technology ModelSim SE-64 vlog 10.7 Compiler 2017.12 Dec  7 2017
+Start time: 15:17:37 on Nov 09,2026
+vlog -vlog01compat "+define+TSMC_CM_UNIT_DELAY" tb_m06_work_sram.v m06_work_sram.v skegs_sram.v tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.v tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.v 
+-- Compiling module tb_m06_work_sram
+-- Compiling module m06_work_sram
+-- Compiling module skegs_sram
+-- Compiling module skegs_sram_masked
+-- Compiling module TSDN28HPCPUHDB128X64M4MWA
+-- Compiling module TSDN28HPCPUHDB128X64M4MWA_Int_Array
+-- Compiling module TSDN28HPCPUHDB512X32M4MWA
+-- Compiling module TSDN28HPCPUHDB512X32M4MWA_Int_Array
+
+Top level modules:
+	tb_m06_work_sram
+	skegs_sram
+End time: 15:17:37 on Nov 09,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

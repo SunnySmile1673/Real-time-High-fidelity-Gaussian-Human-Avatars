@@ -1,0 +1,4454 @@
+[
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 143636.78847533333,
+    "worst_queue_peak": 8609,
+    "nominal_capacity_fps": 6.24440689137545,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 80009784.1878122,
+        "first_output_ms": 162.54462,
+        "required_playout_offset_ms": 143512.92127733334,
+        "queue_peak_frames": 8602,
+        "steady_completion_fps": 6.246634846658229,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 170.47446,
+        "tail_completion_ms": 160179.587944,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 80071655.91508491,
+        "first_output_ms": 158.321816,
+        "required_playout_offset_ms": 143636.78847533333,
+        "queue_peak_frames": 8609,
+        "steady_completion_fps": 6.241339521578739,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 167.842888,
+        "tail_completion_ms": 160303.455142,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 80028852.7012987,
+        "first_output_ms": 161.338182,
+        "required_playout_offset_ms": 143551.09644133336,
+        "queue_peak_frames": 8604,
+        "steady_completion_fps": 6.245207607948304,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 168.831386,
+        "tail_completion_ms": 160217.763108,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 94492.35935933334,
+    "worst_queue_peak": 5663,
+    "nominal_capacity_fps": 9.00511668540409,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 55508521.41658342,
+        "first_output_ms": 111.602298,
+        "required_playout_offset_ms": 94461.39320933333,
+        "queue_peak_frames": 5662,
+        "steady_completion_fps": 9.002151248474693,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 118.228134,
+        "tail_completion_ms": 111128.059876,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 55523989.02397602,
+        "first_output_ms": 110.546638,
+        "required_playout_offset_ms": 94492.35935933334,
+        "queue_peak_frames": 5663,
+        "steady_completion_fps": 8.99940042958418,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 117.800578,
+        "tail_completion_ms": 111159.026026,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 55513289.00999001,
+        "first_output_ms": 111.300684,
+        "required_playout_offset_ms": 94470.93793133333,
+        "queue_peak_frames": 5662,
+        "steady_completion_fps": 9.001410071420425,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 118.194704,
+        "tail_completion_ms": 111137.604598,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 82206.25228333334,
+    "worst_queue_peak": 4927,
+    "nominal_capacity_fps": 10.124106890241658,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 49383205.84015984,
+        "first_output_ms": 98.86671,
+        "required_playout_offset_ms": 82198.51142533333,
+        "queue_peak_frames": 4926,
+        "steady_completion_fps": 10.117960226080465,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 105.729428,
+        "tail_completion_ms": 98865.178092,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 49387072.402597405,
+        "first_output_ms": 98.602854,
+        "required_playout_offset_ms": 82206.25228333334,
+        "queue_peak_frames": 4927,
+        "steady_completion_fps": 10.11709133865585,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 105.540252,
+        "tail_completion_ms": 98872.91895,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 49384398.4015984,
+        "first_output_ms": 98.791306,
+        "required_playout_offset_ms": 82200.89893333333,
+        "queue_peak_frames": 4927,
+        "steady_completion_fps": 10.117726046722884,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 105.725964,
+        "tail_completion_ms": 98867.5656,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 96249.66528133333,
+    "worst_queue_peak": 5769,
+    "nominal_capacity_fps": 8.86497092786346,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 56339892.48251748,
+        "first_output_ms": 115.235506,
+        "required_playout_offset_ms": 96125.79808333333,
+        "queue_peak_frames": 5761,
+        "steady_completion_fps": 8.87213005662316,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 120.069756,
+        "tail_completion_ms": 112792.46475,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 56401764.20979021,
+        "first_output_ms": 111.012702,
+        "required_playout_offset_ms": 96249.66528133333,
+        "queue_peak_frames": 5769,
+        "steady_completion_fps": 8.861451772396915,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 118.595942,
+        "tail_completion_ms": 112916.331948,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 56358960.99600399,
+        "first_output_ms": 114.029068,
+        "required_playout_offset_ms": 96163.97324733333,
+        "queue_peak_frames": 5764,
+        "steady_completion_fps": 8.869251210367938,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 118.830596,
+        "tail_completion_ms": 112830.639914,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 47105.236165333336,
+    "worst_queue_peak": 2823,
+    "nominal_capacity_fps": 15.696567854295072,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 31838629.711288713,
+        "first_output_ms": 64.293184,
+        "required_playout_offset_ms": 47074.270015333335,
+        "queue_peak_frames": 2821,
+        "steady_completion_fps": 15.695908936826532,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 67.82343,
+        "tail_completion_ms": 63740.936682,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 31854097.31868132,
+        "first_output_ms": 63.237524,
+        "required_playout_offset_ms": 47105.236165333336,
+        "queue_peak_frames": 2823,
+        "steady_completion_fps": 15.68754821718617,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 67.159128,
+        "tail_completion_ms": 63771.902832,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 31843397.304695304,
+        "first_output_ms": 63.99157,
+        "required_playout_offset_ms": 47083.814737333334,
+        "queue_peak_frames": 2822,
+        "steady_completion_fps": 15.693655861515436,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 67.411496,
+        "tail_completion_ms": 63750.481404,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 34819.129089333335,
+    "worst_queue_peak": 2087,
+    "nominal_capacity_fps": 19.442255583344004,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 25713314.134865135,
+        "first_output_ms": 51.557596,
+        "required_playout_offset_ms": 34811.38823133334,
+        "queue_peak_frames": 2086,
+        "steady_completion_fps": 19.432395122581074,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 54.94622,
+        "tail_completion_ms": 51478.054898,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 25717180.6973027,
+        "first_output_ms": 51.29374,
+        "required_playout_offset_ms": 34819.129089333335,
+        "queue_peak_frames": 2087,
+        "steady_completion_fps": 19.429190359648196,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 54.773448,
+        "tail_completion_ms": 51485.795756,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 25714506.696303695,
+        "first_output_ms": 51.482192,
+        "required_playout_offset_ms": 34813.77573933334,
+        "queue_peak_frames": 2086,
+        "steady_completion_fps": 19.43153133672959,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 54.942756,
+        "tail_completion_ms": 51480.442406,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 72556.15877933333,
+    "worst_queue_peak": 4348,
+    "nominal_capacity_fps": 11.21910223080563,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 44504974.14985015,
+        "first_output_ms": 91.581004,
+        "required_playout_offset_ms": 72432.29158133332,
+        "queue_peak_frames": 4341,
+        "steady_completion_fps": 11.2327095853554,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 94.86746,
+        "tail_completion_ms": 89098.958248,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 44566845.87712288,
+        "first_output_ms": 87.3582,
+        "required_playout_offset_ms": 72556.15877933333,
+        "queue_peak_frames": 4348,
+        "steady_completion_fps": 11.215598573744053,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 94.182792,
+        "tail_completion_ms": 89222.825446,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 44524042.663336664,
+        "first_output_ms": 90.374566,
+        "required_playout_offset_ms": 72470.46674533332,
+        "queue_peak_frames": 4343,
+        "steady_completion_fps": 11.228095408446352,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 94.367192,
+        "tail_completion_ms": 89137.133412,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 23411.729663333335,
+    "worst_queue_peak": 1403,
+    "nominal_capacity_fps": 24.976049235051814,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20003711.378621377,
+        "first_output_ms": 40.638682,
+        "required_playout_offset_ms": 23380.763513333335,
+        "queue_peak_frames": 1401,
+        "steady_completion_fps": 24.984959490348857,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 42.621134,
+        "tail_completion_ms": 40047.43018,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20019178.986013986,
+        "first_output_ms": 39.583022,
+        "required_playout_offset_ms": 23411.729663333335,
+        "queue_peak_frames": 1403,
+        "steady_completion_fps": 24.963781188527665,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 41.963212,
+        "tail_completion_ms": 40078.39633,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20008478.972027972,
+        "first_output_ms": 40.337068,
+        "required_playout_offset_ms": 23390.308235333338,
+        "queue_peak_frames": 1402,
+        "steady_completion_fps": 24.97925097498202,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 42.210408,
+        "tail_completion_ms": 40056.974902,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 11125.622587333333,
+    "worst_queue_peak": 666,
+    "nominal_capacity_fps": 36.017184149590385,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13878395.802197803,
+        "first_output_ms": 27.903094,
+        "required_playout_offset_ms": 11117.881729333334,
+        "queue_peak_frames": 666,
+        "steady_completion_fps": 36.0053236921979,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 29.559568,
+        "tail_completion_ms": 27784.548396,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13882262.364635365,
+        "first_output_ms": 27.639238,
+        "required_playout_offset_ms": 11125.622587333333,
+        "queue_peak_frames": 666,
+        "steady_completion_fps": 35.9943231116965,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 29.452778,
+        "tail_completion_ms": 27792.289254,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13879588.363636363,
+        "first_output_ms": 27.82769,
+        "required_playout_offset_ms": 11120.269237333334,
+        "queue_peak_frames": 666,
+        "steady_completion_fps": 36.00235838018665,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 29.551208,
+        "tail_completion_ms": 27786.935904,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 60709.40749133334,
+    "worst_queue_peak": 3638,
+    "nominal_capacity_fps": 12.936815558204506,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38587515.964035966,
+        "first_output_ms": 79.753754,
+        "required_playout_offset_ms": 60585.54029333334,
+        "queue_peak_frames": 3631,
+        "steady_completion_fps": 12.956334765679419,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 82.266314,
+        "tail_completion_ms": 77252.20696,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38649387.69130869,
+        "first_output_ms": 75.53095,
+        "required_playout_offset_ms": 60709.40749133334,
+        "queue_peak_frames": 3638,
+        "steady_completion_fps": 12.93357491322321,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 81.976218,
+        "tail_completion_ms": 77376.074158,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38606584.47752248,
+        "first_output_ms": 78.547316,
+        "required_playout_offset_ms": 60623.71545733334,
+        "queue_peak_frames": 3633,
+        "steady_completion_fps": 12.950196267550545,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 82.562642,
+        "tail_completion_ms": 77290.382124,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 11564.978375333334,
+    "worst_queue_peak": 693,
+    "nominal_capacity_fps": 35.4566656852911,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 14086253.192807192,
+        "first_output_ms": 28.811432,
+        "required_playout_offset_ms": 11534.012225333334,
+        "queue_peak_frames": 691,
+        "steady_completion_fps": 35.485296108627765,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 30.019988,
+        "tail_completion_ms": 28200.678892,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 14101720.800199801,
+        "first_output_ms": 27.755772,
+        "required_playout_offset_ms": 11564.978375333334,
+        "queue_peak_frames": 693,
+        "steady_completion_fps": 35.442591374959285,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 29.651586,
+        "tail_completion_ms": 28231.645042,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 14091020.786213785,
+        "first_output_ms": 28.509818,
+        "required_playout_offset_ms": 11543.556947333334,
+        "queue_peak_frames": 691,
+        "steady_completion_fps": 35.47378224602334,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 29.71024,
+        "tail_completion_ms": 28210.223614,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 17.295006666666985,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 62.77618241130467,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7960937.616383617,
+        "first_output_ms": 16.075844,
+        "required_playout_offset_ms": 17.295006666666985,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.998244617888226,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.47500466666669,
+        "tail_completion_ms": 16682.631758666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7964804.178821179,
+        "first_output_ms": 15.811988,
+        "required_playout_offset_ms": 16.807958666666984,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99809782030671,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.57171466666651,
+        "tail_completion_ms": 16682.672452666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7962130.177822178,
+        "first_output_ms": 16.00044,
+        "required_playout_offset_ms": 16.97197333333349,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99753936867102,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.459390666666508,
+        "tail_completion_ms": 16682.568826666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 54786.03287333334,
+    "worst_queue_peak": 3283,
+    "nominal_capacity_fps": 14.0092677595705,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 35628787.38361638,
+        "first_output_ms": 73.84013,
+        "required_playout_offset_ms": 54662.16567533334,
+        "queue_peak_frames": 3276,
+        "steady_completion_fps": 14.032994802378624,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 75.965742,
+        "tail_completion_ms": 71328.832342,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 35690659.110889114,
+        "first_output_ms": 69.617326,
+        "required_playout_offset_ms": 54786.03287333334,
+        "queue_peak_frames": 3283,
+        "steady_completion_fps": 14.006299032054327,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 75.975738,
+        "tail_completion_ms": 71452.69954,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 35647855.8971029,
+        "first_output_ms": 72.633692,
+        "required_playout_offset_ms": 54700.34083933334,
+        "queue_peak_frames": 3278,
+        "steady_completion_fps": 14.025793990971575,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 76.660368,
+        "tail_completion_ms": 71367.007506,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 5641.603757333334,
+    "worst_queue_peak": 338,
+    "nominal_capacity_fps": 44.8712509295696,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11127524.612387612,
+        "first_output_ms": 22.897808,
+        "required_playout_offset_ms": 5610.637607333334,
+        "queue_peak_frames": 336,
+        "steady_completion_fps": 44.92566640266068,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 23.719416,
+        "tail_completion_ms": 22277.304274,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11142992.21978022,
+        "first_output_ms": 21.842148,
+        "required_playout_offset_ms": 5641.603757333334,
+        "queue_peak_frames": 338,
+        "steady_completion_fps": 44.85723913723006,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 23.5483,
+        "tail_completion_ms": 22308.270424,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11132292.205794206,
+        "first_output_ms": 22.596194,
+        "required_playout_offset_ms": 5620.182329333334,
+        "queue_peak_frames": 336,
+        "steady_completion_fps": 44.90721303032899,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 23.594436,
+        "tail_completion_ms": 22286.848996,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 10.65785,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 99.87863550435517,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5002209.035964036,
+        "first_output_ms": 10.16222,
+        "required_playout_offset_ms": 10.65785,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99939772604563,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.228992666666688,
+        "tail_completion_ms": 16676.703498666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5006075.598401599,
+        "first_output_ms": 9.898364,
+        "required_playout_offset_ms": 10.49332,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99925092282145,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.265184666666507,
+        "tail_completion_ms": 16676.744192666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5003401.597402598,
+        "first_output_ms": 10.086816,
+        "required_playout_offset_ms": 10.555176,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99869244971991,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.29919866666651,
+        "tail_completion_ms": 16676.640566666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 51824.34555133334,
+    "worst_queue_peak": 3106,
+    "nominal_capacity_fps": 14.615056305693333,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 34149423.08691309,
+        "first_output_ms": 70.883318,
+        "required_playout_offset_ms": 51700.47835333334,
+        "queue_peak_frames": 3098,
+        "steady_completion_fps": 14.64133587915013,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 72.9633,
+        "tail_completion_ms": 68367.14502,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 34211294.81418581,
+        "first_output_ms": 66.660514,
+        "required_playout_offset_ms": 51824.34555133334,
+        "queue_peak_frames": 3106,
+        "steady_completion_fps": 14.612277771947229,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 72.99237,
+        "tail_completion_ms": 68491.012218,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 34168491.6003996,
+        "first_output_ms": 69.67688,
+        "required_playout_offset_ms": 51738.65351733333,
+        "queue_peak_frames": 3101,
+        "steady_completion_fps": 14.633497388319793,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 73.709232,
+        "tail_completion_ms": 68405.320184,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 2679.916435333334,
+    "worst_queue_peak": 160,
+    "nominal_capacity_fps": 51.74040267071859,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9648160.315684315,
+        "first_output_ms": 19.940996,
+        "required_playout_offset_ms": 2648.950285333334,
+        "queue_peak_frames": 158,
+        "steady_completion_fps": 51.81845689074,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 20.56913,
+        "tail_completion_ms": 19315.616952,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9663627.923076924,
+        "first_output_ms": 18.885336,
+        "required_playout_offset_ms": 2679.916435333334,
+        "queue_peak_frames": 160,
+        "steady_completion_fps": 51.727443016145656,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 20.496658,
+        "tail_completion_ms": 19346.583102,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9652927.909090908,
+        "first_output_ms": 19.639382,
+        "required_playout_offset_ms": 2658.495007333334,
+        "queue_peak_frames": 159,
+        "steady_completion_fps": 51.79390820354922,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 20.6433,
+        "tail_completion_ms": 19325.161674,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 7.507564,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 141.77514325009338,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3522844.739260739,
+        "first_output_ms": 7.205408,
+        "required_playout_offset_ms": 7.507564,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99997429307224,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.105986666666688,
+        "tail_completion_ms": 16673.739368666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3526711.301698302,
+        "first_output_ms": 6.941552,
+        "required_playout_offset_ms": 7.4155,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99982748702663,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.162930666666032,
+        "tail_completion_ms": 16673.780062666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3524037.3006993006,
+        "first_output_ms": 7.130004,
+        "required_playout_offset_ms": 7.430134,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99926900319176,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.219102666666508,
+        "tail_completion_ms": 16673.676436666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 50343.44682133334,
+    "worst_queue_peak": 3017,
+    "nominal_capacity_fps": 14.93804364589319,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 33409713.431568433,
+        "first_output_ms": 69.404858,
+        "required_playout_offset_ms": 50219.57962333334,
+        "queue_peak_frames": 3010,
+        "steady_completion_fps": 14.965735994171093,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 71.474556,
+        "tail_completion_ms": 66886.24629,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 33471585.15884116,
+        "first_output_ms": 65.182054,
+        "required_playout_offset_ms": 50343.44682133334,
+        "queue_peak_frames": 3017,
+        "steady_completion_fps": 14.935377307709421,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 71.500632,
+        "tail_completion_ms": 67010.113488,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 33428781.945054945,
+        "first_output_ms": 68.19842,
+        "required_playout_offset_ms": 50257.75478733334,
+        "queue_peak_frames": 3012,
+        "steady_completion_fps": 14.957546406146935,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 72.233608,
+        "tail_completion_ms": 66924.421454,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 1199.0177053333339,
+    "worst_queue_peak": 71,
+    "nominal_capacity_fps": 56.029199842398285,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 8908450.660339661,
+        "first_output_ms": 18.462536,
+        "required_playout_offset_ms": 1168.051555333334,
+        "queue_peak_frames": 70,
+        "steady_completion_fps": 56.12407909482029,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 18.993932,
+        "tail_completion_ms": 17834.718222,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 8923918.267732268,
+        "first_output_ms": 17.406876,
+        "required_playout_offset_ms": 1199.0177053333339,
+        "queue_peak_frames": 71,
+        "steady_completion_fps": 56.017327657507856,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 18.996434,
+        "tail_completion_ms": 17865.684372,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 8913218.253746254,
+        "first_output_ms": 18.160922,
+        "required_playout_offset_ms": 1177.596277333334,
+        "queue_peak_frames": 70,
+        "steady_completion_fps": 56.09528253014852,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 19.167676,
+        "tail_completion_ms": 17844.262944,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "Baseline",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 5.932366,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 179.40427148802422,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2783135.083916084,
+        "first_output_ms": 5.726948,
+        "required_playout_offset_ms": 5.932366,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 60.00026258074098,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.05684066666603,
+        "tail_completion_ms": 16672.257248666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2787001.646353646,
+        "first_output_ms": 5.463092,
+        "required_playout_offset_ms": 5.889624,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 60.00011577328462,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.15019466666603,
+        "tail_completion_ms": 16672.297942666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2784327.6453546453,
+        "first_output_ms": 5.651544,
+        "required_playout_offset_ms": 5.901188,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.999557284082975,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.17905466666651,
+        "tail_completion_ms": 16672.194316666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 79003.54000533333,
+    "worst_queue_peak": 4735,
+    "nominal_capacity_fps": 10.463027465090287,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 47783836.9000999,
+        "first_output_ms": 97.330304,
+        "required_playout_offset_ms": 78996.57480733332,
+        "queue_peak_frames": 4735,
+        "steady_completion_fps": 10.458531653061938,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 102.529646,
+        "tail_completion_ms": 95663.241474,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 47787316.01998002,
+        "first_output_ms": 97.01008,
+        "required_playout_offset_ms": 79003.54000533333,
+        "queue_peak_frames": 4735,
+        "steady_completion_fps": 10.457636796222186,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 102.238528,
+        "tail_completion_ms": 95670.206672,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 47783710.00699301,
+        "first_output_ms": 97.245764,
+        "required_playout_offset_ms": 78996.32076733332,
+        "queue_peak_frames": 4734,
+        "steady_completion_fps": 10.459027993494933,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 102.502306,
+        "tail_completion_ms": 95662.987434,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 62611.412591333334,
+    "worst_queue_peak": 3752,
+    "nominal_capacity_fps": 12.626441121793304,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 39598570.867132865,
+        "first_output_ms": 79.832874,
+        "required_playout_offset_ms": 62609.67220933334,
+        "queue_peak_frames": 3752,
+        "steady_completion_fps": 12.617430692355422,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 85.930712,
+        "tail_completion_ms": 79276.338876,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 39599440.18881119,
+        "first_output_ms": 79.752856,
+        "required_playout_offset_ms": 62611.412591333334,
+        "queue_peak_frames": 3752,
+        "steady_completion_fps": 12.617105193540374,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 85.944438,
+        "tail_completion_ms": 79278.079258,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 39598539.61238761,
+        "first_output_ms": 79.811714,
+        "required_playout_offset_ms": 62609.609637333335,
+        "queue_peak_frames": 3752,
+        "steady_completion_fps": 12.617611197345111,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 85.884206,
+        "tail_completion_ms": 79276.276304,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 58513.380997333334,
+    "worst_queue_peak": 3507,
+    "nominal_capacity_fps": 13.314702917903698,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 37552254.41158841,
+        "first_output_ms": 75.458516,
+        "required_playout_offset_ms": 58512.94666533334,
+        "queue_peak_frames": 3507,
+        "steady_completion_fps": 13.303999114359403,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 81.867542,
+        "tail_completion_ms": 75179.613332,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 37552471.36063936,
+        "first_output_ms": 75.438558,
+        "required_playout_offset_ms": 58513.380997333334,
+        "queue_peak_frames": 3507,
+        "steady_completion_fps": 13.303908755063826,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 81.870926,
+        "tail_completion_ms": 75180.047664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 37552247.27572428,
+        "first_output_ms": 75.45321,
+        "required_playout_offset_ms": 58512.93237933334,
+        "queue_peak_frames": 3507,
+        "steady_completion_fps": 13.304049106275256,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 81.855844,
+        "tail_completion_ms": 75179.599046,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 42098.354673333335,
+    "worst_queue_peak": 2523,
+    "nominal_capacity_fps": 17.033942593306648,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 29349678.39260739,
+        "first_output_ms": 60.331952,
+        "required_playout_offset_ms": 42091.38947533334,
+        "queue_peak_frames": 2522,
+        "steady_completion_fps": 17.030975572309213,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 62.433468,
+        "tail_completion_ms": 58758.056142,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 29353157.512487512,
+        "first_output_ms": 60.011728,
+        "required_playout_offset_ms": 42098.354673333335,
+        "queue_peak_frames": 2523,
+        "steady_completion_fps": 17.028602735710184,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 62.942232,
+        "tail_completion_ms": 58765.02134,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 29349551.4995005,
+        "first_output_ms": 60.247412,
+        "required_playout_offset_ms": 42091.13543533334,
+        "queue_peak_frames": 2522,
+        "steady_completion_fps": 17.03229179759459,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 62.727102,
+        "tail_completion_ms": 58757.802102,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 25706.227259333336,
+    "worst_queue_peak": 1540,
+    "nominal_capacity_fps": 23.623592991976093,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 21164412.35964036,
+        "first_output_ms": 42.834522,
+        "required_playout_offset_ms": 25704.486877333336,
+        "queue_peak_frames": 1540,
+        "steady_completion_fps": 23.60925881880498,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 45.683264,
+        "tail_completion_ms": 42371.153544,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 21165281.68131868,
+        "first_output_ms": 42.754504,
+        "required_playout_offset_ms": 25706.227259333336,
+        "queue_peak_frames": 1540,
+        "steady_completion_fps": 23.608119192401986,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 45.689734,
+        "tail_completion_ms": 42372.893926,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 21164381.104895104,
+        "first_output_ms": 42.813362,
+        "required_playout_offset_ms": 25704.424305333338,
+        "queue_peak_frames": 1540,
+        "steady_completion_fps": 23.609890819382155,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 45.629502,
+        "tail_completion_ms": 42371.090972,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 21608.195665333336,
+    "worst_queue_peak": 1295,
+    "nominal_capacity_fps": 26.15293534741485,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 19118095.904095903,
+        "first_output_ms": 38.460164,
+        "required_playout_offset_ms": 21607.761333333336,
+        "queue_peak_frames": 1295,
+        "steady_completion_fps": 26.132726622014623,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 41.612838,
+        "tail_completion_ms": 38274.428,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 19118312.853146855,
+        "first_output_ms": 38.440206,
+        "required_playout_offset_ms": 21608.195665333336,
+        "queue_peak_frames": 1295,
+        "steady_completion_fps": 26.132377983768414,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 41.616222,
+        "tail_completion_ms": 38274.862332,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 19118088.76823177,
+        "first_output_ms": 38.454858,
+        "required_playout_offset_ms": 21607.747047333334,
+        "queue_peak_frames": 1295,
+        "steady_completion_fps": 26.132919510538787,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 41.60114,
+        "tail_completion_ms": 38274.413714,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 23645.815233333335,
+    "worst_queue_peak": 1417,
+    "nominal_capacity_fps": 24.831018900872984,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20132625.725274727,
+        "first_output_ms": 41.832826,
+        "required_playout_offset_ms": 23638.850035333337,
+        "queue_peak_frames": 1416,
+        "steady_completion_fps": 24.834226293891497,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 42.871474,
+        "tail_completion_ms": 40305.516702,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20136104.845154844,
+        "first_output_ms": 41.512602,
+        "required_playout_offset_ms": 23645.815233333335,
+        "queue_peak_frames": 1417,
+        "steady_completion_fps": 24.829181280469523,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 43.33279,
+        "tail_completion_ms": 40312.4819,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20132498.83216783,
+        "first_output_ms": 41.748286,
+        "required_playout_offset_ms": 23638.595995333337,
+        "queue_peak_frames": 1416,
+        "steady_completion_fps": 24.837025067851254,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 42.839552,
+        "tail_completion_ms": 40305.262662,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 7253.687819333334,
+    "worst_queue_peak": 434,
+    "nominal_capacity_fps": 41.847205926060205,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11947359.692307692,
+        "first_output_ms": 24.335396,
+        "required_playout_offset_ms": 7251.947437333334,
+        "queue_peak_frames": 434,
+        "steady_completion_fps": 41.829225433540344,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 25.635232,
+        "tail_completion_ms": 23918.614104,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11948229.013986014,
+        "first_output_ms": 24.255378,
+        "required_playout_offset_ms": 7253.687819333334,
+        "queue_peak_frames": 434,
+        "steady_completion_fps": 41.82564824967244,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 25.562434,
+        "tail_completion_ms": 23920.354486,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11947328.437562438,
+        "first_output_ms": 24.314236,
+        "required_playout_offset_ms": 7251.884865333334,
+        "queue_peak_frames": 434,
+        "steady_completion_fps": 41.8312093408878,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 25.628314,
+        "tail_completion_ms": 23918.551532,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 3155.656225333334,
+    "worst_queue_peak": 189,
+    "nominal_capacity_fps": 50.49862245983235,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9901043.236763237,
+        "first_output_ms": 19.961038,
+        "required_playout_offset_ms": 3155.221893333334,
+        "queue_peak_frames": 189,
+        "steady_completion_fps": 50.46258924772598,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 21.485538,
+        "tail_completion_ms": 19821.88856,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9901260.185814185,
+        "first_output_ms": 19.94108,
+        "required_playout_offset_ms": 3155.656225333334,
+        "queue_peak_frames": 189,
+        "steady_completion_fps": 50.46128926002203,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 21.488922,
+        "tail_completion_ms": 19822.322892,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9901036.1008991,
+        "first_output_ms": 19.955732,
+        "required_playout_offset_ms": 3155.207607333334,
+        "queue_peak_frames": 189,
+        "steady_completion_fps": 50.46330849625959,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 21.47384,
+        "tail_completion_ms": 19821.874274,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 14419.549305333334,
+    "worst_queue_peak": 864,
+    "nominal_capacity_fps": 32.20076708280035,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 15524101.285714285,
+        "first_output_ms": 32.583266,
+        "required_playout_offset_ms": 14412.584107333334,
+        "queue_peak_frames": 863,
+        "steady_completion_fps": 32.21416465582169,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 33.17522,
+        "tail_completion_ms": 31079.250774,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 15527580.405594405,
+        "first_output_ms": 32.263042,
+        "required_playout_offset_ms": 14419.549305333334,
+        "queue_peak_frames": 864,
+        "steady_completion_fps": 32.20567620203008,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 33.528068,
+        "tail_completion_ms": 31086.215972,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 15523974.392607393,
+        "first_output_ms": 32.498726,
+        "required_playout_offset_ms": 14412.330067333334,
+        "queue_peak_frames": 863,
+        "steady_completion_fps": 32.21887415634388,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 33.323104,
+        "tail_completion_ms": 31078.996734,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 15.738442,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 68.12263285666799,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7338835.252747253,
+        "first_output_ms": 15.085836,
+        "required_playout_offset_ms": 15.611214,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99758522453653,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.34612866666651,
+        "tail_completion_ms": 16681.415860666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7339704.574425574,
+        "first_output_ms": 15.005818,
+        "required_playout_offset_ms": 15.738442,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99788441337326,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.482818666666688,
+        "tail_completion_ms": 16681.328588666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7338803.998001998,
+        "first_output_ms": 15.064676,
+        "required_playout_offset_ms": 15.684544,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.996887638189676,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.316262666666507,
+        "tail_completion_ms": 16681.537578666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 11.425276,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 94.46910330898443,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5292518.797202798,
+        "first_output_ms": 10.711478,
+        "required_playout_offset_ms": 11.423648,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99768393756914,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.252066666666508,
+        "tail_completion_ms": 16677.279910666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5292735.746253747,
+        "first_output_ms": 10.69152,
+        "required_playout_offset_ms": 11.425276,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99775887799931,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.250632666666686,
+        "tail_completion_ms": 16677.257984666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5292511.661338662,
+        "first_output_ms": 10.706172,
+        "required_playout_offset_ms": 11.410194,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99750953521461,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.26845266666651,
+        "tail_completion_ms": 16677.310302666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 9806.423009333334,
+    "worst_queue_peak": 587,
+    "nominal_capacity_fps": 37.811982365907504,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13219842.396603396,
+        "first_output_ms": 27.958496,
+        "required_playout_offset_ms": 9799.457811333334,
+        "queue_peak_frames": 587,
+        "steady_completion_fps": 37.83597834120468,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 28.521328,
+        "tail_completion_ms": 26466.124478,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13223321.516483517,
+        "first_output_ms": 27.638272,
+        "required_playout_offset_ms": 9806.423009333334,
+        "queue_peak_frames": 587,
+        "steady_completion_fps": 37.824269206384066,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 28.625716,
+        "tail_completion_ms": 26473.089676,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13219715.503496503,
+        "first_output_ms": 27.873956,
+        "required_playout_offset_ms": 9799.203771333334,
+        "queue_peak_frames": 587,
+        "steady_completion_fps": 37.842475180400996,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 28.5909,
+        "tail_completion_ms": 26465.870438,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 10.83609,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 99.2960765038523,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5034576.363636363,
+        "first_output_ms": 10.461066,
+        "required_playout_offset_ms": 10.720722,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99872673640834,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.125936666666508,
+        "tail_completion_ms": 16676.800494666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5035445.685314685,
+        "first_output_ms": 10.381048,
+        "required_playout_offset_ms": 10.83609,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99902593662991,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.229504666666685,
+        "tail_completion_ms": 16676.713222666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5034545.108891109,
+        "first_output_ms": 10.439906,
+        "required_playout_offset_ms": 10.712664,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99802912351688,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.18083866666603,
+        "tail_completion_ms": 16676.922212666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 6.411648,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 167.3093096923048,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2988259.9080919083,
+        "first_output_ms": 6.086708,
+        "required_playout_offset_ms": 6.411648,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.998825453197206,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.959124666666508,
+        "tail_completion_ms": 16672.664544666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2988476.8571428573,
+        "first_output_ms": 6.06675,
+        "required_playout_offset_ms": 6.393462,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99890039647904,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.997318666666686,
+        "tail_completion_ms": 16672.642618666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2988252.772227772,
+        "first_output_ms": 6.081402,
+        "required_playout_offset_ms": 6.40987,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99865104420627,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.97551066666651,
+        "tail_completion_ms": 16672.694936666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 7499.860393333334,
+    "worst_queue_peak": 449,
+    "nominal_capacity_fps": 41.42092893673734,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 12067713.217782218,
+        "first_output_ms": 25.646104,
+        "required_playout_offset_ms": 7492.895195333334,
+        "queue_peak_frames": 449,
+        "steady_completion_fps": 41.453039527237564,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 26.19438,
+        "tail_completion_ms": 24159.561862,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 12071192.337662337,
+        "first_output_ms": 25.32588,
+        "required_playout_offset_ms": 7499.860393333334,
+        "queue_peak_frames": 449,
+        "steady_completion_fps": 41.43898504720518,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 26.174536,
+        "tail_completion_ms": 24166.52706,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 12067586.324675325,
+        "first_output_ms": 25.561564,
+        "required_playout_offset_ms": 7492.641155333334,
+        "queue_peak_frames": 449,
+        "steady_completion_fps": 41.46083804510345,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 26.224792,
+        "tail_completion_ms": 24159.307822,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 8.38491,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 128.7559227181,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3882447.1848151847,
+        "first_output_ms": 8.148674,
+        "required_playout_offset_ms": 8.296646,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.999297486592866,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.11762466666794,
+        "tail_completion_ms": 16674.492816666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3883316.5064935065,
+        "first_output_ms": 8.068656,
+        "required_playout_offset_ms": 8.38491,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99959669250689,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.151134666666984,
+        "tail_completion_ms": 16674.405544666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3882415.93006993,
+        "first_output_ms": 8.127514,
+        "required_playout_offset_ms": 8.333582,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99859986042905,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.17223866666603,
+        "tail_completion_ms": 16674.614534666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 3.937508,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 272.27959383866386,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1836130.7292707292,
+        "first_output_ms": 3.774316,
+        "required_playout_offset_ms": 3.905648,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99939620525988,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.836616666666508,
+        "tail_completion_ms": 16670.356866666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1836347.6783216784,
+        "first_output_ms": 3.754358,
+        "required_playout_offset_ms": 3.937508,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99947114996754,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.870674666666687,
+        "tail_completion_ms": 16670.334940666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1836123.5934065934,
+        "first_output_ms": 3.76901,
+        "required_playout_offset_ms": 3.923938,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99922179295071,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.829040666666508,
+        "tail_completion_ms": 16670.387258666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 6346.524461333334,
+    "worst_queue_peak": 380,
+    "nominal_capacity_fps": 43.49679253226598,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11491621.343656344,
+        "first_output_ms": 24.489858,
+        "required_playout_offset_ms": 6339.559263333334,
+        "queue_peak_frames": 379,
+        "steady_completion_fps": 43.534031169637785,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 25.030856,
+        "tail_completion_ms": 23006.22593,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11495100.463536464,
+        "first_output_ms": 24.169634,
+        "required_playout_offset_ms": 6346.524461333334,
+        "queue_peak_frames": 380,
+        "steady_completion_fps": 43.51853043085276,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 25.060306,
+        "tail_completion_ms": 23013.191128,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11491494.45054945,
+        "first_output_ms": 24.405318,
+        "required_playout_offset_ms": 6339.305223333334,
+        "queue_peak_frames": 379,
+        "steady_completion_fps": 43.5426324118922,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 25.04169,
+        "tail_completion_ms": 23005.97189,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 7.159266,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 151.18416665941783,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3306355.3106893105,
+        "first_output_ms": 6.992428,
+        "required_playout_offset_ms": 7.133122,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99958288045086,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.129614666667937,
+        "tail_completion_ms": 16673.338914666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3307224.6323676324,
+        "first_output_ms": 6.91241,
+        "required_playout_offset_ms": 7.159266,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99988208921131,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.153036666666985,
+        "tail_completion_ms": 16673.251642666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3306324.055944056,
+        "first_output_ms": 6.971268,
+        "required_playout_offset_ms": 7.15048,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99888524765038,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 17.16794466666603,
+        "tail_completion_ms": 16673.460632666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 2.711864,
+    "worst_queue_peak": 0,
+    "nominal_capacity_fps": 396.74485000214736,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1260038.855144855,
+        "first_output_ms": 2.61807,
+        "required_playout_offset_ms": 2.682984,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.999681600057,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.781566666666507,
+        "tail_completion_ms": 16669.202964666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1260255.8041958043,
+        "first_output_ms": 2.598112,
+        "required_playout_offset_ms": 2.711864,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.99975654547764,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.807346666666685,
+        "tail_completion_ms": 16669.181038666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1260031.7192807193,
+        "first_output_ms": 2.612764,
+        "required_playout_offset_ms": 2.68091,
+        "queue_peak_frames": 0,
+        "steady_completion_fps": 59.999507186088614,
+        "max_input_wait_ms": 0.0,
+        "max_completion_gap_ms": 16.795202666666032,
+        "tail_completion_ms": 16669.233356666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 77354.29528533333,
+    "worst_queue_peak": 4638,
+    "nominal_capacity_fps": 10.646561992325019,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 46941659.325674325,
+        "first_output_ms": 163.325526,
+        "required_playout_offset_ms": 77310.53530333332,
+        "queue_peak_frames": 4635,
+        "steady_completion_fps": 10.651002118964835,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 175.405544,
+        "tail_completion_ms": 93977.20197,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 46963517.45854146,
+        "first_output_ms": 159.206044,
+        "required_playout_offset_ms": 77354.29528533333,
+        "queue_peak_frames": 4638,
+        "steady_completion_fps": 10.646112142459971,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 174.01872,
+        "tail_completion_ms": 94020.961952,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 46949950.84815185,
+        "first_output_ms": 162.155146,
+        "required_playout_offset_ms": 77327.13493133333,
+        "queue_peak_frames": 4636,
+        "steady_completion_fps": 10.649263946803154,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 176.442378,
+        "tail_completion_ms": 93993.801598,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 61078.54089333334,
+    "worst_queue_peak": 3661,
+    "nominal_capacity_fps": 12.87539169829184,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38828305.8021978,
+        "first_output_ms": 109.051886,
+        "required_playout_offset_ms": 61067.60154933333,
+        "queue_peak_frames": 3661,
+        "steady_completion_fps": 12.870538187960706,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 117.040164,
+        "tail_completion_ms": 77734.268216,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38833770.00999001,
+        "first_output_ms": 108.022074,
+        "required_playout_offset_ms": 61078.54089333334,
+        "queue_peak_frames": 3661,
+        "steady_completion_fps": 12.868752655336289,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 117.34107,
+        "tail_completion_ms": 77745.20756,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38830378.30969031,
+        "first_output_ms": 108.759274,
+        "required_playout_offset_ms": 61071.75070933333,
+        "queue_peak_frames": 3661,
+        "steady_completion_fps": 12.869903749468147,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 117.946796,
+        "tail_completion_ms": 77738.417376,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 57009.60719333334,
+    "worst_queue_peak": 3417,
+    "nominal_capacity_fps": 13.586463423789658,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 36799969.85314685,
+        "first_output_ms": 95.483478,
+        "required_playout_offset_ms": 57006.87297933333,
+        "queue_peak_frames": 3417,
+        "steady_completion_fps": 13.577903810537414,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 103.09631,
+        "tail_completion_ms": 73673.539646,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 36801335.59440559,
+        "first_output_ms": 95.226086,
+        "required_playout_offset_ms": 57009.60719333334,
+        "queue_peak_frames": 3417,
+        "steady_completion_fps": 13.577407103716084,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 103.171672,
+        "tail_completion_ms": 73676.27386,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 36800487.58541459,
+        "first_output_ms": 95.410316,
+        "required_playout_offset_ms": 57007.909479333335,
+        "queue_peak_frames": 3417,
+        "steady_completion_fps": 13.577727465844248,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 103.322898,
+        "tail_completion_ms": 73674.576146,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 41195.50852133334,
+    "worst_queue_peak": 2470,
+    "nominal_capacity_fps": 17.299729862343593,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 28880327.275724277,
+        "first_output_ms": 117.847194,
+        "required_playout_offset_ms": 41151.74853933333,
+        "queue_peak_frames": 2468,
+        "steady_completion_fps": 17.31926733842615,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 126.655666,
+        "tail_completion_ms": 57818.415206,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 28902185.40859141,
+        "first_output_ms": 113.727712,
+        "required_playout_offset_ms": 41195.50852133334,
+        "queue_peak_frames": 2470,
+        "steady_completion_fps": 17.306341460530394,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 126.194632,
+        "tail_completion_ms": 57862.175188,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 28888618.7982018,
+        "first_output_ms": 116.676814,
+        "required_playout_offset_ms": 41168.34816733334,
+        "queue_peak_frames": 2469,
+        "steady_completion_fps": 17.31467190466936,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 127.221128,
+        "tail_completion_ms": 57835.014834,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 24923.877054,
+    "worst_queue_peak": 1494,
+    "nominal_capacity_fps": 24.070357122348973,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20766973.75224775,
+        "first_output_ms": 63.573554,
+        "required_playout_offset_ms": 24911.907898,
+        "queue_peak_frames": 1493,
+        "steady_completion_fps": 24.068482070898156,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.230728,
+        "tail_completion_ms": 41578.57456466666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20772437.96003996,
+        "first_output_ms": 62.543742,
+        "required_playout_offset_ms": 24923.877054,
+        "queue_peak_frames": 1494,
+        "steady_completion_fps": 24.062238696763398,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.11982,
+        "tail_completion_ms": 41590.54372066666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 20769046.25974026,
+        "first_output_ms": 63.280942,
+        "required_playout_offset_ms": 24916.34967,
+        "queue_peak_frames": 1494,
+        "steady_completion_fps": 24.066263491954352,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.725546,
+        "tail_completion_ms": 41583.01633666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 20867.739342,
+    "worst_queue_peak": 1251,
+    "nominal_capacity_fps": 26.680891431737805,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 18738637.803196803,
+        "first_output_ms": 50.005146,
+        "required_playout_offset_ms": 20864.747736,
+        "queue_peak_frames": 1250,
+        "steady_completion_fps": 26.666414435038863,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.06740866666665,
+        "tail_completion_ms": 37531.41440266666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 18740003.544455543,
+        "first_output_ms": 49.747754,
+        "required_playout_offset_ms": 20867.739342,
+        "queue_peak_frames": 1251,
+        "steady_completion_fps": 26.664498641945684,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.28504266666666,
+        "tail_completion_ms": 37534.406008666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 18739155.535464536,
+        "first_output_ms": 49.931984,
+        "required_playout_offset_ms": 20865.857398,
+        "queue_peak_frames": 1250,
+        "steady_completion_fps": 26.665734259904568,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.01734866666666,
+        "tail_completion_ms": 37532.524064666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 23116.146415333336,
+    "worst_queue_peak": 1386,
+    "nominal_capacity_fps": 25.16161936403912,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 19849676.873126872,
+        "first_output_ms": 95.108084,
+        "required_playout_offset_ms": 23072.386433333337,
+        "queue_peak_frames": 1384,
+        "steady_completion_fps": 25.211247474963585,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 102.280806,
+        "tail_completion_ms": 39739.0531,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 19871535.005994007,
+        "first_output_ms": 90.988602,
+        "required_playout_offset_ms": 23116.146415333336,
+        "queue_peak_frames": 1386,
+        "steady_completion_fps": 25.183866934509336,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 102.576946,
+        "tail_completion_ms": 39782.813082,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 19857968.395604394,
+        "first_output_ms": 93.937704,
+        "required_playout_offset_ms": 23088.986061333337,
+        "queue_peak_frames": 1385,
+        "steady_completion_fps": 25.201510957597524,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 102.610582,
+        "tail_completion_ms": 39755.652728,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 6867.352316666664,
+    "worst_queue_peak": 412,
+    "nominal_capacity_fps": 42.58295404800387,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11736323.34965035,
+        "first_output_ms": 40.834444,
+        "required_playout_offset_ms": 6855.3831606666645,
+        "queue_peak_frames": 411,
+        "steady_completion_fps": 42.60071285276883,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.10695266666666,
+        "tail_completion_ms": 23521.951568666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11741787.557442557,
+        "first_output_ms": 39.804632,
+        "required_playout_offset_ms": 6867.352316666664,
+        "queue_peak_frames": 412,
+        "steady_completion_fps": 42.581157351334525,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.97789866666666,
+        "tail_completion_ms": 23533.920724666663,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11738395.857142856,
+        "first_output_ms": 40.541832,
+        "required_playout_offset_ms": 6859.824932666664,
+        "queue_peak_frames": 411,
+        "steady_completion_fps": 42.59376292335514,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.90618066666666,
+        "tail_completion_ms": 23526.393340666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 2811.364566666664,
+    "worst_queue_peak": 168,
+    "nominal_capacity_fps": 51.49673646583543,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9707987.400599401,
+        "first_output_ms": 27.266036,
+        "required_playout_offset_ms": 2808.3729606666643,
+        "queue_peak_frames": 168,
+        "steady_completion_fps": 51.47732765027447,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.47354666666665,
+        "tail_completion_ms": 19474.791406666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9709353.141858142,
+        "first_output_ms": 27.008644,
+        "required_playout_offset_ms": 2811.364566666664,
+        "queue_peak_frames": 168,
+        "steady_completion_fps": 51.47018889799451,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.69118066666665,
+        "tail_completion_ms": 19477.783012666663,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9708505.132867133,
+        "first_output_ms": 27.192874,
+        "required_playout_offset_ms": 2809.482622666664,
+        "queue_peak_frames": 168,
+        "steady_completion_fps": 51.47479302837947,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.42348666666666,
+        "tail_completion_ms": 19475.901068666662,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 14089.912943333335,
+    "worst_queue_peak": 845,
+    "nominal_capacity_fps": 32.56011512741472,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 15334352.926073926,
+        "first_output_ms": 83.738534,
+        "required_playout_offset_ms": 14046.132023333334,
+        "queue_peak_frames": 842,
+        "steady_completion_fps": 32.65020909804265,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 90.713744,
+        "tail_completion_ms": 30699.374558,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 15356211.058941059,
+        "first_output_ms": 79.619052,
+        "required_playout_offset_ms": 14089.912943333335,
+        "queue_peak_frames": 845,
+        "steady_completion_fps": 32.60430133513604,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 90.960308,
+        "tail_completion_ms": 30743.13454,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 15342644.448551448,
+        "first_output_ms": 82.568154,
+        "required_playout_offset_ms": 14062.792525333334,
+        "queue_peak_frames": 843,
+        "steady_completion_fps": 32.63388093158474,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 90.431868,
+        "tail_completion_ms": 30715.974186,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 81.809732,
+    "worst_queue_peak": 4,
+    "nominal_capacity_fps": 69.19013599973594,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7220999.402597402,
+        "first_output_ms": 29.464894,
+        "required_playout_offset_ms": 81.668444,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.98920843600727,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.31002266666665,
+        "tail_completion_ms": 16724.736758666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7226463.610389611,
+        "first_output_ms": 28.435082,
+        "required_playout_offset_ms": 81.553136,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.9937400107436,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.18096866666666,
+        "tail_completion_ms": 16724.163824666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7223071.91008991,
+        "first_output_ms": 29.172282,
+        "required_playout_offset_ms": 81.809732,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.99112631338235,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.10925066666665,
+        "tail_completion_ms": 16724.301454666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 67.185834,
+    "worst_queue_peak": 3,
+    "nominal_capacity_fps": 96.26437997308038,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5192663.453546453,
+        "first_output_ms": 15.896486,
+        "required_playout_offset_ms": 67.062216,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99136626784044,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.67661666666666,
+        "tail_completion_ms": 16708.335916666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5194029.194805195,
+        "first_output_ms": 15.639094,
+        "required_playout_offset_ms": 67.034608,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99249908886546,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.89425066666665,
+        "tail_completion_ms": 16708.192662666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5193181.185814186,
+        "first_output_ms": 15.823324,
+        "required_playout_offset_ms": 67.185834,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99184586668281,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.62655666666666,
+        "tail_completion_ms": 16708.227156666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 9582.447293333335,
+    "worst_queue_peak": 574,
+    "nominal_capacity_fps": 38.17215363414023,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13076695.456543457,
+        "first_output_ms": 78.053768,
+        "required_playout_offset_ms": 9538.666373333333,
+        "queue_peak_frames": 571,
+        "steady_completion_fps": 38.30081679812268,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 85.015592,
+        "tail_completion_ms": 26179.544304,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13098553.58941059,
+        "first_output_ms": 73.934286,
+        "required_playout_offset_ms": 9582.447293333335,
+        "queue_peak_frames": 574,
+        "steady_completion_fps": 38.23765934616586,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 85.337524,
+        "tail_completion_ms": 26223.304286,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13084986.97902098,
+        "first_output_ms": 76.883388,
+        "required_playout_offset_ms": 9555.326875333334,
+        "queue_peak_frames": 572,
+        "steady_completion_fps": 38.27834985577566,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 84.567064,
+        "tail_completion_ms": 26196.143932,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 75.657116,
+    "worst_queue_peak": 3,
+    "nominal_capacity_fps": 100.6277938453736,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 4963341.933066933,
+        "first_output_ms": 23.780128,
+        "required_playout_offset_ms": 75.57475,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99316493709081,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.41156666666666,
+        "tail_completion_ms": 16706.640562666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 4968806.140859141,
+        "first_output_ms": 22.750316,
+        "required_playout_offset_ms": 75.648736,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99769710961629,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.28251266666666,
+        "tail_completion_ms": 16706.067628666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 4965414.44055944,
+        "first_output_ms": 23.487516,
+        "required_playout_offset_ms": 75.657116,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.995083067459916,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.21079466666666,
+        "tail_completion_ms": 16706.205258666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 61.033218,
+    "worst_queue_peak": 2,
+    "nominal_capacity_fps": 170.27816869923726,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2935005.984015984,
+        "first_output_ms": 10.21172,
+        "required_playout_offset_ms": 60.968522,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.995323053571816,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.77816066666665,
+        "tail_completion_ms": 16690.239720666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2936371.7252747254,
+        "first_output_ms": 9.954328,
+        "required_playout_offset_ms": 60.881992,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99645602403567,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.99579466666665,
+        "tail_completion_ms": 16690.096466666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2935523.7162837163,
+        "first_output_ms": 10.138558,
+        "required_playout_offset_ms": 61.033218,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99580271568129,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.72810066666666,
+        "tail_completion_ms": 16690.130960666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 7328.720471333334,
+    "worst_queue_peak": 438,
+    "nominal_capacity_fps": 41.77204409327543,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11947869.728271728,
+        "first_output_ms": 75.211384,
+        "required_playout_offset_ms": 7284.939551333334,
+        "queue_peak_frames": 436,
+        "steady_completion_fps": 41.929030494111586,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 82.166524,
+        "tail_completion_ms": 23919.635196,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11969727.861138862,
+        "first_output_ms": 71.091902,
+        "required_playout_offset_ms": 7328.720471333334,
+        "queue_peak_frames": 438,
+        "steady_completion_fps": 41.85335237403368,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 82.52614,
+        "tail_completion_ms": 23963.395178,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11956161.25074925,
+        "first_output_ms": 74.041004,
+        "required_playout_offset_ms": 7301.600053333334,
+        "queue_peak_frames": 437,
+        "steady_completion_fps": 41.90210687683432,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 81.641836,
+        "tail_completion_ms": 23936.234824,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 72.744608,
+    "worst_queue_peak": 2,
+    "nominal_capacity_fps": 130.2089975149367,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3834516.2047952046,
+        "first_output_ms": 20.937744,
+        "required_playout_offset_ms": 72.683002,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99514339069375,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.46234866666666,
+        "tail_completion_ms": 16697.592488666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3839980.4125874126,
+        "first_output_ms": 19.907932,
+        "required_playout_offset_ms": 72.744608,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.999675862159265,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.33329466666666,
+        "tail_completion_ms": 16697.019554666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3836588.7122877124,
+        "first_output_ms": 20.645132,
+        "required_playout_offset_ms": 72.61249,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.9970616475791,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.26157666666666,
+        "tail_completion_ms": 16697.157184666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 57.956918,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 276.6181335518019,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1806180.2557442558,
+        "first_output_ms": 7.369336,
+        "required_playout_offset_ms": 57.921684,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99730164952032,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.82894266666666,
+        "tail_completion_ms": 16681.191646666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1807545.997002997,
+        "first_output_ms": 7.111944,
+        "required_playout_offset_ms": 57.892802,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.998434694714966,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.04657666666665,
+        "tail_completion_ms": 16681.048392666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1806697.988011988,
+        "first_output_ms": 7.296174,
+        "required_playout_offset_ms": 57.956918,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99778134326816,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.77888266666666,
+        "tail_completion_ms": 16681.082886666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 6201.828775333334,
+    "worst_queue_peak": 370,
+    "nominal_capacity_fps": 43.839264444937996,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11383442.716283716,
+        "first_output_ms": 73.79014,
+        "required_playout_offset_ms": 6158.047855333334,
+        "queue_peak_frames": 368,
+        "steady_completion_fps": 44.013782446013565,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 80.741918,
+        "tail_completion_ms": 22789.652318,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11405300.84915085,
+        "first_output_ms": 69.670658,
+        "required_playout_offset_ms": 6201.828775333334,
+        "queue_peak_frames": 370,
+        "steady_completion_fps": 43.930399140724404,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 81.120374,
+        "tail_completion_ms": 22833.4123,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 11391734.238761239,
+        "first_output_ms": 72.61976,
+        "required_playout_offset_ms": 6174.708357333334,
+        "queue_peak_frames": 369,
+        "steady_completion_fps": 43.984115879432885,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 80.194266,
+        "tail_completion_ms": 22806.251946,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 71.338842,
+    "worst_queue_peak": 2,
+    "nominal_capacity_fps": 152.64596202537987,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3270089.192807193,
+        "first_output_ms": 19.5165,
+        "required_playout_offset_ms": 71.258396,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99613265908409,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.48771866666665,
+        "tail_completion_ms": 16693.068340666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3275553.4005994005,
+        "first_output_ms": 18.486688,
+        "required_playout_offset_ms": 71.338842,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 60.00066528002961,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 68.35866466666666,
+        "tail_completion_ms": 16692.495406666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3272161.7002997003,
+        "first_output_ms": 19.223888,
+        "required_playout_offset_ms": 71.14622,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99805097923179,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.28694666666665,
+        "tail_completion_ms": 16692.633036666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C2",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 56.418696,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 402.21411307138294,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1241753.2437562437,
+        "first_output_ms": 5.948092,
+        "required_playout_offset_ms": 56.398192,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99829098908819,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.85431266666666,
+        "tail_completion_ms": 16676.667498666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1243118.985014985,
+        "first_output_ms": 5.6907,
+        "required_playout_offset_ms": 56.416632,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99942407165073,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.07194666666666,
+        "tail_completion_ms": 16676.524244666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1242270.976023976,
+        "first_output_ms": 5.87493,
+        "required_playout_offset_ms": 56.418696,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99877069865627,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.80425266666666,
+        "tail_completion_ms": 16676.558738666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 61154.119631333335,
+    "worst_queue_peak": 3666,
+    "nominal_capacity_fps": 12.862887251830887,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38871521.62737263,
+        "first_output_ms": 98.43283,
+        "required_playout_offset_ms": 61154.119631333335,
+        "queue_peak_frames": 3666,
+        "steady_completion_fps": 12.85483365365216,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 107.780706,
+        "tail_completion_ms": 77820.786298,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38869733.18881119,
+        "first_output_ms": 97.778786,
+        "required_playout_offset_ms": 61150.53917733334,
+        "queue_peak_frames": 3666,
+        "steady_completion_fps": 12.855599538707727,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 109.502334,
+        "tail_completion_ms": 77817.205844,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 38863291.4005994,
+        "first_output_ms": 98.241732,
+        "required_playout_offset_ms": 61137.642717333336,
+        "queue_peak_frames": 3665,
+        "steady_completion_fps": 12.857847287764148,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 108.326428,
+        "tail_completion_ms": 77804.309384,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 53095.22714133334,
+    "worst_queue_peak": 3182,
+    "nominal_capacity_fps": 14.348807713778113,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 34846100.8031968,
+        "first_output_ms": 77.326068,
+        "required_playout_offset_ms": 53095.22714133334,
+        "queue_peak_frames": 3182,
+        "steady_completion_fps": 14.335979259196726,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 84.858788,
+        "tail_completion_ms": 69761.893808,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 34845653.492507495,
+        "first_output_ms": 77.162666,
+        "required_playout_offset_ms": 53094.33162533333,
+        "queue_peak_frames": 3182,
+        "steady_completion_fps": 14.336217507741965,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 84.983894,
+        "tail_completion_ms": 69760.998292,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 34844043.02197802,
+        "first_output_ms": 77.278316,
+        "required_playout_offset_ms": 53091.107463333334,
+        "queue_peak_frames": 3182,
+        "steady_completion_fps": 14.33691627113261,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 84.898124,
+        "tail_completion_ms": 69757.77413,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 16,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 51080.50854733334,
+    "worst_queue_peak": 3061,
+    "nominal_capacity_fps": 14.775523803583514,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 33839747.85914086,
+        "first_output_ms": 72.049388,
+        "required_playout_offset_ms": 51080.50854733334,
+        "queue_peak_frames": 3061,
+        "steady_completion_fps": 14.76117737251269,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 79.128308,
+        "tail_completion_ms": 67747.175214,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 33839635.92907093,
+        "first_output_ms": 72.00864,
+        "required_playout_offset_ms": 51080.28446333334,
+        "queue_peak_frames": 3061,
+        "steady_completion_fps": 14.76124060069886,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 79.106446,
+        "tail_completion_ms": 67746.95113,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 33839233.3026973,
+        "first_output_ms": 72.037462,
+        "required_playout_offset_ms": 51079.478405333335,
+        "queue_peak_frames": 3061,
+        "steady_completion_fps": 14.761425815336658,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 79.13811,
+        "tail_completion_ms": 67746.145072,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 27620.935672,
+    "worst_queue_peak": 1656,
+    "nominal_capacity_fps": 22.603985742244017,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 22119992.717282716,
+        "first_output_ms": 63.289748,
+        "required_playout_offset_ms": 27620.935672,
+        "queue_peak_frames": 1656,
+        "steady_completion_fps": 22.596197929602273,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.31353066666665,
+        "tail_completion_ms": 44287.602338666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 22118204.27872128,
+        "first_output_ms": 62.635704,
+        "required_playout_offset_ms": 27618.009262,
+        "queue_peak_frames": 1656,
+        "steady_completion_fps": 22.59856450868818,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.099922,
+        "tail_completion_ms": 44284.675928666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 22111762.49050949,
+        "first_output_ms": 63.09865,
+        "required_playout_offset_ms": 27604.649856,
+        "queue_peak_frames": 1655,
+        "steady_completion_fps": 22.60551127056573,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.115936,
+        "tail_completion_ms": 44271.31652266666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 19583.149944,
+    "worst_queue_peak": 1174,
+    "nominal_capacity_fps": 27.63259628101367,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 18094571.893106893,
+        "first_output_ms": 42.182986,
+        "required_playout_offset_ms": 19583.149944,
+        "queue_peak_frames": 1174,
+        "steady_completion_fps": 27.610543422538978,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.02612666666666,
+        "tail_completion_ms": 36249.81661066666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 18094124.58241758,
+        "first_output_ms": 42.019584,
+        "required_playout_offset_ms": 19582.41783,
+        "queue_peak_frames": 1173,
+        "steady_completion_fps": 27.611427178022325,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.13842066666666,
+        "tail_completion_ms": 36249.08449666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 18092514.11188811,
+        "first_output_ms": 42.135234,
+        "required_playout_offset_ms": 19579.078018,
+        "queue_peak_frames": 1173,
+        "steady_completion_fps": 27.614019317059228,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.86094866666666,
+        "tail_completion_ms": 36245.744684666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 32,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 17573.70803,
+    "worst_queue_peak": 1053,
+    "nominal_capacity_fps": 29.259924717184713,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 17088218.949050948,
+        "first_output_ms": 36.906306,
+        "required_playout_offset_ms": 17573.70803,
+        "queue_peak_frames": 1053,
+        "steady_completion_fps": 29.232281178777995,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.20427666666666,
+        "tail_completion_ms": 34240.374696666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 17088107.018981017,
+        "first_output_ms": 36.865558,
+        "required_playout_offset_ms": 17573.524694,
+        "queue_peak_frames": 1053,
+        "steady_completion_fps": 29.2325291469636,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.23221466666665,
+        "tail_completion_ms": 34240.191360666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 17087704.39260739,
+        "first_output_ms": 36.89438,
+        "required_playout_offset_ms": 17572.689814,
+        "queue_peak_frames": 1053,
+        "steady_completion_fps": 29.233255533378895,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.16312666666666,
+        "tail_completion_ms": 34239.35648066666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 10870.257597999998,
+    "worst_queue_peak": 652,
+    "nominal_capacity_fps": 36.3788660536176,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13744243.684315685,
+        "first_output_ms": 45.718258,
+        "required_playout_offset_ms": 10870.257597999998,
+        "queue_peak_frames": 652,
+        "steady_completion_fps": 36.38082760466982,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.68266266666666,
+        "tail_completion_ms": 27536.924264666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13742455.245754246,
+        "first_output_ms": 45.064214,
+        "required_playout_offset_ms": 10867.331187999998,
+        "queue_peak_frames": 652,
+        "steady_completion_fps": 36.386962726328434,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.13241266666665,
+        "tail_completion_ms": 27533.997854666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 13736013.457542457,
+        "first_output_ms": 45.52716,
+        "required_playout_offset_ms": 10853.971781999999,
+        "queue_peak_frames": 651,
+        "steady_completion_fps": 36.40497604701948,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.02144866666666,
+        "tail_completion_ms": 27520.638448666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 2832.567164666664,
+    "worst_queue_peak": 169,
+    "nominal_capacity_fps": 51.446559649797415,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9718822.86013986,
+        "first_output_ms": 24.611496,
+        "required_playout_offset_ms": 2832.567164666664,
+        "queue_peak_frames": 169,
+        "steady_completion_fps": 51.414355107558784,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.39525866666666,
+        "tail_completion_ms": 19499.138536666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9718375.54945055,
+        "first_output_ms": 24.448094,
+        "required_playout_offset_ms": 2831.8350506666643,
+        "queue_peak_frames": 169,
+        "steady_completion_fps": 51.417419631247256,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.50755266666665,
+        "tail_completion_ms": 19498.406422666663,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9716765.07892108,
+        "first_output_ms": 24.563744,
+        "required_playout_offset_ms": 2828.495238666664,
+        "queue_peak_frames": 169,
+        "steady_completion_fps": 51.42640914687561,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.23008066666665,
+        "tail_completion_ms": 19495.066610666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 64,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 827.651982,
+    "worst_queue_peak": 49,
+    "nominal_capacity_fps": 57.389007344170004,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 8712469.916083915,
+        "first_output_ms": 19.334816,
+        "required_playout_offset_ms": 827.651982,
+        "queue_peak_frames": 49,
+        "steady_completion_fps": 57.33770922076805,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.57340866666665,
+        "tail_completion_ms": 17494.073264,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 8712357.986013986,
+        "first_output_ms": 19.294068,
+        "required_playout_offset_ms": 827.442942,
+        "queue_peak_frames": 49,
+        "steady_completion_fps": 57.33866323481021,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.60134666666666,
+        "tail_completion_ms": 17493.864224,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 8711955.35964036,
+        "first_output_ms": 19.32289,
+        "required_playout_offset_ms": 826.5685,
+        "queue_peak_frames": 49,
+        "steady_completion_fps": 57.34145796852571,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.53225866666666,
+        "tail_completion_ms": 17492.989782,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": false,
+    "failure_reason": "covered mean service exceeds 8,333,333.33 cycles/frame",
+    "worst_required_playout_ms": 2508.333943999998,
+    "worst_queue_peak": 150,
+    "nominal_capacity_fps": 52.32111844819139,
+    "checks": [
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9556370.636363637,
+        "first_output_ms": 36.932518,
+        "required_playout_offset_ms": 2508.333943999998,
+        "queue_peak_frames": 150,
+        "steady_completion_fps": 52.34808805642783,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.86723266666665,
+        "tail_completion_ms": 19161.588162666663,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9554582.197802197,
+        "first_output_ms": 36.278474,
+        "required_playout_offset_ms": 2505.4284719999982,
+        "queue_peak_frames": 149,
+        "steady_completion_fps": 52.360791218051695,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.31698266666666,
+        "tail_completion_ms": 19158.661752666663,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": false,
+        "mean_service_cycles": 9548140.40959041,
+        "first_output_ms": 36.74142,
+        "required_playout_offset_ms": 2492.109001999998,
+        "queue_peak_frames": 149,
+        "steady_completion_fps": 52.39809981901129,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.20601866666665,
+        "tail_completion_ms": 19145.302346666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 67.779796,
+    "worst_queue_peak": 3,
+    "nominal_capacity_fps": 90.40038636731381,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5530949.812187812,
+        "first_output_ms": 15.825756,
+        "required_playout_offset_ms": 67.474398,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99145162951275,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.57982866666666,
+        "tail_completion_ms": 16711.091222666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5530502.501498502,
+        "first_output_ms": 15.662354,
+        "required_playout_offset_ms": 67.779796,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99237801244956,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.69212266666666,
+        "tail_completion_ms": 16710.963454666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5528892.030969031,
+        "first_output_ms": 15.778004,
+        "required_playout_offset_ms": 67.533834,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.99274405636028,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.41465066666666,
+        "tail_completion_ms": 16710.789934666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 128,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 61.65019,
+    "worst_queue_peak": 2,
+    "nominal_capacity_fps": 110.507082635727,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 4524596.868131869,
+        "first_output_ms": 10.549076,
+        "required_playout_offset_ms": 61.56799,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.991959794294225,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.75797866666666,
+        "tail_completion_ms": 16702.965178666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 4524484.938061938,
+        "first_output_ms": 10.508328,
+        "required_playout_offset_ms": 61.65019,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.9921913380183,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.78591666666665,
+        "tail_completion_ms": 16702.933212666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 4524082.311688311,
+        "first_output_ms": 10.53715,
+        "required_playout_offset_ms": 61.577792,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.992283018780114,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.71682866666666,
+        "tail_completion_ms": 16702.889926666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 87.539168,
+    "worst_queue_peak": 4,
+    "nominal_capacity_fps": 67.00222001394032,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7462439.302697303,
+        "first_output_ms": 32.539666,
+        "required_playout_offset_ms": 87.247656,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.9933533584198,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.95952066666666,
+        "tail_completion_ms": 16726.805832666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7460650.864135864,
+        "first_output_ms": 31.885622,
+        "required_playout_offset_ms": 87.539168,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.997060060795796,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.40927066666666,
+        "tail_completion_ms": 16726.294688666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 7454209.075924076,
+        "first_output_ms": 32.348568,
+        "required_playout_offset_ms": 87.427928,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.998523573474344,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.29830666666666,
+        "tail_completion_ms": 16725.600212666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 62.979536,
+    "worst_queue_peak": 2,
+    "nominal_capacity_fps": 145.47492343279103,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3437018.4785214784,
+        "first_output_ms": 11.432904,
+        "required_playout_offset_ms": 62.783488,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.995386660864696,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.67211666666665,
+        "tail_completion_ms": 16694.301440666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3436571.167832168,
+        "first_output_ms": 11.269502,
+        "required_playout_offset_ms": 62.979536,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.996313165335266,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.78441066666666,
+        "tail_completion_ms": 16694.173672666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 3434960.697302697,
+        "first_output_ms": 11.385152,
+        "required_playout_offset_ms": 62.842924,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99667925726844,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.50693866666666,
+        "tail_completion_ms": 16694.000152666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 256,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 56.84993,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 205.70497787962515,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2430665.5344655346,
+        "first_output_ms": 6.156224,
+        "required_playout_offset_ms": 56.742294,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99589489231295,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.85026666666666,
+        "tail_completion_ms": 16686.175396666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2430553.604395604,
+        "first_output_ms": 6.115476,
+        "required_playout_offset_ms": 56.84993,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99612646641372,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.87820466666666,
+        "tail_completion_ms": 16686.143430666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2430150.978021978,
+        "first_output_ms": 6.144298,
+        "required_playout_offset_ms": 56.776244,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99621815920335,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.80911666666665,
+        "tail_completion_ms": 16686.100144666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 85.403138,
+    "worst_queue_peak": 4,
+    "nominal_capacity_fps": 77.93653094268275,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 6415476.7212787215,
+        "first_output_ms": 30.343234,
+        "required_playout_offset_ms": 84.976768,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.99532092329179,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.00567666666666,
+        "tail_completion_ms": 16718.410968666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 6413688.282717283,
+        "first_output_ms": 29.68919,
+        "required_playout_offset_ms": 85.403138,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 59.999027868812135,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.45542666666665,
+        "tail_completion_ms": 16717.899824666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 6407246.494505495,
+        "first_output_ms": 30.152136,
+        "required_playout_offset_ms": 85.18312599999999,
+        "queue_peak_frames": 4,
+        "steady_completion_fps": 60.000491477495196,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.34446266666666,
+        "tail_completion_ms": 16717.205348666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 60.579414,
+    "worst_queue_peak": 2,
+    "nominal_capacity_fps": 209.20012816690786,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2390055.897102897,
+        "first_output_ms": 9.236472,
+        "required_playout_offset_ms": 60.458916,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99735435911106,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.71827266666665,
+        "tail_completion_ms": 16685.906576666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2389608.5864135865,
+        "first_output_ms": 9.07307,
+        "required_playout_offset_ms": 60.579414,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.99828092435714,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.83056666666666,
+        "tail_completion_ms": 16685.778808666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 2387998.115884116,
+        "first_output_ms": 9.18872,
+        "required_playout_offset_ms": 60.497482,
+        "queue_peak_frames": 2,
+        "steady_completion_fps": 59.998647040304945,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.55309466666665,
+        "tail_completion_ms": 16685.605288666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 512,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 54.449808,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 361.34923243387306,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1383702.953046953,
+        "first_output_ms": 3.959792,
+        "required_playout_offset_ms": 54.37338,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.997862623897426,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.89642266666665,
+        "tail_completion_ms": 16677.780532666668,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1383591.022977023,
+        "first_output_ms": 3.919044,
+        "required_playout_offset_ms": 54.449808,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.998094213188715,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.92436066666666,
+        "tail_completion_ms": 16677.748566666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1383188.3966033966,
+        "first_output_ms": 3.947866,
+        "required_playout_offset_ms": 54.388362,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99818591199311,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.85527266666665,
+        "tail_completion_ms": 16677.705280666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 16,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 84.335048,
+    "worst_queue_peak": 3,
+    "nominal_capacity_fps": 84.86109703096524,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5891981.337662337,
+        "first_output_ms": 29.24497,
+        "required_playout_offset_ms": 83.960814,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 59.9963047688174,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.02873666666666,
+        "tail_completion_ms": 16714.213416666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5890192.899100899,
+        "first_output_ms": 28.590926,
+        "required_playout_offset_ms": 84.335048,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 60.00001183592071,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 71.47848666666665,
+        "tail_completion_ms": 16713.702272666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 5883751.110889111,
+        "first_output_ms": 29.053872,
+        "required_playout_offset_ms": 84.12799999999999,
+        "queue_peak_frames": 3,
+        "steady_completion_fps": 60.00147549261028,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 70.36752266666666,
+        "tail_completion_ms": 16713.007796666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 64,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 59.38955,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 267.87237616318123,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1866560.5134865134,
+        "first_output_ms": 8.138208,
+        "required_playout_offset_ms": 59.316642,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99833827132977,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.74133266666665,
+        "tail_completion_ms": 16681.709024666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1866113.2027972029,
+        "first_output_ms": 7.974806,
+        "required_playout_offset_ms": 59.38955,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99926486696631,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.85362666666666,
+        "tail_completion_ms": 16681.581256666665,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 1864502.7322677323,
+        "first_output_ms": 8.090456,
+        "required_playout_offset_ms": 59.361796,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99963099492249,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 67.57615466666665,
+        "tail_completion_ms": 16681.407736666664,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  },
+  {
+    "case": "C1+C2",
+    "lanes_per_stage": 1024,
+    "logical_bytes_per_cycle": 256,
+    "seeds": [
+      1,
+      17,
+      257
+    ],
+    "covered_capacity_feasible": true,
+    "failure_reason": "",
+    "worst_required_playout_ms": 53.249682,
+    "worst_queue_peak": 1,
+    "nominal_capacity_fps": 581.2550572311104,
+    "checks": [
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 860207.5694305694,
+        "first_output_ms": 2.861528,
+        "required_playout_offset_ms": 53.20058,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99884655278668,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.91948266666665,
+        "tail_completion_ms": 16673.582980666666,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 860095.6393606394,
+        "first_output_ms": 2.82078,
+        "required_playout_offset_ms": 53.249682,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99907814967389,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.94742066666666,
+        "tail_completion_ms": 16673.551014666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      },
+      {
+        "covered_60fps_capacity": true,
+        "mean_service_cycles": 859693.012987013,
+        "first_output_ms": 2.849602,
+        "required_playout_offset_ms": 53.215562,
+        "queue_peak_frames": 1,
+        "steady_completion_fps": 59.99916985148594,
+        "max_input_wait_ms": 50.0,
+        "max_completion_gap_ms": 66.87833266666665,
+        "tail_completion_ms": 16673.507728666667,
+        "deadline_status": "no user latency/deadline supplied; fixed playout offset reported, not passed"
+      }
+    ]
+  }
+]

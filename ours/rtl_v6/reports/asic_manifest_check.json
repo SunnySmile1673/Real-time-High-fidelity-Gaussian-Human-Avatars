@@ -1,0 +1,3321 @@
+{
+  "manifest_passed": true,
+  "files": 85,
+  "external_DC": "NOT_RUN",
+  "vendor_sim": "NOT_RUN",
+  "interface_elaboration_counts": {
+    "TSDN28HPCPUHDB128X64M4MWA": 555,
+    "TSDN28HPCPUHDB512X32M4MWA": 272
+  },
+  "instances": [
+    {
+      "hierarchy": "skegs_top.u02.cache_sram.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u02.cache_sram.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.io.replay_mem.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.io.replay_mem.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.io.replay_mem.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.io.replay_mem.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.anchor_metadata.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.anchor_metadata.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.anchor_metadata.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.anchor_metadata.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[0].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[0].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[0].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[1].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[1].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[1].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[2].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[2].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[2].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[3].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[3].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[3].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[4].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[4].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[4].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[5].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[5].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[5].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[6].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[6].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[6].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[7].coeff_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[7].coeff_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.coeff_bank[7].coeff_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.hidden_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.hidden_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[0].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[0].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[1].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[1].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[2].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[2].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[3].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[3].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[4].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[4].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[5].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[5].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[6].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[6].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[7].weight_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u04.net.weight_bank[7].weight_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.basis_coefficients.banks[0].slices[7].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[2].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[3].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[4].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[5].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[6].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[7].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[8].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[9].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.pre.coeff_sram.records.banks[0].slices[10].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.transport.replay_mem.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.transport.replay_mem.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.transport.replay_mem.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u05.transport.replay_mem.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.bone_cache_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.bone_cache_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_0.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_1.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_10.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_11.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_12.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_13.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_14.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_15.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_16.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_17.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_18.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_19.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_2.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_20.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_21.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_22.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_23.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_24.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_25.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_26.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_27.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_28.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_29.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_3.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_30.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_31.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_4.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_5.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_6.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_7.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_8.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[0].core.rf_bank_9.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_0.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_1.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_10.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_11.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_12.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_13.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_14.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_15.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_16.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_17.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_18.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_19.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_2.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_20.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_21.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_22.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_23.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_24.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_25.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_26.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_27.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_28.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_29.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_3.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_30.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_31.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_4.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_5.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_6.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_7.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_8.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[1].core.rf_bank_9.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_0.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_1.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_10.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_11.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_12.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_13.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_14.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_15.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_16.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_17.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_18.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_19.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_2.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_20.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_21.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_22.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_23.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_24.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_25.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_26.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_27.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_28.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_29.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_3.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_30.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_31.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_4.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_5.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_6.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_7.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_8.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[2].core.rf_bank_9.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_0.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_1.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_10.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_11.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_12.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_13.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_14.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_15.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_16.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_17.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_18.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_19.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_2.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_20.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_21.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_22.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_23.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_24.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_25.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_26.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_27.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_28.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_29.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_3.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_30.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_31.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_4.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_5.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_6.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_7.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_8.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.clusters[3].core.rf_bank_9.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.half_cache_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.half_cache_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.half_cache_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.half_cache_store.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.half_cache_store.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.proto_cache_store.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[0].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[1].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[2].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[3].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[4].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[5].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[6].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u06.work_store.banks[7].store.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.combine.payload_sram.banks[0].slices[7].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[15].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[16].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[17].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[18].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[19].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[20].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[21].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[22].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.counts_sram.banks[23].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[7].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[8].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u07.writes.payload_sram.storage.banks[0].slices[9].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[0].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[0].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[1].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[1].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[2].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[2].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[3].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[3].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[4].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[4].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[5].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[5].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[6].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[6].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[7].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[7].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[8].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[8].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[9].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[9].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[10].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[10].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[11].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[11].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[12].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[12].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[13].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[13].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[14].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[14].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[15].engine.context_sram.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u08.contexts[15].engine.context_sram.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[2].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[3].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[4].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[5].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[0].slices[6].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[2].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[3].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[4].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[5].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.color_store.compact.cache_data.banks[1].slices[6].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.key_store.banks[0].slices[7].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[0].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[0].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[0].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[0].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[0].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[0].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[1].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[1].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[1].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[1].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[1].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[1].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[2].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[2].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[2].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[2].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[2].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[2].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[3].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[3].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[3].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[3].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[3].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[3].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[4].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[4].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[4].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[4].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[4].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[4].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[5].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[5].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[5].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[5].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[5].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[5].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[6].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[6].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[6].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[6].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[6].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[6].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[7].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[7].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[7].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[7].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[7].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[7].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[8].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[8].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[8].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[8].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[8].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[8].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[9].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[9].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[9].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[9].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[9].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[9].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[10].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[10].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[10].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[10].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[10].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[10].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[11].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[11].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[11].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[11].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[11].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[11].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[12].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[12].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[12].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[12].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[12].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[12].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[13].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[13].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[13].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[13].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[13].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[13].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[14].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[14].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[14].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[14].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[14].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[14].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[15].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[15].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[15].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[15].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[15].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[15].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[16].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[16].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[16].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[16].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[16].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[16].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[17].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[17].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[17].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[17].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[17].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[17].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[18].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[18].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[18].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[18].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[18].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[18].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[19].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[19].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[19].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[19].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[19].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[19].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[20].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[20].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[20].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[20].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[20].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[20].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[21].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[21].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[21].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[21].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[21].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[21].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[22].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[22].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[22].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[22].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[22].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[22].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[23].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[23].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[23].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[23].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[23].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[23].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[24].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[24].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[24].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[24].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[24].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[24].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[25].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[25].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[25].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[25].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[25].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[25].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[26].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[26].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[26].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[26].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[26].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[26].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[27].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[27].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[27].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[27].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[27].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[27].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[28].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[28].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[28].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[28].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[28].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[28].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[29].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[29].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[29].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[29].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[29].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[29].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[30].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[30].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[30].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[30].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[30].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[30].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[31].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[31].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[31].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[31].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[31].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[31].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[32].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[32].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[32].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[32].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[32].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[32].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[33].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[33].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[33].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[33].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[33].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[33].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[34].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[34].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[34].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[34].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[34].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[34].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[35].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[35].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[35].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[35].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[35].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[35].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[36].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[36].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[36].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[36].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[36].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[36].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[37].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[37].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[37].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[37].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[37].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[37].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[38].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[38].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[38].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[38].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[38].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[38].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[39].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[39].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[39].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[39].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[39].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[39].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[40].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[40].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[40].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[40].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[40].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[40].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[41].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[41].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[41].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[41].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[41].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[41].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[42].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[42].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[42].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[42].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[42].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[42].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[43].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[43].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[43].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[43].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[43].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[43].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[44].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[44].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[44].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[44].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[44].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[44].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[45].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[45].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[45].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[45].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[45].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[45].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[46].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[46].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[46].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[46].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[46].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[46].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[47].lane.ct_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[47].lane.ct_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[47].lane.ct_store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[47].lane.ct_store.banks[1].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[47].lane.wait_meta_store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.lanes[47].lane.wait_meta_store.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[0].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[0].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[1].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[1].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[2].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[2].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[3].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[3].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[4].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[4].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[5].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[5].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[6].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[6].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[7].store.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u09.pixel_banks[7].store.banks[1].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.bindings.binding_payload.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[7].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[8].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[9].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[10].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[11].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[12].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[13].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[14].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.dma.transaction_data.banks[0].slices[15].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.host.host_packet_mem.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.host.host_packet_mem.banks[0].slices[1].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.host.host_packet_mem.banks[0].slices[2].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.host.host_packet_mem.banks[0].slices[3].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[0].tile_status.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[0].tile_status.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[1].tile_status.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[1].tile_status.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[2].tile_status.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[2].tile_status.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[3].tile_status.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.image_store.frame_completion[3].tile_status.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.key_leases.first_word.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.key_leases.first_word.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[0].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[1].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[2].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[3].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[4].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[5].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[6].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[7].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[8].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[9].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[10].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[11].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[12].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[13].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[14].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[15].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[16].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[17].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[18].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[19].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[20].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[21].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[22].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.fragments.banks[0].slices[23].macro128.mem",
+      "cell": "TSDN28HPCPUHDB128X64M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[0].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[1].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[2].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[3].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[4].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[5].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[6].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[3].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[4].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[5].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[6].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[7].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[8].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[9].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[10].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[11].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[12].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[13].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.key_visibility.logical_banks[7].words.banks[14].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[0].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[1].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[2].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[3].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[4].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[5].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[6].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[7].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[8].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[9].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[10].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[11].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[12].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[13].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[14].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.meta_visibility.logical_banks[15].words.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.region_ready.banks[0].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.region_ready.banks[1].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    },
+    {
+      "hierarchy": "skegs_top.u10.regions.region_ready.banks[2].slices[0].macro512.mem",
+      "cell": "TSDN28HPCPUHDB512X32M4MWA"
+    }
+  ],
+  "interface_elaboration_passed": true
+}

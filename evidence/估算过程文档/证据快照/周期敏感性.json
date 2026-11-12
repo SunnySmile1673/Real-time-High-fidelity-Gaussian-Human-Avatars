@@ -1,0 +1,947 @@
+[
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.2233992839160277
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.447327103568231
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.6856068621451508
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 4.388363981489729
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.2233972480728803
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.447325736565469
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.6856023661427035
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 4.388356981202792
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.2233931764069133
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.4473230025706645
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.685593374190906
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 4.388342980727355
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.9118499215425497
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.183308672874518
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.949048335316982
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.7316216013316774
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.9118477861023533
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.183307180785368
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.949044346121312
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.731614001072871
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.9118435152519655
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.183304196624153
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.949036367791666
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.731598800703994
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.6365645735978172
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.9329805858403444
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.3784480630117026
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.1633234763390563
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.636562701607787
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.9329792684016525
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.378445083440241
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.163316330058329
+  },
+  {
+    "subject": "black",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "black",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.6365589576607569
+  },
+  {
+    "subject": "black",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.93297663354386
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.3784391243518375
+  },
+  {
+    "subject": "black",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.1633020376707846
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.2894599893484355
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.533049775412397
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.9356323451220474
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 4.69462797071236
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.2894577283053423
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.533048208870899
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.9356268944152024
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 4.694619521508284
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.2894532062429445
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.533045075800915
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.935615993071855
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 4.694602623230197
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.9813697850358054
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.2862681571011505
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.188350175755779
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 4.074172484608978
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.9813673128368703
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.2862663218050843
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.1883450070051422
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 4.074162605666002
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.9813623684763668
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.286262651235792
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.1883346695935733
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 4.074142847999136
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.6982491156698758
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.0400426912859277
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.5811768211428276
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.5009531429834007
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.6982468654048795
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.040040927162863
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.5811726977198597
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.500943189903134
+  },
+  {
+    "subject": "white",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "white",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.6982423649183989
+  },
+  {
+    "subject": "white",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.040037398945972
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.581164450960396
+  },
+  {
+    "subject": "white",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.500923284025701
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.1617199542795116
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.4539387583227126
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.657531434831442
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 4.389691502957206
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.1617180718058537
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.45393737683438
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.6575270211205955
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 4.3896844866345655
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.1617143068768403
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.453934613868594
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.657518193750711
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 8,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 4.389670454088129
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.8742237975673368
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.1912596959131965
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.9406128872848787
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.7684736621513157
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.8742217855033054
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.1912581793691865
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.940608921262835
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.768465845903172
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.874217761403028
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.1912551462986385
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.940600989280063
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 16,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.7684502135617435
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.6157236848164322
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 1.9412771750290223
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 2.379523252648564
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 8,
+    "ratio_vs_baseline": 3.220247336097884
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.6157218906168516
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 1.9412758263563938
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 2.379520257505177
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 16,
+    "ratio_vs_baseline": 3.2202397986390383
+  },
+  {
+    "subject": "zzr",
+    "configuration": "Baseline",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.0
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.6157183022490595
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 1.9412731290313525
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 2.379514267273432
+  },
+  {
+    "subject": "zzr",
+    "configuration": "C1+C2+C3",
+    "memory_bytes_per_cycle": 32,
+    "special_pipeline_cycles": 32,
+    "ratio_vs_baseline": 3.220224723908764
+  }
+]

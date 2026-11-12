@@ -1,0 +1,49 @@
+AvatarReX ZZR baseline 训练准备（2026-11-03）
+
+当前状态：服务器环境、配置、初始化资产和启动脚本已准备；原始训练数据尚未补齐。未启动训练，未执行训练步、反向传播或优化器更新。不得将环境验证报告理解为训练成功。
+
+服务器代码：/root/autodl-tmp/code/baseline
+准备脚本目录：/root/autodl-tmp/code/baseline/zzr_20k
+正式配置：/root/autodl-tmp/code/baseline/config/avatarrex_zzr_20k.yaml
+训练数据：/root/autodl-tmp/experiment_data/datasets/avatarrex_zzr
+未来模型输出：/root/autodl-tmp/experiment_data/models/avatarrex_zzr_20k
+
+配置：120000 步，精确 20000 高斯点，10000 控制点、300 MLP 锚点。保留 baseline ZZR 的相机索引 [0,1,2,3,4,5,6,8,9,10,11,12,14,15] 和帧 0–1999、原分辨率。学习率、随机背景、损失权重对齐白夹克 20k 配置；LPIPS 从第 39001 步启用，位置和属性基函数在第 2000 步结束后启用。4 个数据加载 worker。保存 10000/40000/80000/120000 步检查点，最后进行 500 帧评估。完整恢复优化器和调度器，重新执行启动命令即可从最新检查点续训，文件锁阻止重复训练进程。
+
+历史核查：2026-06-27 上传记录和 1000 步报告证明黑裙 avatarrex_lbn1 使用上传的完整 RGB/掩码、标定和 SMPL 数据；2026-10-21 白夹克记录证明其 20k 入口链接到完整 THuman 数据，独立采样 20000 点。两者都没有从模板或位置图反推出原始训练数据。旧 lbn1 输出 config.yaml 仍写 iterations=800000、init_num_gs=200000，其实际 120000 步模型和已缓存点数不能仅凭这两个旧字段判断；本次按用户明确要求使用 120000/20000，并以白夹克的 120000 步学习率调度为准。
+
+本次新增 gaussian/template.ply、gaussian/lbs_weights_grid.npz 和 gaussian/init_body_points.ply。权重体使用 ZZR 已发布 diff_weight_volume 与 volume_bounds 做格式转换，不借用其他人物的权重或姿态；初始点使用 baseline Poisson disk 网格采样，种子 0，实测精确 20000 点。原始预处理包和位置图保留。
+
+环境检查通过：Python 3.10.20，Torch 2.4.1+cu121，RTX 4090，gsplat 1.5.3+pt24cu121 编译扩展可加载，SMPL-X 可加载，LPIPS/VGG 无梯度推理返回有限值。详细依赖见 environment_freeze.txt；验证结果见 environment_check.json。没有对新数据执行训练或质量评测。
+
+缺失内容：calibration_full.json、smpl_params.npz、16 个相机的 RGB 和 mask/pha。现有 avatarrex_zzr.zip 含 2009 个条目，仅是预处理资产。官方原始包实际名为 avatarrex_zzr.7z，约 21 GB、2001 帧；本次 baseline 配置沿用其原有 2000 帧范围。来源：
+https://github.com/lizhe00/AnimatableGaussians/blob/master/AVATARREX_DATASET.md
+https://drive.google.com/file/d/1sCQJ3YU-F3lY9p_HYNIQbT7QyfVKy0HT/view
+官方预处理包说明（与原始数据是两份下载）：
+https://github.com/lizhe00/AnimatableGaussians/blob/master/PREPROCESSED_DATASET.md
+
+用户选择先下载到本地 D 盘。实际下载尝试被 Google Drive 的下载配额限制拒绝，官方端点页面标题为 Google Drive - Quota exceeded；未下载任何完整原始包，详见 download_status.json。未配置自动重试或自动迁移。
+
+在本地 PowerShell 中重新尝试下载（使用已安装的 gdown，支持部分下载续传）：
+python "D:\aWORK\aYDXS\3dgs-2\avatar\Avatargit\开发资源\运行记录\2026-11-03-avatarrex-zzr-20k\download_original_zzr.py"
+
+下载目标：D:\aWORK\aYDXS\3dgs-2\avatar\Avatargit\开发资源\数据集\avatarrex_zzr_original.7z
+脚本校验 7z 魔数并生成 SHA256；该哈希用于后续传输核对，不是作者发布的校验值。成功下载后，使用 7-Zip 的“测试”功能验证整个压缩包，再解压到独立本地数据目录，确认内部包含本人物的标定、SMPL、相机 RGB 和掩码。不要覆盖现有其他人物数据。
+
+后续迁移：服务器目前数据盘仅约 7.2 GiB 空闲，系统盘约 8.4 GiB，不足以存放完整原始数据。先扩容或提供新的持久存储位置，再按实际解压后的大小加模型输出空间进行容量核对。不要把完整原始包直接传到当前数据盘。不要删除现有模型来腾空间，未授权清理历史实验。
+
+数据迁移到上述服务器训练数据目录后，先执行准备和完整性检查（只准备、不训练）：
+ssh avat3r
+bash /root/autodl-tmp/code/baseline/zzr_20k/run_avatarrex_zzr_20k.sh prepare
+
+只检查（默认操作也是 check）：
+bash /root/autodl-tmp/code/baseline/zzr_20k/run_avatarrex_zzr_20k.sh check
+
+检查验证相机/姿态范围、指定训练和评估范围的图像与掩码、抽样加载、点数，并识别官方缺帧清单中的已知缺失；未声明的缺失会停止启动。preflight.json 的 ready 必须为 true 后才能训练。
+
+以下命令会真正开始训练，只由用户自行执行：
+bash /root/autodl-tmp/code/baseline/zzr_20k/run_avatarrex_zzr_20k.sh start
+
+终端会打印 PID 和独立时间戳日志路径。也可将 start 换为 train 在前台运行。中断后确认进程退出，再执行同一启动命令续训。预期最终文件：/root/autodl-tmp/experiment_data/models/avatarrex_zzr_20k/chkpnt120000.pth
+
+train_avatarrex_zzr_20k.py 直接调用服务器已验证的 train_white_jacket_20k.py，保持 baseline 损失和训练循环；本地 baseline_train_fixed20k_snapshot.py 保存该依赖的完整副本。训练配置不通过命令行任意覆写，续训前核对数据路径、点数及主要训练协议。用户启动前本次只运行了 prepare/check 与无梯度环境验证，最终没有训练进程。

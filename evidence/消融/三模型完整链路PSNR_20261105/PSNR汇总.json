@@ -1,0 +1,83 @@
+[
+  {
+    "model": "AvatarReX-lbn",
+    "server": "avat4r",
+    "split": "development_test",
+    "frames": 101,
+    "baseline_psnr_db": 29.695510389409584,
+    "ours_psnr_db": 28.547847948796164,
+    "psnr_drop_db": 1.14766244061342
+  },
+  {
+    "model": "AvatarReX-lbn",
+    "server": "avat4r",
+    "split": "validation",
+    "frames": 37,
+    "baseline_psnr_db": 28.96735489439694,
+    "ours_psnr_db": 27.576832238061876,
+    "psnr_drop_db": 1.3905226563350652
+  },
+  {
+    "model": "AvatarReX-lbn",
+    "server": "avat4r",
+    "split": "all_138",
+    "frames": 138,
+    "baseline_psnr_db": 29.50028029292068,
+    "ours_psnr_db": 28.2875031567877,
+    "psnr_drop_db": 1.2127771361329813
+  },
+  {
+    "model": "THuman",
+    "server": "avat4r",
+    "split": "development_test",
+    "frames": 101,
+    "baseline_psnr_db": 35.583766454441765,
+    "ours_psnr_db": 32.782973377872715,
+    "psnr_drop_db": 2.8007930765690503
+  },
+  {
+    "model": "THuman",
+    "server": "avat4r",
+    "split": "validation",
+    "frames": 37,
+    "baseline_psnr_db": 35.51635953056443,
+    "ours_psnr_db": 32.69737281707696,
+    "psnr_drop_db": 2.818986713487469
+  },
+  {
+    "model": "THuman",
+    "server": "avat4r",
+    "split": "all_138",
+    "frames": 138,
+    "baseline_psnr_db": 35.565693583547116,
+    "ours_psnr_db": 32.76002250287675,
+    "psnr_drop_db": 2.805671080670365
+  },
+  {
+    "model": "AvatarReX-zzr",
+    "server": "avat3r",
+    "split": "development_test",
+    "frames": 101,
+    "baseline_psnr_db": 33.11712575846309,
+    "ours_psnr_db": 30.68370318875781,
+    "psnr_drop_db": 2.4334225697052787
+  },
+  {
+    "model": "AvatarReX-zzr",
+    "server": "avat3r",
+    "split": "validation",
+    "frames": 37,
+    "baseline_psnr_db": 33.00909680328825,
+    "ours_psnr_db": 29.767011260891667,
+    "psnr_drop_db": 3.242085542396584
+  },
+  {
+    "model": "AvatarReX-zzr",
+    "server": "avat3r",
+    "split": "all_138",
+    "frames": 138,
+    "baseline_psnr_db": 33.08816147337998,
+    "ours_psnr_db": 30.437923468967618,
+    "psnr_drop_db": 2.6502380044123584
+  }
+]

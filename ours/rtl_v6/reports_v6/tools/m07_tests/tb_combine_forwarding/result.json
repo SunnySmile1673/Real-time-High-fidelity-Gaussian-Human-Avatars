@@ -1,0 +1,1 @@
+{"passed": true, "test": "tb_combine_forwarding", "simulators": ["Icarus -g2001", "ModelSim -vlog01compat"]}

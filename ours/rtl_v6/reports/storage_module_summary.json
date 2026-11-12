@@ -1,0 +1,42 @@
+{
+  "u01": {
+    "instances": 30,
+    "bits": 35774
+  },
+  "u02": {
+    "instances": 16,
+    "bits": 14944
+  },
+  "u03": {
+    "instances": 13,
+    "bits": 6740
+  },
+  "u04": {
+    "instances": 44,
+    "bits": 71064
+  },
+  "u05": {
+    "instances": 133,
+    "bits": 228374
+  },
+  "u06": {
+    "instances": 61,
+    "bits": 45386
+  },
+  "u07": {
+    "instances": 12,
+    "bits": 18208
+  },
+  "u08": {
+    "instances": 15,
+    "bits": 22651
+  },
+  "u09": {
+    "instances": 245,
+    "bits": 220688
+  },
+  "u10": {
+    "instances": 196,
+    "bits": 365933
+  }
+}

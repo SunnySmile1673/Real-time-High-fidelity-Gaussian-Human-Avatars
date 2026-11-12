@@ -1,0 +1,10 @@
+{
+  "paired_frames": 414,
+  "psnr_and_drop_recomputed": true,
+  "exact_frame_coverage": true,
+  "checkpoint_and_student_matched": true,
+  "reference_0710_delta_db": [
+    7.105427357601002e-15,
+    3.552713678800501e-15
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "G0/backpressure": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G0\\bp29_gate30_32\\20261107T144408Z_5b4de917\\run.json",
+    "total_cycles": 25501914,
+    "samples": 32
+  },
+  "G0/development": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G0\\normal_gate30_32\\20261107T114251Z_5fc21c18\\run.json",
+    "total_cycles": 25414490,
+    "samples": 32
+  },
+  "G0/holdout": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G0\\normal_gate30_holdout_remaining\\20261107T114309Z_8ce20b54\\run.json",
+    "total_cycles": 25685767,
+    "samples": 16
+  },
+  "G1/development": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G1\\normal_gate30_32\\20261107T114251Z_52389a65\\run.json",
+    "total_cycles": 25842966,
+    "samples": 32
+  },
+  "G1/holdout": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G1\\normal_gate30_holdout_remaining\\20261107T131308Z_a3f75b91\\run.json",
+    "total_cycles": 25809652,
+    "samples": 16
+  },
+  "G2/development": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G2\\normal_gate30_32\\20261107T114251Z_7b22db1e\\run.json",
+    "total_cycles": 26267855,
+    "samples": 32
+  },
+  "G2/holdout": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G2\\normal_gate30_holdout_remaining\\20261107T131647Z_2e7e5e02\\run.json",
+    "total_cycles": 26293784,
+    "samples": 16
+  },
+  "G3/development": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G3\\normal_gate30_32\\20261107T114251Z_0ff02d3a\\run.json",
+    "total_cycles": 54208132,
+    "samples": 32
+  },
+  "G3/holdout": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\G3\\normal_gate30_holdout_remaining\\20261107T133901Z_be9876ab\\run.json",
+    "total_cycles": 53546667,
+    "samples": 16
+  },
+  "H0/development": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\H0\\normal_gate30_32\\20261107T133935Z_e2ef83a8\\run.json",
+    "total_cycles": 26296526,
+    "samples": 32
+  },
+  "H0/holdout": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\H0\\normal_gate30_holdout_remaining\\20261107T135359Z_a449e865\\run.json",
+    "total_cycles": 26278580,
+    "samples": 16
+  },
+  "H1/development": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\H1\\normal_gate30_32\\20261107T134058Z_5c007ab4\\run.json",
+    "total_cycles": 25774546,
+    "samples": 32
+  },
+  "H1/holdout": {
+    "source": "build\\candidate-v5\\cases\\candidate_P12\\H1\\normal_gate30_holdout_remaining\\20261107T144315Z_cea429ed\\run.json",
+    "total_cycles": 25642846,
+    "samples": 16
+  }
+}

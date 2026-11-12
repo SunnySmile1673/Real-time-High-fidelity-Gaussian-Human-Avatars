@@ -1,0 +1,114 @@
+{
+  "status": "complete",
+  "innovation1_enabled": false,
+  "ks": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "files": [
+    {
+      "file": "仅创新点2_black_skirt_K1.json",
+      "bytes": 168924,
+      "sha256": "91f0b5e6b01ff90d4219404bbd2a7f82b760058df40299a0c6168df4523e29ad"
+    },
+    {
+      "file": "仅创新点2_black_skirt_K10.json",
+      "bytes": 168925,
+      "sha256": "6299d1ed8222c117520b888cfa06732f92bedc6b752befeb7bd1c8d80452a244"
+    },
+    {
+      "file": "仅创新点2_black_skirt_K2.json",
+      "bytes": 168237,
+      "sha256": "3614d066ee49ed0fc38eee045425433f40b9972cef12343dc1984ad48f9e9d15"
+    },
+    {
+      "file": "仅创新点2_black_skirt_K4.json",
+      "bytes": 168691,
+      "sha256": "b9d15fe7b8adbb0e91cd896677c7c9d8024db6b3be4f6a876ed2d51d6f9c065d"
+    },
+    {
+      "file": "仅创新点2_black_skirt_K6.json",
+      "bytes": 168848,
+      "sha256": "62917259356f604e408ae2c67aefbb3a4d1ccd4409a39b4e2d88ecd84a6e4388"
+    },
+    {
+      "file": "仅创新点2_black_skirt_K8.json",
+      "bytes": 168913,
+      "sha256": "1afdd99de7d51cbcdf248c1d13125a744b51bea13fceb91d306a68de464949f4"
+    },
+    {
+      "file": "仅创新点2_K扫描_两人物对照.xlsx",
+      "bytes": 496378,
+      "sha256": "c7b352d60f43d5704a4385e1010395499ace07d75fe94d268adbb3a0556ee55a"
+    },
+    {
+      "file": "仅创新点2_K扫描_归档校验.json",
+      "bytes": 159,
+      "sha256": "38e5e25a706f370ed5ac6437167571921d65b9cd199dbe17ab3708a573571839"
+    },
+    {
+      "file": "仅创新点2_K扫描_服务器清理回执.json",
+      "bytes": 250,
+      "sha256": "cd5520f1889c46e336a5b91338ea6d80735e026aaae38e72fce841eb36b6ccc1"
+    },
+    {
+      "file": "仅创新点2_K扫描_服务器证据.tar.gz",
+      "bytes": 16259554,
+      "sha256": "440e05c36fe60d139aba17184a954caf189c47e94bdf3876ed3f1576967ee4b5"
+    },
+    {
+      "file": "仅创新点2_K扫描_本地整理工具.zip",
+      "bytes": 157544,
+      "sha256": "521b1f6e41bccb317f31e1eb55a97fadbc7d4ed92c6758cd1c7891a399ad096c"
+    },
+    {
+      "file": "仅创新点2_K扫描_核验.json",
+      "bytes": 922,
+      "sha256": "9517723b0c71d4014168c1b8f06111595813fa6bf36b509022a27dd1ac708d06"
+    },
+    {
+      "file": "仅创新点2_K扫描_汇总.json",
+      "bytes": 10571,
+      "sha256": "4de9841e0aef84b396f1043fabfd59a848ef440bc2aaa26747b5614e3fc405b0"
+    },
+    {
+      "file": "仅创新点2_K扫描_运行环境.json",
+      "bytes": 295,
+      "sha256": "cad46c15ac35476626d0ef06000d8583059dcf1f5f3f9b3d630f7ea34016dc73"
+    },
+    {
+      "file": "仅创新点2_white_jacket_K1.json",
+      "bytes": 168963,
+      "sha256": "5f8f37dc88444c2c6c5cbfe5ba53c8ced4a2b5cffe66f682bd568807f67a2934"
+    },
+    {
+      "file": "仅创新点2_white_jacket_K10.json",
+      "bytes": 168984,
+      "sha256": "45b846b86ad80eb977612938c60970a321076a62a17115257b1f642b96e08a3e"
+    },
+    {
+      "file": "仅创新点2_white_jacket_K2.json",
+      "bytes": 168283,
+      "sha256": "ed7f28e45b504e2397948c7fcf5d19d24d9a804ee45f897c83b880be827231d3"
+    },
+    {
+      "file": "仅创新点2_white_jacket_K4.json",
+      "bytes": 168705,
+      "sha256": "7f24676b21ac0be996ee6a254625af283466c19f2896271dc0e7a6d73b39b68a"
+    },
+    {
+      "file": "仅创新点2_white_jacket_K6.json",
+      "bytes": 168861,
+      "sha256": "ec8bcf12b174e6e07421a6f96995b32431eebbfb762a4b9d9ae60306b26a0f2f"
+    },
+    {
+      "file": "仅创新点2_white_jacket_K8.json",
+      "bytes": 168945,
+      "sha256": "61522188827c8ffbd285fc66a7f085f1bfe7b02a31ef84f47dd52473d32e80e0"
+    }
+  ]
+}

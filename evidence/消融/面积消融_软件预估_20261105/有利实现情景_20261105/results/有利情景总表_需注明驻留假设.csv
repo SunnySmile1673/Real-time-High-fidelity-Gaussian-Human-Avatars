@@ -1,0 +1,6 @@
+﻿profile,configuration,relative_area_pct,saving_pct,planned_resident_SRAM_KiB,additional_coefficient_cache_KiB,interpretation,scenario_relative_min_pct,scenario_relative_max_pct
+RTL_block_resident,Baseline,100.0,0.0,5856.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing,100.0,100.0
+RTL_block_resident,C1,86.53009978925651,13.46990021074349,5024.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing,85.33125035508644,90.78809227831769
+RTL_block_resident,C2,33.08628550514372,66.91371449485628,1728.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing,30.430503041538206,53.8251732826537
+RTL_block_resident,C1+C2,19.616385294400224,80.38361470559977,896.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing,16.44351485169252,44.47482174553658
+RTL_block_resident,C1+C2+C3,18.78658884160735,81.21341115839265,896.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing,16.03329931776579,38.77350839549323

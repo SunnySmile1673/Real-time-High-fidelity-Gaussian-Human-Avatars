@@ -1,0 +1,202 @@
+{
+  "T0": {
+    "T_STOP": 0.0001,
+    "T_STOP_HEX": "38d1b717",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T1": {
+    "T_STOP": 0.00025,
+    "T_STOP_HEX": "3983126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T2": {
+    "T_STOP": 0.0005,
+    "T_STOP_HEX": "3a03126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T3": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T4": {
+    "T_STOP": 0.002,
+    "T_STOP_HEX": "3b03126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T5": {
+    "T_STOP": 0.004,
+    "T_STOP_HEX": "3b83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T6": {
+    "T_STOP": 0.008,
+    "T_STOP_HEX": "3c03126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "E0": {
+    "T_STOP": 0.0001,
+    "T_STOP_HEX": "38d1b717",
+    "RGB_SPECIAL": 0,
+    "TOKEN_CE": 0,
+    "COMPACT_CACHE": 0,
+    "OWNER_REUSE": 0,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "E1": {
+    "T_STOP": 0.0001,
+    "T_STOP_HEX": "38d1b717",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 0,
+    "GATE_Q16": 393216,
+    "COMMIT_STOP": 0
+  },
+  "T3_Q575": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 0
+  },
+  "T3_Q550": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 360448,
+    "COMMIT_STOP": 0
+  },
+  "T3_Q525": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 344064,
+    "COMMIT_STOP": 0
+  },
+  "T3_Q500": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 327680,
+    "COMMIT_STOP": 0
+  },
+  "C3": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 1
+  },
+  "C5": {
+    "T_STOP": 0.004,
+    "T_STOP_HEX": "3b83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 1
+  },
+  "C6": {
+    "T_STOP": 0.008,
+    "T_STOP_HEX": "3c03126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 1
+  },
+  "C7": {
+    "T_STOP": 0.016,
+    "T_STOP_HEX": "3c83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 1
+  },
+  "C8": {
+    "T_STOP": 0.032,
+    "T_STOP_HEX": "3d03126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 1
+  },
+  "C9": {
+    "T_STOP": 0.064,
+    "T_STOP_HEX": "3d83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 376832,
+    "COMMIT_STOP": 1
+  },
+  "C3_Q500": {
+    "T_STOP": 0.001,
+    "T_STOP_HEX": "3a83126f",
+    "RGB_SPECIAL": 1,
+    "TOKEN_CE": 1,
+    "COMPACT_CACHE": 1,
+    "OWNER_REUSE": 1,
+    "GATE_Q16": 327680,
+    "COMMIT_STOP": 1
+  }
+}

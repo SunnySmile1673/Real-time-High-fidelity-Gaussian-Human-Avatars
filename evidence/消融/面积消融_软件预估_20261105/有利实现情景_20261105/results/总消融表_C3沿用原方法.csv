@@ -1,0 +1,6 @@
+﻿configuration,total_area_relative_to_Baseline_pct,total_area_saving_vs_Baseline_pct,C3_subsystem_area_relative_to_independent_pct,C3_subsystem_saving_pct,profile
+Baseline,100.0,0.0,N/A,N/A,conditional resident-table implementation; original64-slot/24-kernel C3 method retained
+C1,86.53009978925651,13.469900210743491,N/A,N/A,conditional resident-table implementation; original64-slot/24-kernel C3 method retained
+C2,33.08628550514372,66.91371449485628,N/A,N/A,conditional resident-table implementation; original64-slot/24-kernel C3 method retained
+C1+C2,19.616385294400224,80.38361470559978,100,N/A,conditional resident-table implementation; original64-slot/24-kernel C3 method retained
+C1+C2+C3,18.78658884160735,81.21341115839265,81.5735804831233,18.42641951687671,conditional resident-table implementation; original64-slot/24-kernel C3 method retained

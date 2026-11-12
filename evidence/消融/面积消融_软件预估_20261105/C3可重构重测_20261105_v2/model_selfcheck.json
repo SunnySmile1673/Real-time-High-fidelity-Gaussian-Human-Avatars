@@ -1,0 +1,10 @@
+{
+  "resource_conflicts_retained": true,
+  "separate_engines_parallel": true,
+  "switch_penalty_retained": true,
+  "zero_work": true,
+  "identical_buffers": true,
+  "narrow_slot_widening_counted": true,
+  "nominal_dedicated_GE": 4551302.0,
+  "nominal_shared_GE": 3712660.0
+}

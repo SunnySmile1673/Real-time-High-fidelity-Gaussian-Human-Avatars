@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-05",
+  "status": "executed_with_explicit_protocol_gaps",
+  "user_confirmed": {
+    "compressed_ours_network": "a128",
+    "excluded_student_width": 40,
+    "baseline_skinning": "Dense55",
+    "shared384_attribution": "C2",
+    "comparison": "independently size hardware for common performance target",
+    "phase": "software_only"
+  },
+  "provisional_common_protocol": {
+    "subject": "black_skirt",
+    "gaussians": 20000,
+    "checkpoint_steps": 120000,
+    "resolution": [
+      1280,
+      720
+    ],
+    "frames_inclusive": [
+      900,
+      1900
+    ],
+    "quality_frames_inclusive": [
+      1800,
+      1900
+    ],
+    "temporal_K": 4,
+    "maximum_lookahead_frames": 3,
+    "frequency_target_hz": 500000000,
+    "throughput_target_fps": 60,
+    "throughput_target_status": "user-confirmed 500 MHz / 60 FPS modeling target; not achieved hardware performance",
+    "frontend_precision": "FP32 common reference",
+    "cache_precision": "FP32",
+    "temporal_bank_precision": "INT8 where C2 enabled",
+    "renderer": "common existing P12 reference; report quality against common reference and GT",
+    "subtile_gate": false,
+    "transmittance_stop": 0.0001,
+    "count_repeats": 2,
+    "random_seeds": [
+      1,
+      17,
+      257
+    ],
+    "area_boundary": "accelerator logic and on-chip storage; exclude GPU die, external DRAM and host",
+    "normalization": "Baseline = 100% per metric",
+    "initialization": "warmup separately, reset temporal state, then count complete trace including startup; report steady-state separately"
+  },
+  "cases": [
+    {
+      "name": "Baseline",
+      "network": "original_teacher_300_MLP",
+      "skinning": "Dense55",
+      "K": 1,
+      "C1": false,
+      "C2": false,
+      "resource_sharing_model": false
+    },
+    {
+      "name": "C1",
+      "network": "frozen_a128_student_with_gate",
+      "skinning": "Dense55",
+      "K": 1,
+      "C1": true,
+      "C2": false,
+      "resource_sharing_model": false
+    },
+    {
+      "name": "C2",
+      "network": "original_teacher_300_MLP",
+      "skinning": "shared384",
+      "K": 4,
+      "C1": false,
+      "C2": true,
+      "resource_sharing_model": false
+    },
+    {
+      "name": "C1+C2",
+      "network": "frozen_a128_student_with_gate",
+      "skinning": "shared384",
+      "K": 4,
+      "C1": true,
+      "C2": true,
+      "resource_sharing_model": false
+    },
+    {
+      "name": "C1+C2+C3",
+      "network": "frozen_a128_student_with_gate",
+      "skinning": "shared384",
+      "K": 4,
+      "C1": true,
+      "C2": true,
+      "resource_sharing_model": true
+    }
+  ],
+  "model_rules": [
+    "Do not convert activity, FLOPs, GPU memory or GPU timing percentages directly to ASIC area percentages.",
+    "Size all cases using the same resource candidates and scheduling assumptions; shared operations need compatible formats and adequate throughput.",
+    "Include pipeline throughput, reductions, dependencies, memory ports and bandwidth, resource conflicts, switching and buffering.",
+    "Use ordered events and tensor lifetimes; aggregated operation histograms alone do not establish a sharing schedule.",
+    "Verify complete K4 windows, startup, tail and frame deadlines with three-frame lookahead; mark infeasible candidates.",
+    "On-chip weight buffers and resident model parameters are separate; external model storage is not chip area.",
+    "C1 gating retains full Adapter weights; C2 retains an anchor/full-update path.",
+    "Keep C3 render activity unchanged in the main area comparison; no unimplemented comparator-sharing credit.",
+    "Unresolved control cost and area coefficients must be explicit assumptions; do not assign fixed 20% overhead.",
+    "A final total DC number does not validate ablation ratios or establish compatibility with the a128 configuration."
+  ],
+  "actual_run_id": "area_20261105_2030",
+  "actual_input_archive": "/tmp/avat3r_three_20261105/input_traces/black_poses_0_1900.npz",
+  "deviations": [
+    "GT absent",
+    "frozen K4 top2 motion retained; shared384 anchors only",
+    "partial pipeline resource coverage; no C3 hardware-format mapping",
+    "no area coefficients"
+  ]
+}

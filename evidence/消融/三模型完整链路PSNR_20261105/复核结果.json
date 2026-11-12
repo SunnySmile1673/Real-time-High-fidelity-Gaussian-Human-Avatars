@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "models": 3,
+  "paired_frames": 414,
+  "main_test_frames_per_model": 101,
+  "validation_frames_per_model": 37,
+  "checks": [
+    "exact frame coverage and unique IDs",
+    "138 GT and mask hashes per model",
+    "no archived sparse-GT fallback",
+    "all per-frame PSNR recomputed from MSE within 1e-10 dB",
+    "all per-frame and aggregate drops recomputed"
+  ]
+}

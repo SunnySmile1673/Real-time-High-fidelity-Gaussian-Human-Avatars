@@ -1,0 +1,17 @@
+{
+  "original_manifest_files": 1873,
+  "modified_original_files": [
+    "README.md",
+    "交接说明.md"
+  ],
+  "original_code_and_data_hashes_unchanged": true,
+  "draft_sha256": "cd30d7781385a0a34200819acf2651e66914a3a79266699ce62430858e88971b",
+  "parameter_reduction_percent": 93.00876429677972,
+  "area_reduction_percent": 83.995966,
+  "fp16_baseline_MB": 182.034,
+  "fp16_ours_MB": 12.726426,
+  "archive_secret_pattern_hits": 0,
+  "gpu_rerun": false,
+  "rtl_rerun": false,
+  "syntax_note": "One pre-existing syntax error in historical scripts/develop_v6.py; original file preserved, not a run entry. See python-syntax-check.json"
+}

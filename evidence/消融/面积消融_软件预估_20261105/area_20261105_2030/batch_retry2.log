@@ -1,0 +1,24 @@
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/preflight', '--case', 'Baseline', '--frames', '20', '--repeat', '1']
+DONE Baseline 20 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/preflight', '--case', 'C1', '--frames', '20', '--repeat', '1']
+DONE C1 20 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/preflight', '--case', 'C2', '--frames', '20', '--repeat', '1']
+DONE C2 20 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/preflight', '--case', 'C1+C2', '--frames', '20', '--repeat', '1']
+DONE C1+C2 20 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'Baseline', '--frames', '1001', '--repeat', '1', '--quality']
+DONE Baseline 1001 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'C1', '--frames', '1001', '--repeat', '1', '--quality']
+DONE C1 1001 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'C2', '--frames', '1001', '--repeat', '1', '--quality']
+DONE C2 1001 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'C1+C2', '--frames', '1001', '--repeat', '1', '--quality']
+DONE C1+C2 1001 1
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'Baseline', '--frames', '1001', '--repeat', '2']
+DONE Baseline 1001 2
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'C1', '--frames', '1001', '--repeat', '2']
+DONE C1 1001 2
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'C2', '--frames', '1001', '--repeat', '2']
+DONE C2 1001 2
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/formal', '--case', 'C1+C2', '--frames', '1001', '--repeat', '2']
+DONE C1+C2 1001 2

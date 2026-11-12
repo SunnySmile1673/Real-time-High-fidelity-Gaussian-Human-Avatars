@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/area_five_unified_20261105/estimate_five.py", line 111, in <module>
+    data={c:load(c) for c in CASES[:-1]};data[CASES[-1]]=data['C1+C2'];selected={};candidates={}
+  File "/tmp/area_five_unified_20261105/estimate_five.py", line 111, in <dictcomp>
+    data={c:load(c) for c in CASES[:-1]};data[CASES[-1]]=data['C1+C2'];selected={};candidates={}
+  File "/tmp/area_five_unified_20261105/estimate_five.py", line 34, in load
+    assert reconstructed==row['frontend_arithmetic_ops'],(case,row['frame'],reconstructed)
+AssertionError: ('C1', 900, 63329184)

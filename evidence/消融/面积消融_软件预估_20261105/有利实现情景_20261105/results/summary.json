@@ -1,0 +1,636 @@
+{
+  "primary_profile": "RTL_block_resident",
+  "profiles": {
+    "fine_grain_resident": {
+      "Baseline": {
+        "config": [
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 32.0,
+          "M04_GEO_SERIAL_MUL": 16.0,
+          "FP32_ADD": 199.0,
+          "FP32_MUL": 46.0,
+          "M10_MUL": 72.0,
+          "M12_MUL": 88.0,
+          "FIFO_REGISTER_BIT": 79684.0,
+          "SRAM_BIT": 48071352.0,
+          "FF_BIT": 4396.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 1114112,
+          "resident_skin_table_bytes": 4423680,
+          "temporal_window_bytes": 0
+        },
+        "area_GE": 98619336.5
+      },
+      "C1": {
+        "config": [
+          0.125,
+          0.25,
+          0.25,
+          0.5,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 8.0,
+          "M04_GEO_SERIAL_MUL": 16.0,
+          "FP32_ADD": 175.0,
+          "FP32_MUL": 46.0,
+          "M10_MUL": 72.0,
+          "M12_MUL": 88.0,
+          "FIFO_REGISTER_BIT": 79684.0,
+          "SRAM_BIT": 41255608.0,
+          "FF_BIT": 7396.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 262144,
+          "resident_skin_table_bytes": 4423680,
+          "temporal_window_bytes": 0
+        },
+        "area_GE": 84816644.5
+      },
+      "C2": {
+        "config": [
+          0.125,
+          0.25,
+          0.25,
+          0.5,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 8.0,
+          "M04_GEO_SERIAL_MUL": 16.0,
+          "FP32_ADD": 175.0,
+          "FP32_MUL": 46.0,
+          "M10_MUL": 72.0,
+          "M12_MUL": 88.0,
+          "FIFO_REGISTER_BIT": 79684.0,
+          "SRAM_BIT": 14254776.0,
+          "FF_BIT": 5420.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 1114112,
+          "resident_skin_table_bytes": 65536,
+          "temporal_window_bytes": 131072
+        },
+        "area_GE": 30803124.5
+      },
+      "C1+C2": {
+        "config": [
+          0.125,
+          0.25,
+          0.25,
+          0.5,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 8.0,
+          "M04_GEO_SERIAL_MUL": 16.0,
+          "FP32_ADD": 175.0,
+          "FP32_MUL": 46.0,
+          "M10_MUL": 72.0,
+          "M12_MUL": 88.0,
+          "FIFO_REGISTER_BIT": 79684.0,
+          "SRAM_BIT": 7439032.0,
+          "FF_BIT": 8420.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 262144,
+          "resident_skin_table_bytes": 65536,
+          "temporal_window_bytes": 131072
+        },
+        "area_GE": 17189636.5
+      },
+      "C1+C2+C3": {
+        "config": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          16
+        ],
+        "bom": {
+          "M04_SHARED_MUL": 16.0,
+          "FP32_ADD": 152.0,
+          "FP32_MUL": 60.0,
+          "M10_MUL": 48.0,
+          "M12_MUL": 80.0,
+          "M10_EXTRA_ROUNDER": 24.0,
+          "M12_EXTRA_ROUNDER": 8.0,
+          "MUX_BIT": 6272.0,
+          "FF_BIT": 9188.0,
+          "FIFO_REGISTER_BIT": 79684.0,
+          "SRAM_BIT": 7439032.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 262144,
+          "resident_skin_table_bytes": 65536,
+          "temporal_window_bytes": 131072
+        },
+        "area_GE": 17168624.0
+      }
+    },
+    "RTL_block_resident": {
+      "Baseline": {
+        "config": [
+          1,
+          1,
+          1,
+          1,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 64.0,
+          "M04_GEO_SERIAL_MUL": 64.0,
+          "FP32_ADD": 396.0,
+          "FP32_MUL": 112.0,
+          "M10_MUL": 144.0,
+          "M12_MUL": 112.0,
+          "FIFO_REGISTER_BIT": 139972.0,
+          "SRAM_BIT": 48071352.0,
+          "FF_BIT": 4396.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 1114112,
+          "resident_skin_table_bytes": 4423680,
+          "temporal_window_bytes": 0
+        },
+        "area_GE": 101065990.0
+      },
+      "C1": {
+        "config": [
+          1,
+          1,
+          1,
+          1,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 64.0,
+          "M04_GEO_SERIAL_MUL": 64.0,
+          "FP32_ADD": 396.0,
+          "FP32_MUL": 112.0,
+          "M10_MUL": 144.0,
+          "M12_MUL": 112.0,
+          "FIFO_REGISTER_BIT": 139972.0,
+          "SRAM_BIT": 41255608.0,
+          "FF_BIT": 7396.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 262144,
+          "resident_skin_table_bytes": 4423680,
+          "temporal_window_bytes": 0
+        },
+        "area_GE": 87452502.0
+      },
+      "C2": {
+        "config": [
+          1,
+          1,
+          1,
+          1,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 64.0,
+          "M04_GEO_SERIAL_MUL": 64.0,
+          "FP32_ADD": 396.0,
+          "FP32_MUL": 112.0,
+          "M10_MUL": 144.0,
+          "M12_MUL": 112.0,
+          "FIFO_REGISTER_BIT": 139972.0,
+          "SRAM_BIT": 14254776.0,
+          "FF_BIT": 5420.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 1114112,
+          "resident_skin_table_bytes": 65536,
+          "temporal_window_bytes": 131072
+        },
+        "area_GE": 33438982.0
+      },
+      "C1+C2": {
+        "config": [
+          1,
+          1,
+          1,
+          1,
+          16
+        ],
+        "bom": {
+          "M04_NETWORK_MUL": 64.0,
+          "M04_GEO_SERIAL_MUL": 64.0,
+          "FP32_ADD": 396.0,
+          "FP32_MUL": 112.0,
+          "M10_MUL": 144.0,
+          "M12_MUL": 112.0,
+          "FIFO_REGISTER_BIT": 139972.0,
+          "SRAM_BIT": 7439032.0,
+          "FF_BIT": 8420.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 262144,
+          "resident_skin_table_bytes": 65536,
+          "temporal_window_bytes": 131072
+        },
+        "area_GE": 19825494.0
+      },
+      "C1+C2+C3": {
+        "config": [
+          1,
+          1,
+          1,
+          1,
+          16
+        ],
+        "bom": {
+          "M04_SHARED_MUL": 64.0,
+          "FP32_ADD": 272.0,
+          "FP32_MUL": 104.0,
+          "M10_MUL": 96.0,
+          "M12_MUL": 96.0,
+          "M10_EXTRA_ROUNDER": 48.0,
+          "M12_EXTRA_ROUNDER": 16.0,
+          "MUX_BIT": 16640.0,
+          "FF_BIT": 9188.0,
+          "FIFO_REGISTER_BIT": 139972.0,
+          "SRAM_BIT": 7439032.0,
+          "FA": 256.0
+        },
+        "memory": {
+          "common_work_bytes": 458752,
+          "network_layer_pingpong_bytes": 262144,
+          "resident_skin_table_bytes": 65536,
+          "temporal_window_bytes": 131072
+        },
+        "area_GE": 18986852.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "profile": "RTL_block_resident",
+      "configuration": "Baseline",
+      "relative_area_pct": 100.0,
+      "saving_pct": 0.0,
+      "planned_resident_SRAM_KiB": 5856.0,
+      "additional_coefficient_cache_KiB": 12.0849609375,
+      "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+      "scenario_relative_min_pct": 100.0,
+      "scenario_relative_max_pct": 100.0
+    },
+    {
+      "profile": "RTL_block_resident",
+      "configuration": "C1",
+      "relative_area_pct": 86.53009978925651,
+      "saving_pct": 13.46990021074349,
+      "planned_resident_SRAM_KiB": 5024.0,
+      "additional_coefficient_cache_KiB": 12.0849609375,
+      "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+      "scenario_relative_min_pct": 85.33125035508644,
+      "scenario_relative_max_pct": 90.78809227831769
+    },
+    {
+      "profile": "RTL_block_resident",
+      "configuration": "C2",
+      "relative_area_pct": 33.08628550514372,
+      "saving_pct": 66.91371449485628,
+      "planned_resident_SRAM_KiB": 1728.0,
+      "additional_coefficient_cache_KiB": 12.0849609375,
+      "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+      "scenario_relative_min_pct": 30.430503041538206,
+      "scenario_relative_max_pct": 53.8251732826537
+    },
+    {
+      "profile": "RTL_block_resident",
+      "configuration": "C1+C2",
+      "relative_area_pct": 19.616385294400224,
+      "saving_pct": 80.38361470559977,
+      "planned_resident_SRAM_KiB": 896.0,
+      "additional_coefficient_cache_KiB": 12.0849609375,
+      "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+      "scenario_relative_min_pct": 16.44351485169252,
+      "scenario_relative_max_pct": 44.47482174553658
+    },
+    {
+      "profile": "RTL_block_resident",
+      "configuration": "C1+C2+C3",
+      "relative_area_pct": 18.78658884160735,
+      "saving_pct": 81.21341115839265,
+      "planned_resident_SRAM_KiB": 896.0,
+      "additional_coefficient_cache_KiB": 12.0849609375,
+      "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+      "scenario_relative_min_pct": 16.03329931776579,
+      "scenario_relative_max_pct": 38.77350839549323
+    }
+  ],
+  "asset_audit": {
+    "gaussians": 20000,
+    "bones": 55,
+    "dense_weight_bytes_fp32": 4400000,
+    "teacher_layers": [
+      {
+        "name": "layers.0.weight",
+        "shape": [
+          300,
+          512,
+          63
+        ],
+        "per_anchor_weight_bytes": 129024,
+        "per_anchor_bias_bytes": 2048
+      },
+      {
+        "name": "layers.2.weight",
+        "shape": [
+          300,
+          256,
+          512
+        ],
+        "per_anchor_weight_bytes": 524288,
+        "per_anchor_bias_bytes": 1024
+      },
+      {
+        "name": "layers.4.weight",
+        "shape": [
+          300,
+          256,
+          256
+        ],
+        "per_anchor_weight_bytes": 262144,
+        "per_anchor_bias_bytes": 1024
+      },
+      {
+        "name": "layers.6.weight",
+        "shape": [
+          300,
+          256,
+          256
+        ],
+        "per_anchor_weight_bytes": 262144,
+        "per_anchor_bias_bytes": 1024
+      },
+      {
+        "name": "layers.8.weight",
+        "shape": [
+          300,
+          30,
+          256
+        ],
+        "per_anchor_weight_bytes": 30720,
+        "per_anchor_bias_bytes": 120
+      }
+    ],
+    "student_layers": [
+      {
+        "name": "w1",
+        "shape": [
+          300,
+          128,
+          128
+        ],
+        "weight_bytes": 65536,
+        "bias_bytes": 512
+      },
+      {
+        "name": "w2",
+        "shape": [
+          300,
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "trunks.0.0.weight",
+        "shape": [
+          192,
+          63
+        ],
+        "weight_bytes": 48384,
+        "bias_bytes": 768
+      },
+      {
+        "name": "trunks.0.2.weight",
+        "shape": [
+          128,
+          192
+        ],
+        "weight_bytes": 98304,
+        "bias_bytes": 512
+      },
+      {
+        "name": "trunks.1.0.weight",
+        "shape": [
+          192,
+          63
+        ],
+        "weight_bytes": 48384,
+        "bias_bytes": 768
+      },
+      {
+        "name": "trunks.1.2.weight",
+        "shape": [
+          128,
+          192
+        ],
+        "weight_bytes": 98304,
+        "bias_bytes": 512
+      },
+      {
+        "name": "trunks.2.0.weight",
+        "shape": [
+          192,
+          63
+        ],
+        "weight_bytes": 48384,
+        "bias_bytes": 768
+      },
+      {
+        "name": "trunks.2.2.weight",
+        "shape": [
+          128,
+          192
+        ],
+        "weight_bytes": 98304,
+        "bias_bytes": 512
+      },
+      {
+        "name": "trunks.3.0.weight",
+        "shape": [
+          192,
+          63
+        ],
+        "weight_bytes": 48384,
+        "bias_bytes": 768
+      },
+      {
+        "name": "trunks.3.2.weight",
+        "shape": [
+          128,
+          192
+        ],
+        "weight_bytes": 98304,
+        "bias_bytes": 512
+      },
+      {
+        "name": "trunks.4.0.weight",
+        "shape": [
+          192,
+          63
+        ],
+        "weight_bytes": 48384,
+        "bias_bytes": 768
+      },
+      {
+        "name": "trunks.4.2.weight",
+        "shape": [
+          128,
+          192
+        ],
+        "weight_bytes": 98304,
+        "bias_bytes": 512
+      },
+      {
+        "name": "trunks.5.0.weight",
+        "shape": [
+          192,
+          63
+        ],
+        "weight_bytes": 48384,
+        "bias_bytes": 768
+      },
+      {
+        "name": "trunks.5.2.weight",
+        "shape": [
+          128,
+          192
+        ],
+        "weight_bytes": 98304,
+        "bias_bytes": 512
+      },
+      {
+        "name": "heads.0.weight",
+        "shape": [
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "heads.1.weight",
+        "shape": [
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "heads.2.weight",
+        "shape": [
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "heads.3.weight",
+        "shape": [
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "heads.4.weight",
+        "shape": [
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "heads.5.weight",
+        "shape": [
+          30,
+          128
+        ],
+        "weight_bytes": 15360,
+        "bias_bytes": 120
+      },
+      {
+        "name": "summary.weight",
+        "shape": [
+          16,
+          128
+        ],
+        "weight_bytes": 8192,
+        "bias_bytes": 64
+      },
+      {
+        "name": "gate.0.weight",
+        "shape": [
+          8,
+          20
+        ],
+        "weight_bytes": 640,
+        "bias_bytes": 32
+      },
+      {
+        "name": "gate.2.weight",
+        "shape": [
+          1,
+          8
+        ],
+        "weight_bytes": 32,
+        "bias_bytes": 4
+      }
+    ],
+    "teacher_largest_layer_bytes": 525312,
+    "student_largest_layer_bytes": 98816,
+    "shared384_fp32_weights_u16_indices_bytes": 49216,
+    "sha256": {
+      "chkpnt120000.pth": "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      "frozen_v11_a128.pt": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69"
+    }
+  },
+  "assumptions": {
+    "status": "exploratory favorable implementation scenario; not a confirmed residency policy or PDK result",
+    "comparison": "same algorithms/FP32 stored weights/residency policy/physical block sizes/60FPS target for all five cases",
+    "physical_blocks": "frozen64-slot M04 and24-kernel M05 blocks retained; M06 scalar lanes16",
+    "residency": "entire static skinning table plus double-buffered largest one-anchor or one-part network layer resident",
+    "storage_precision": "FP32 weights for teacher/student/dense/shared prototypes; uint16 indices and labels in shared384",
+    "SRAM_capacity": "case-dependent allocation; central32KiB banks; additional region must support up to about6MiB",
+    "limitations": "not jointly optimized for minimum area; streaming Dense55 could avoid this SRAM cost; residency benefits require an actual architectural motivation, not merely desired ratios",
+    "coefficient": "uncalibrated NAND2-equivalent formulas; SRAm coefficient varied0.25..3 GE/bit to expose influence"
+  },
+  "prior_result": "prior streaming/fine-grain result retained; one favorable profile does not overturn that separate design result"
+}

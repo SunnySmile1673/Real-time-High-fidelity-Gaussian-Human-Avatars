@@ -1,0 +1,38 @@
+[
+  {
+    "group": "G0",
+    "file": "verification/reference/G0_image.npz",
+    "sha256": "8924aa0e0b36319b909aa2629d3f404747a512bbad6c68b89057585d5a2d89a9",
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0000_image.npz"
+  },
+  {
+    "group": "G1",
+    "file": "verification/reference/G1_image.npz",
+    "sha256": "2465a35a3db8d3c8cbf87edf131d22633eb375aacb6246f5220ef4e71177be05",
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0004_image.npz"
+  },
+  {
+    "group": "G2",
+    "file": "verification/reference/G2_image.npz",
+    "sha256": "21600babb40abbe655c7f528099272d7da2c57c4d5371855544ce94a2ed63763",
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0008_image.npz"
+  },
+  {
+    "group": "G3",
+    "file": "verification/reference/G3_image.npz",
+    "sha256": "6ea186d83d2ee3f3eb3f274e982acb5426a566111f70cc18694906ebb632f4af",
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0002_image.npz"
+  },
+  {
+    "group": "H0",
+    "file": "verification/reference/H0_image.npz",
+    "sha256": "110fef8f0fd8cc2ddd7b128e141320507a367b475fcd94f36d138fc4d671d74a",
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0012_image.npz"
+  },
+  {
+    "group": "H1",
+    "file": "verification/reference/H1_image.npz",
+    "sha256": "2643e3bff614194f9093112d5a2a1c77911be7e40f0dce6e12d0e6647335aa24",
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0016_image.npz"
+  }
+]

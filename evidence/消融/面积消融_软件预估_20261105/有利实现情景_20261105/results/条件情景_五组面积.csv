@@ -1,0 +1,11 @@
+﻿profile,configuration,relative_area_pct,saving_pct,planned_resident_SRAM_KiB,additional_coefficient_cache_KiB,interpretation
+fine_grain_resident,Baseline,100.0,0.0,5856.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+fine_grain_resident,C1,86.00407132124641,13.995928678753586,5024.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+fine_grain_resident,C2,31.23436599068987,68.76563400931013,1728.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+fine_grain_resident,C1+C2,17.430290154101776,82.56970984589822,896.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+fine_grain_resident,C1+C2+C3,17.408983480638202,82.5910165193618,896.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+RTL_block_resident,Baseline,100.0,0.0,5856.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+RTL_block_resident,C1,86.53009978925651,13.46990021074349,5024.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+RTL_block_resident,C2,33.08628550514372,66.91371449485628,1728.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+RTL_block_resident,C1+C2,19.616385294400224,80.38361470559977,896.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing
+RTL_block_resident,C1+C2+C3,18.78658884160735,81.21341115839265,896.0,12.0849609375,conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing

@@ -1,0 +1,24 @@
+SRAM_COLLISION tb_sram.z.dut.banks[0].slices[1].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.z.dut.banks[0].slices[0].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[7].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[6].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[5].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[4].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[3].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[2].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[1].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.u.dut.banks[0].slices[0].mem address=0 time=2645000
+SRAM_COLLISION tb_sram.ct.dut.banks[0].slices[1].mem address=0 time=5205000
+SRAM_COLLISION tb_sram.ct.dut.banks[0].slices[0].mem address=0 time=5205000
+SRAM_COLLISION tb_sram.pixel.dut.banks[0].slices[0].mem address=0 time=5205000
+PASS SRAM W=128 D=128 checks=336 seed=29
+PASS SRAM W=512 D=128 checks=336 seed=29
+PASS SRAM W=128 D=256 checks=464 seed=29
+PASS SRAM W=64 D=256 checks=464 seed=29
+SRAM_COLLISION tb_sram.coeff.dut.banks[0].slices[0].mem address=0 time=22585000
+PASS SRAM W=11 D=1125 checks=1335 seed=29
+SRAM_COLLISION tb_sram.y.dut.banks[0].slices[0].mem address=0 time=150085000
+PASS SRAM W=32 D=7500 checks=7708 seed=29
+SRAM_COLLISION tb_sram.x.dut.banks[0].slices[0].mem address=0 time=245845000
+PASS SRAM W=32 D=12288 checks=12496 seed=29
+PASS ALL SRAM

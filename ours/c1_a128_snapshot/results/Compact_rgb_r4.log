@@ -1,0 +1,11 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+RGB_R4 Compact 0 3.0930349621921778
+RGB_R4 Compact 1 2.141349894925952
+RGB_R4 Compact 2 2.1339339781552553
+RGB_R4 Compact 3 2.1715109068900347
+RGB_R4 Compact 4 2.160351948812604
+RGB_R4 Compact 5 2.175894746556878
+RGB_R4 Compact 6 2.1811743304133415
+RGB_R4_COMPLETE Compact 460.9693632317964

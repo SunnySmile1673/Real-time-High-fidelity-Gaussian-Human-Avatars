@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "mode": "vendor tt1v25c TSMC_CM_UNIT_DELAY",
+  "inputs_sha256": {
+    "M06/verification/tb_m06_work_sram.v": "8b4d2e84ca6ce22ebecb155956e2ceeb435f4b54453129f94751add210af0089",
+    "M06/m06_work_sram.v": "4831451e70ed19803900689c58376884d649616b90dcd5d48b7f23f8404be33c",
+    "SRAM/rtl/skegs_sram.v": "e6af9c8a4d99dd98a5488bc160eaebbdef0da5e30398c9be8e34ff77903e0406",
+    "IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.v": "f7bea003cfe9da8b418302f12cea44c17dd84d58a7dd721d7e5dfdf57873c7d8",
+    "IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.v": "336d4c9375cdfd6ad45ede1c27ee77851c374448bc5fa346e9c6fc100196cba2"
+  }
+}

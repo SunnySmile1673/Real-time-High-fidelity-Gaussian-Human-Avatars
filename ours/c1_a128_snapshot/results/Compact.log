@@ -1,0 +1,27 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Compact validation 0 27.898734540240888
+QUALITY Compact validation 25 28.238193124094842
+QUALITY Compact test 0 28.454197447967072
+QUALITY Compact test 25 28.23163623127332
+QUALITY Compact test 50 28.692849205060217
+QUALITY Compact test 75 30.09042516587406
+QUALITY Compact test 100 28.44691084601722
+TIMING Compact frontend 0 1.6285695806145668
+TIMING Compact frontend 1 1.5894118286669254
+TIMING Compact frontend 2 1.6019752267748117
+TIMING Compact frontend 3 1.6106962598860264
+TIMING Compact frontend 4 1.6196681801229715
+TIMING Compact frontend 5 1.5847014877945185
+TIMING Compact frontend 6 1.602298554033041
+TIMING Compact rgb 0 2.4081804137676954
+TIMING Compact rgb 1 2.349340420216322
+TIMING Compact rgb 2 2.3572300169616938
+TIMING Compact rgb 3 2.3584477864205837
+TIMING Compact rgb 4 2.3477321229875088
+TIMING Compact rgb 5 2.3635608348995447
+TIMING Compact rgb 6 2.357725316658616
+COMPLETE_CONFIG Compact 424.56175574287164

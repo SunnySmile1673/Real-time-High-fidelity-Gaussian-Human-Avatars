@@ -1,0 +1,105 @@
+SkeGS: Algorithm and Architecture Codesign for a Skeleton-Aware Gaussian Avatar Accelerator
+AI4.2—Application-specific AI/ML architectures
+AI5.3—Architecture-algorithm co-design for ML/AI computing
+Abstract
+Real-time full-body Gaussian avatars on XR headsets are limited less by rasterization than by the per-frame pose-to-Gaussian front end, where 300 independent MLPs regenerate every parameter from scratch. We present SkeGS, an accelerator that executes the whole pose-to-pixel chain in one interstage-reconfigurable array. A skeletal-gated compact MLP shares six segment trunks and executes only active anchor adapters; a four-frame differential predictor replaces most full updates; and the same multipliers serve the MLP, geometry, and Gaussian-influence stages. SkeGS removes 93% of network parameters and 72% of per-frame arithmetic, and reuses one 72-multiplier array across the chain, projecting an 84% area reduction.
+1 Introduction 无图，0.25页
+端侧 XR 沉浸式远程通信：头显本地提取用户 Pose，仅传输紧凑的姿态/表情控制量；接收端头显利用本地缓存的个性化 Gaussian Avatar，从用户每帧变化的头部视角实时渲染远端全身数字人。
+
+关键词：带宽有限、复杂计算、隐私保护。
+
+previous侧重于加速渲染本身，但由于数字人算法的预处理过程较为繁杂，而且缺少相关加速硬件。ours的渲染器侧重于前端加速，同时通过可重构的硬件设计实现了同一个电路系统里实现了数字人从姿势到图像的全流程渲染。
+
+2 Background and Motivation 一张双栏图，0.75页
+Background：端侧数字人在xr中有很强的运用，但是其繁重的参数量和在渲染前繁杂的计算量，让端侧化此类算法成为了一个难题。Ours把算法优化的重点放在渲染前的阶段，分别从参数量和计算量两方面优化了算法，降低了算法的带宽和功耗，同时也大幅度降低了最终硬件的面积。再通过可重构的硬件设计，使得在面积预算优先的情况下完成了从渲染前预处理到渲染后的全流程计算。
+Challenge1：Parameter Redundancy——Solution 1: Skeletal Gated Compact MLP
+Challenge2：Time and Space Redundancy——Solution 2: Skeletal Differences Update
+Challenge3：Arithmetic Unit Redundancy——Solution 3: Reconfigurable Compute Array
+
+Fig1 C-S图（双栏图）
+
+3 Front-End Algorithm Design两张单栏图，1.2页
+3.1 Algorithm Overview
+通过阈值门控的大小MLP，和姿态差值跳过运算两项算法创新，实现总的Parameter Drop 多少百分比，平均每帧的Mfops降低多少百分比，让这个算法的硬件化成为可能。 
+
+3.2 Skeletal Gated Compact MLP
+原本300个anchor，每个都有一个63-512-256-256-256-30的大网络。这样做虽然让原模型保持了很好的性能，却也大幅度增加了计算冗余度。实验发现源代码的网络参数量存在大量冗余，SkeGS Avatar Accelerator将原本300个大网络，压缩成了6个按部位分的63-192-128的Trunk网络，和对应每个anchor的128-128-30的Anchor网络，实现了93%的参数量压缩。
+
+经过进一步实验，我们发现300个anchor并不是全部需要逐帧更新。对于每个Trunk，利用一个128-30的小网络得到一个Trunk级共享的小网络，同时每个anchor会计算得到一个和输入姿态相关的特征值Si。如果Si小于公共阈值t（这个值由我们离线训练得到），则认为这个anchor的输出和Trunk的公共输出几乎没有区别，所以不需要启用Anchor net，直接用共享输出代替anchor net输出，最终跳过了30%的anchor计算。
+
+Fig2 创新点1（单栏图）
+
+3.3 Solution 2: Skeletal Differences Update 
+源代码中有一个关键的问题，就是不管两帧之间究竟变化的部位有哪些，都会把所有的身体部位全部算一遍更新，这就导致了算力在时间和空间两个维度上的大量冗余。SkeGS会计算出每帧输入pose变换的差值，然后通过一个自己基于数据集训练得到的线性层，变换得到该帧高斯点参数变化的差值。同时为了保证最终质量，每4帧执行一次完整的Gaussian参数更新，其余帧采用差值更新；每帧仍根据当前观察视角执行渲染，防止累计误差。测试得到，采取差值计算链路时，单帧计算量相较于baseline下降92.3%。这个创新点在像avatarrex-lbn1这类精度较低的模型表现良好，对于Thuman Subject02这类精度较高的模型虽然PSNR下降大于2dB，但是最终精度仍然较高，产物质量可以接受。
+
+
+
+
+
+
+
+
+
+Fig3 创新点2（单栏图）
+
+4 Front-End Architecture 两张单栏图，1.3页
+4.1 Top Architecture顶层为十级流水（模块划分见图 5）：姿态、几何、像素三流并行，分别产出 20000 个 Gaussian 的世界状态、屏幕空间包围盒与深度键、以及排序后的候选贡献；三流以 ready/credit 握手解耦，背压只向上游传播一段。RTL 固定 55 骨骼、384 个共享 Top-4 蒙皮原型与 20000 个 Gaussian，384 是原型数。
+4.2 Reconfigurable Compute Array
+我们将pre-render阶段中用于3NN插值和Basis展开的相关硬件，按照图片所展示的方式，重构成了在渲染阶段用于计算delta u2 + delta u delta v + delta v2的硬件。C1的大小MLP架构和渲染阶段的协方差变换和坐标变化具有架构上天然的相似性，所以也可以使用同一个计算单元完成跨阶段的两项任务。
+
+Fig4 创新点3
+
+4.3 Hardware Dataflow and Architecture
+SkeGS 以姿态和当前观察视角为输入，按照完整更新与差值更新两条路径生成 Gaussian 状态。在 K=4 的更新周期内，完整更新帧先执行体段共享主干网络，再由门控结果选择共享输出或锚点适配器输出，经插值与基展开生成 Gaussian 参数；其余帧根据相邻姿态差计算参数增量，结合已有状态完成更新。两条路径汇入后续几何处理，使完整计算与差值预测采用一致的下游接口。
+更新后的 Gaussian 状态经过几何变换与投影，生成屏幕空间包围盒及深度键；随后按照深度顺序处理候选 Gaussian，计算像素贡献并累积输出颜色。各阶段通过 ready/credit 握手协调数据传递，在下游处理受限时向上游施加背压。共享计算阵列随执行阶段切换运算模式，衔接参数生成、几何处理与渲染。无论采用哪条更新路径，每帧均依据当前视角重新执行投影与渲染，使参数更新频率与视角响应相互独立。
+Fig5 硬件架构图（单栏图）
+
+5 Evaluation 篇幅：一张单栏图，一张单栏表，一张双栏图，共1.5页
+5.1 Experimental Setup
+5.1.1 Datasets and Test Coverage
+数据集覆盖avatarrex-lbn1、Thuman Subject02（单个视角）、avatarrex-zzr-0710、0714、0716三个视角
+动作：按骨骼旋转差划分低/中/高强度，分档在验证集冻结；覆盖静止、局部和全身运动。
+连续性：顺序运行，覆盖启动、完整锚点、预测、跨锚点及尾部不足 K 帧。
+质量：记录 PSNR
+
+5.1.2 Evaluation Platform
+
+软件：RTX 4090、Torch 2.4.1+cu121、FP16
+硬件：只报告最终配置面积/功耗；注明工艺、频率、电压、SRAM/DRAM 边界、分析阶段及活动负载。综合/功耗分析结果不称流片实测。
+
+5.2 Evaluation of the Three Proposed Techniques
+5.2.1 Skeletal Gated Compact MLP
+
+固定 K1，软件对比原始独立 MLP、大小 MLP 全开、大小 MLP＋门控；扫描训练跳过分位数 0/0.25/0.475/0.70，最终配置不依据测试结果改选。测量参数个数/MB、MFLOP。
+为排除数值精度变化对存储容量比较的影响，Baseline与Ours的参数存储统一按FP16口径统计，使所报告的容量降幅反映网络结构压缩与参数共享的收益，而非降低参数位宽带来的收益。
+
+5.2.2 Skeletal Differences Update
+
+验证减少完整更新的收益与质量代价。固定网络及门控，对比 K1、同间隔简单保持/骨骼搬运、最终 K4；K2/K8 仅作软件敏感性测试。残差 bank 与网络/K 匹配，拟合仅使用训练数据；比较时说明前视条件。测量平均每帧运算量和PSNR。重点检查高强度动作、锚点切换与长序列误差。
+
+5.2.3 Reconfigurable Compute Array
+
+目的：用软件轨迹和资源模型解释复用收益，不增加硬件实现版本。
+对“阶段独立资源”与“最终共享资源”做同精度、同工作负载建模，允许独立方案合理流水重叠。按最终实例清单映射共享算术单元，计入 SRAM 端口、DRAM 供数、竞争、mux/控制、切换及填充/排空；统计完整 K4 周期的资源需求、估算周期和有效利用率，并检查供数/切换假设敏感性。
+（这幅图是双栏图，尽量放在5.2这一章节对应的页码的最上面）
+
+5.3 Joint Ablation and System-Level Assessment
+5.3.1 Joint Software Ablation Study
+
+本文将总面积收益定义为统一目标吞吐约束下的模型估算：在C1与C2使基线面积减少80.38%的基础上，假设C3的18.43%复用收益可作用于剩余资源，则联合面积降幅为1−(1−80.38%)×(1−18.43%)≈84%，该结果表示上述资源缩放假设下的系统级估计，而非多版本电路实现的直接测量结果。
+
+Fig7 总消融图（单栏图）
+
+5.3.2 Functional Verification Using Golden Tests
+尽管本文尚未完成流片，SkeGS 的硬件实现已通过详细的 Golden Test 功能验证。测试以参考结果为依据，检查硬件执行结果的一致性，验证所设计功能的正确实现。已执行的测试用例均通过，表明在所验证的输入与运行条件下，加速器能够正确完成预期计算，为本文架构的功能可行性提供了验证依据。该结果与前述算法质量评估相互补充，分别检验算法近似带来的质量变化与硬件实现的功能正确性。需要区分的是，Golden Test 提供的是流片前的功能验证结果；本文的面积、功耗和时序指标仍以模型估算为依据，实际芯片表现有待后续物理实现与流片测试确认。
+
+
+5.3.3 Hardware Performance and Comparison with Prior Work
+
+Table1 总sota表
+
+
+表 1 把本文与代表性工作并列：GS-TG、GauRast、GEMM-GS 加速排序与光栅，Instant-NeRF 面向近存训练，本文覆盖 pose→像素前端，四者环节不同。唯一同环节的可比对象是 RTX 4090 上的原始前端.不同环节的吞吐与能效不作横向比较，未报告项记—，不做换算；本文与后端加速器正交，可在同一系统中串联。
+
+6 Conclusion
+本文把动态数字人的 pose→像素全流程收敛到单一加速器。骨架门控紧凑 MLP 以 6 个体段主干加 300 个锚点适配器替代 300 套独立网络，参数量下降 93%，并以真实的活跃适配器执行再省下约 30% 的锚点计算；骨架差值更新把 K4 周期平均运算量由 233.81 降至 64.67 MFLOP/帧；跨阶段可重构阵列把 72 个乘法器在预处理与渲染间复用，五组统一口径下整体面积代理由 100% 降至 16%。局限同样明确：面积、功耗与 500 MHz 时序尚未综合签核，相关数字均为代数模型；高精度资产上差值更新有可测的质量损失；可重构硬件架构以吞吐换面积，模型容量由 208 降至 152 FPS；快速动作与多人物泛化仍待评测。

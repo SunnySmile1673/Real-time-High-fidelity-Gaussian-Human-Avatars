@@ -1,0 +1,27 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Hold_K4 validation 0 27.799085187179244
+QUALITY Hold_K4 validation 25 17.621114215883033
+QUALITY Hold_K4 test 0 28.34840541697773
+QUALITY Hold_K4 test 25 22.270672763526306
+QUALITY Hold_K4 test 50 16.731783917354733
+QUALITY Hold_K4 test 75 17.565050989664684
+QUALITY Hold_K4 test 100 28.484542498671196
+TIMING Hold_K4 frontend 0 0.563411109149456
+TIMING Hold_K4 frontend 1 0.5582946930080652
+TIMING Hold_K4 frontend 2 0.5543644074350595
+TIMING Hold_K4 frontend 3 0.5533314663916826
+TIMING Hold_K4 frontend 4 0.5509157162159681
+TIMING Hold_K4 frontend 5 0.5506266206502914
+TIMING Hold_K4 frontend 6 0.5522228479385376
+TIMING Hold_K4 rgb 0 1.2541469242423773
+TIMING Hold_K4 rgb 1 1.251595439389348
+TIMING Hold_K4 rgb 2 1.2381607573479414
+TIMING Hold_K4 rgb 3 1.2502028960734606
+TIMING Hold_K4 rgb 4 1.2431658264249563
+TIMING Hold_K4 rgb 5 1.2333465721458197
+TIMING Hold_K4 rgb 6 1.2481795195490122
+COMPLETE_CONFIG Hold_K4 805.2023139009809

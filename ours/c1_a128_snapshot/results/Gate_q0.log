@@ -1,0 +1,27 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Gate_q0 validation 0 27.898734540240888
+QUALITY Gate_q0 validation 25 28.238193124094842
+QUALITY Gate_q0 test 0 28.454197447967072
+QUALITY Gate_q0 test 25 28.23163623127332
+QUALITY Gate_q0 test 50 28.692849205060217
+QUALITY Gate_q0 test 75 30.09042516587406
+QUALITY Gate_q0 test 100 28.44691084601722
+TIMING Gate_q0 frontend 0 1.9775222036987543
+TIMING Gate_q0 frontend 1 1.9695757515728474
+TIMING Gate_q0 frontend 2 1.9400103967636824
+TIMING Gate_q0 frontend 3 1.9464690294116735
+TIMING Gate_q0 frontend 4 1.9230476841330528
+TIMING Gate_q0 frontend 5 1.9382866006344557
+TIMING Gate_q0 frontend 6 1.9376740958541632
+TIMING Gate_q0 rgb 0 2.6653465311974287
+TIMING Gate_q0 rgb 1 2.655723687261343
+TIMING Gate_q0 rgb 2 2.6504727471619844
+TIMING Gate_q0 rgb 3 2.649823410436511
+TIMING Gate_q0 rgb 4 2.6274576392024755
+TIMING Gate_q0 rgb 5 2.6249547824263573
+TIMING Gate_q0 rgb 6 2.622714737430215
+COMPLETE_CONFIG Gate_q0 380.9766464222952

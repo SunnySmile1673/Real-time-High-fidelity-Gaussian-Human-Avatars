@@ -1,0 +1,6 @@
+﻿configuration,model_parameters_fp32_bytes,software_cache_live_peak_bytes,bank_logical_bytes,bank_runtime_all_storage_bytes,shared_asset_tensor_bytes,onchip_resident_bytes,external_storage_policy
+Baseline,364068000,33824,0,0,0,N/A: no residency/bank/port mapping,parameters/bank streamed; residency not established
+C1,25452852,33824,0,0,0,N/A: no residency/bank/port mapping,parameters/bank streamed; residency not established
+C2,364068000,11572960,15287840,20627840,178432,N/A: no residency/bank/port mapping,parameters/bank streamed; residency not established
+C1+C2,25452852,11572960,15287840,20627840,178432,N/A: no residency/bank/port mapping,parameters/bank streamed; residency not established
+C1+C2+C3,25452852,11572960,15287840,20627840,178432,N/A: no residency/bank/port mapping,parameters/bank streamed; residency not established

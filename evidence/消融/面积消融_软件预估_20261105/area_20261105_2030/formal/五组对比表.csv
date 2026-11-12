@@ -1,0 +1,6 @@
+﻿configuration,frontend_arithmetic_relative_pct,frontend_mac_relative_pct,frontend_logical_read_relative_pct,frontend_logical_write_relative_pct,raster_arithmetic_relative_pct,cache_live_relative_pct,model_parameter_relative_pct,quality_common_baseline_psnr_db,whole_pipeline_60fps,relative_area_pct,reason
+Baseline,100.0,100.0,100.0,100.0,100.0,100.0,100.0,identical,N/A,N/A,missing full coverage / RTL format mapping / area coefficients
+C1,26.308029094259297,24.944102796096427,24.04964789692352,144.4847118078078,100.01670442236698,100.0,6.991235703220277,39.26516991921534,N/A,N/A,missing full coverage / RTL format mapping / area coefficients
+C2,23.23016750676316,22.687124447188832,29.982949600985716,62.4608171502375,99.89024250525665,34215.23178807947,100.0,33.34240245981387,N/A,N/A,missing full coverage / RTL format mapping / area coefficients
+C1+C2,4.754010538896452,3.868994158211577,10.94077222894453,73.64574608923466,99.91177516046879,34215.23178807947,6.991235703220277,32.852031698454326,N/A,N/A,missing full coverage / RTL format mapping / area coefficients
+C1+C2+C3,4.754010538896452,3.868994158211577,10.94077222894453,73.64574608923466,99.91177516046879,34215.23178807947,6.991235703220277,32.852031698454326,N/A,N/A,missing full coverage / RTL format mapping / area coefficients

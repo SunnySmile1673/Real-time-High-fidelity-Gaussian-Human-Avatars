@@ -1,0 +1,12 @@
+{
+  "train_avatarrex_zzr_20k.py": "c324f2344e5da8770d95f9449a261208dcecd1f5e19ac212c422ff8f0c3b85bd",
+  "prepare_avatarrex_zzr.py": "d1e06c035d1c1f15545c7774761eeb6772681e02e3c2d6a2635375cc3fc5f3a5",
+  "run_avatarrex_zzr_20k.sh": "b0310c46108845402e4db9b17a8f2c66022e21d7c7b81408667eb117a631e7e4",
+  "avatarrex_zzr_20k.yaml": "313d0f35b8dde6ec01056262f3322e6740f19eee9271de157d947d275cc609af",
+  "preflight.json": "84bd587a6f6a101019771967e16a9934b4d9ee414be828efe5d85771537163ae",
+  "environment_check.json": "0f5cb783aa5f8235808050af4b94cc00aca5d1fe689bccfd958c7b5b0aebf9e8",
+  "environment_freeze.txt": "422cdb2d171b0026a174da800f5bf668fe61eede98cad4f7b16be75bcf5ba6c5",
+  "使用说明.txt": "65cde53a61fb306495a0e364f90e41c580a27c31e12d2b6e0f486c480ecc4bd5",
+  "download_status.json": "9729b43b5f293d0b3d760a235b2240725c0536621acd320d37207baf46f83470",
+  "download_original_zzr.py": "c98686241ef25c4f01ae84530d49c5c40eb5711d4a328c0bdacc9307cc650b9d"
+}

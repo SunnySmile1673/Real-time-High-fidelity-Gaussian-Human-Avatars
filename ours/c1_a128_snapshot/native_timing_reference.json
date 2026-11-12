@@ -1,0 +1,128 @@
+{
+  "input_tensor_sha256": {
+    "pose": "4c0c0c28fb505e9371342dd5e8449a2ccd7f40c2997d52638b048431431b13e5",
+    "Rh": "72a88dfaeef9eb2a600b7200f6399a6191c040de3c7bbdf4fb2846e5ff971a95",
+    "Th": "c819b92575f0d1daa1c64843bbb68c990131226df583aebd798fbde822b26af8"
+  },
+  "checkpoint_sha256": "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+  "input_files_sha256": {
+    "/root/autodl-tmp/experiment_data/datasets/avatarrex_lbn1/smpl_params.npz": "6ed3b3877d3895999e2636990bd417783328d695412b45d0679773e34b54613b"
+  },
+  "source_sha256": {
+    "test.py": "70fc965e782720b8f6c8b7924e12cdf5bdb7d10d03a5c193062e1bb60884960f",
+    "scene/gaussian_model.py": "5110cdb9ee2244052e26f8bea947ae9ba183536243235aef558ece7af980be80",
+    "utils/smpl_utils.py": "276ac378d4ebfc877179ccce2bd1193f86b17d656b158fc70783272ef5f7bcf7",
+    "scene/mlp.py": "26789a834e609ce48e3e7edc7ec086dd7bfb385a166b3cef596b04c6a3a8bac3"
+  },
+  "mlp_parameters": 91017000,
+  "protocol": "RGB-SOTA-20261101-r1",
+  "mode": "native",
+  "subject": "black_skirt_a128",
+  "gaussians": 20000,
+  "iteration": 120000,
+  "sh_degree": 0,
+  "pose_pca": false,
+  "frames": 1001,
+  "start": 900,
+  "warmups": 2,
+  "timed_rounds": 5,
+  "camera": "22010710",
+  "resolution": [
+    1500,
+    2048
+  ],
+  "output": "GPU-resident contiguous HWC RGB uint8; clamp*255 then byte",
+  "timing": "whole-sequence synchronized wall clock; all online pose/FK/network/Gaussian/temporal and RGB rendering and byte conversion included",
+  "excludes": "load/train/fit/static packing, logging/checks, encoding, device-to-host image copy,network/display/file IO",
+  "environment": {
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "torch": "2.4.1+cu121",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "gsplat": "1.5.3+pt24cu121",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "threads": 4,
+    "interop_threads": 1,
+    "driver": "595.71.05",
+    "platform": "Linux-5.15.0-91-generic-x86_64-with-glibc2.31"
+  },
+  "harness_sha256": "e29a08514a816f561c86e6aedc8251bd160c5d7f5dcb3ec1763ab749ec06ec05",
+  "rounds": [
+    {
+      "round": 0,
+      "seconds": 2.8131746873259544,
+      "start_unix": 1793680752.8407123,
+      "counts": {
+        "mlp": 1001,
+        "fk": 1001
+      }
+    },
+    {
+      "round": 1,
+      "seconds": 2.7982626110315323,
+      "start_unix": 1793680755.6539927,
+      "counts": {
+        "mlp": 1001,
+        "fk": 1001
+      }
+    },
+    {
+      "round": 2,
+      "seconds": 2.7991107907146215,
+      "start_unix": 1793680758.4523523,
+      "counts": {
+        "mlp": 1001,
+        "fk": 1001
+      }
+    },
+    {
+      "round": 3,
+      "seconds": 2.7912060376256704,
+      "start_unix": 1793680761.2515993,
+      "counts": {
+        "mlp": 1001,
+        "fk": 1001
+      }
+    },
+    {
+      "round": 4,
+      "seconds": 2.77273634262383,
+      "start_unix": 1793680764.042926,
+      "counts": {
+        "mlp": 1001,
+        "fk": 1001
+      }
+    }
+  ],
+  "fps_median": 357.72196506996113,
+  "finite_rgb_frames": 1001,
+  "official_function_rounds": [
+    {
+      "round": 0,
+      "fps": 337.0646613816713,
+      "stdout": "Running time: 2969.756591796875\nFPS: 337.0646613816713\n"
+    },
+    {
+      "round": 1,
+      "fps": 346.8572340289096,
+      "stdout": "Running time: 2885.91357421875\nFPS: 346.8572340289096\n"
+    },
+    {
+      "round": 2,
+      "fps": 350.9541878553863,
+      "stdout": "Running time: 2852.22412109375\nFPS: 350.9541878553863\n"
+    },
+    {
+      "round": 3,
+      "fps": 352.40628984085447,
+      "stdout": "Running time: 2840.471435546875\nFPS: 352.40628984085447\n"
+    },
+    {
+      "round": 4,
+      "fps": 349.3859940569982,
+      "stdout": "Running time: 2865.026123046875\nFPS: 349.3859940569982\n"
+    }
+  ],
+  "official_function_fps_median": 349.3859940569982,
+  "completed_utc": "2026-11-03T04:39:44.549859+00:00"
+}

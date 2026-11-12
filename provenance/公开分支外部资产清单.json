@@ -1,0 +1,1058 @@
+[
+  {
+    "path": "assets/local_models/测试-models/manifest.json",
+    "size": 3344,
+    "sha256": "e2efe15b85799631006a111859fd5cddff29c124ae66761c2667722a93bf2c89",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/manifest.json"
+  },
+  {
+    "path": "assets/local_models/测试-models/README.md",
+    "size": 1748,
+    "sha256": "23a46dcb7ea42073ec664ddc83a8c22f80c8dac707c7daf2278c52db172e8726",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/README.md"
+  },
+  {
+    "path": "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/cameras.json",
+    "size": 3486,
+    "sha256": "955adba02754606621e9b92b4c22dd8e51b51abdc9fbdbcc13544dc64752cca8",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/cameras.json"
+  },
+  {
+    "path": "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/chkpnt120000.pth",
+    "size": 400720610,
+    "sha256": "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/chkpnt120000.pth"
+  },
+  {
+    "path": "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/config.yaml",
+    "size": 1194,
+    "sha256": "730e34366122b73300ff91bc3b986bc01a19451b52cbfcecd7721935de052e39",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/config.yaml"
+  },
+  {
+    "path": "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/frozen_v11_a128.pt",
+    "size": 25512811,
+    "sha256": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/frozen_v11_a128.pt"
+  },
+  {
+    "path": "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/poses.json",
+    "size": 3102831,
+    "sha256": "ec02dd0646b042f9e8043cff182d117f5da74eea4607c4de7638aa492fa39fae",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/poses.json"
+  },
+  {
+    "path": "assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/v11_K4_a128_bank8.pt.gz",
+    "size": 1232916,
+    "sha256": "ba8ba32fbaa4945616181e1fdd5736f8f372becfad997a028772145bc69418c8",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/avrex_lbn1_20000gs_120000steps/v11_K4_a128_bank8.pt.gz"
+  },
+  {
+    "path": "assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/cameras.json",
+    "size": 248,
+    "sha256": "8e35de99af2159267687beea42d8ce94d39db1841e41ec1e44498eb31ed08959",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/cameras.json"
+  },
+  {
+    "path": "assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/chkpnt120000.pth",
+    "size": 1161358622,
+    "sha256": "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/chkpnt120000.pth"
+  },
+  {
+    "path": "assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/config.yaml",
+    "size": 1042,
+    "sha256": "3f501443a49724061e5f99fa1ee7925b1252ff5046009c3c5f2923e99165feef",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/config.yaml"
+  },
+  {
+    "path": "assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/poses.json",
+    "size": 3115259,
+    "sha256": "dfee4db434fd13757d951cbd27164c093da6f2aadecaa7eb551630bed1ce63e1",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/poses.json"
+  },
+  {
+    "path": "assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/train.log",
+    "size": 2359665,
+    "sha256": "65ef7c2b199f87a0c2db40895d1d044a41dade94583d2ecd75954290c0c60cd0",
+    "local_source": "DAC论文交接包_20261110/assets/local_models/测试-models/white_jacket_man_20000gs_120000steps/train.log"
+  },
+  {
+    "path": "assets/three_model_snapshot/frozen_students/black_a128.pt",
+    "size": 25512811,
+    "sha256": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/frozen_students/black_a128.pt"
+  },
+  {
+    "path": "assets/three_model_snapshot/frozen_students/white_a128.pt",
+    "size": 25512065,
+    "sha256": "5eb6d291cf5ab9d56785993191bb74e469a7b3ad8a741757565f8a88a28d0c7e",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/frozen_students/white_a128.pt"
+  },
+  {
+    "path": "assets/three_model_snapshot/frozen_students/zzr_a128.pt",
+    "size": 25512385,
+    "sha256": "12f5dc9e65c87a0b02462cf964c928dd134046b5d476b831fb07d9e0c2271e18",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/frozen_students/zzr_a128.pt"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/black/Full_K4_dense55_bank8.pt.gz",
+    "size": 1232924,
+    "sha256": "53c7c12f737cc40c152cf752b3af445f5cf8a9588324c05d19cc554badb92178",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/black/Full_K4_dense55_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/black/Full_K4_shared384_bank8.pt.gz",
+    "size": 1224220,
+    "sha256": "68d2833a86d7fcceff68c175f324fe393d106a7cd11192aa5505e45d19580af6",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/black/Full_K4_shared384_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/black/shared384.pt",
+    "size": 180322,
+    "sha256": "3b3aac40f512e0127df3664cd0a79f52bbc04c1026d0bfdcdf630421e806dd6f",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/black/shared384.pt"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/black/Temporal_only_shared384_bank8.pt.gz",
+    "size": 1227047,
+    "sha256": "4c6c36ae1a9c157d306cbde9483df6c76314fe5c22b1a275b7a5b91fe926962e",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/black/Temporal_only_shared384_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/white/Full_K4_dense55_bank8.pt.gz",
+    "size": 1997082,
+    "sha256": "8a04c5ae0a63ce99cb5ccd0c949fb35b30d182a64d4cca82ce70b998605a21c0",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/white/Full_K4_dense55_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/white/Full_K4_shared384_bank8.pt.gz",
+    "size": 689170,
+    "sha256": "65d99399bd63dd403260ce1d986ccb059bded6174d8b4255b1a25d58a8dbd471",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/white/Full_K4_shared384_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/white/shared384.pt",
+    "size": 180322,
+    "sha256": "26ee38fbae6f2f9f942a9222492ecf257735ce8bf4db6333cefb0e28d4b73188",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/white/shared384.pt"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/white/Temporal_only_shared384_bank8.pt.gz",
+    "size": 683399,
+    "sha256": "f6b021faa632d374df70d9d84d29f1155744c157b5c92ecd09b5f3b2f1abaab2",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/white/Temporal_only_shared384_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/zzr/Full_K4_dense55_bank8.pt.gz",
+    "size": 2211375,
+    "sha256": "c0d464cd35b8782e6aab86c1bc9c6a90107a3c0742d1a14d37ab1134879690ec",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/zzr/Full_K4_dense55_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/zzr/Full_K4_shared384_bank8.pt.gz",
+    "size": 315586,
+    "sha256": "961329ca7c395a9d75434defd0630366e89442a0e36c3969ac057bdfc9e35b42",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/zzr/Full_K4_shared384_bank8.pt.gz"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/zzr/shared384.pt",
+    "size": 180322,
+    "sha256": "360450b6cd5f63f812fe663e1f125e6c3d566e21b7565c01b431d69d1f4c9141",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/zzr/shared384.pt"
+  },
+  {
+    "path": "assets/three_model_snapshot/results/zzr/Temporal_only_shared384_bank8.pt.gz",
+    "size": 321036,
+    "sha256": "1c5aae398ea8d40b273367b67026f935843848f3672e394a136c0fba82f6e9fe",
+    "local_source": "DAC论文交接包_20261110/assets/three_model_snapshot/results/zzr/Temporal_only_shared384_bank8.pt.gz"
+  },
+  {
+    "path": "baseline/smpl_model/smplx/SMPLX_NEUTRAL.npz",
+    "size": 108752058,
+    "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "local_source": "DAC论文交接包_20261110/baseline/smpl_model/smplx/SMPLX_NEUTRAL.npz"
+  },
+  {
+    "path": "ours/rtl_v6/IP/sha256.json",
+    "size": 23457,
+    "sha256": "43068df1ad2e5c974660ea4f574b2b883ada536c3200c5c9e9bf263eff11c1aa",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/sha256.json"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c.ds",
+    "size": 8369,
+    "sha256": "482e1e728cd8d5dd37d13c145d2d0e67fac41a69ffc52928125c73be1caab5b5",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c.ds",
+    "size": 8371,
+    "sha256": "f21b1bdcbff66385206a3c584d6024fbdb173a80adf5b58ea84fe261043c0a20",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c.ds",
+    "size": 8371,
+    "sha256": "4a102406bd29c2eaab8023e0c0c9ae15082345d3c2d2630648c6fff934ddcded",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c.ds",
+    "size": 8369,
+    "sha256": "bf99e3abfb7431dd4001aa02b8a2b6bced468d8acbab538d2452ab1d1af6e5a2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c.ds",
+    "size": 8371,
+    "sha256": "df2e72ee5343933be8c1e288421895996eca4f509c9486ae5386d6c87c2e1026",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c.ds",
+    "size": 8371,
+    "sha256": "48666e963d106ea6bf62e9fc22515c31ef09e0226f3948ffd2426d63fc43f05b",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c.ds",
+    "size": 8369,
+    "sha256": "9c385932b7da98b99b8be143a3046653f1efde713178d52d0f1ac0eab3b64433",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c.ds",
+    "size": 8371,
+    "sha256": "32330cddc6b87f1be888a252e3f69f3d2adfc6afcae06ac3089933c11ff6fae5",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c.ds",
+    "size": 8371,
+    "sha256": "8fcdc511016bf2e28cb6ec03f79bb2fee7a2e2023491ef228e56fe166c1a2a56",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c.ds",
+    "size": 8369,
+    "sha256": "8d1e050bf72713cb0baa028d31ac2b42a3ef40603ad7479e6863acc7aabd4bcc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c.ds",
+    "size": 8371,
+    "sha256": "e8bc608d5115a10a262cd455a6d917f16528732e70b3edc3a60ae14e5fc474fc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c.ds",
+    "size": 8371,
+    "sha256": "b33c128be48bd7f4455246525133cabd5a340ae5955a095fbe1a79847c44f522",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c.ds",
+    "size": 8373,
+    "sha256": "5d546fe390af0961a55eb773a3742d15d15d3ddf01b658ddef270ea886cdf2d0",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c.ds",
+    "size": 8373,
+    "sha256": "5e7bcc77fbfa1673f604af2cea2372b700d2080e9d202f087495fe8c7bcb6b06",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.ds",
+    "size": 8373,
+    "sha256": "859bd3c91deff5c43252d06bfeb379ecb90e3b1d41dd3522042ec6993f328419",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c.ds",
+    "size": 8373,
+    "sha256": "c12f1c3f9aa8144fb175d6ccecf2e42862806145cb87d354806de652a42e0e11",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DATASHEET/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb128x64m4mwa_170a_fscan.lib",
+    "size": 72664,
+    "sha256": "59853231b93de28dd5c4116e86b6947be79a5654913f711d9508c455d919bc57",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb128x64m4mwa_170a_fscan.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb128x64m4mwa_170a_tmax.v",
+    "size": 22223,
+    "sha256": "1f3820dc28574ecd585274cd2d2a699df36badb63a0e40f90ea24e4c94df435f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb128x64m4mwa_170a_tmax.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb128x64m4mwa_170a.masis",
+    "size": 11089,
+    "sha256": "807840189face9c46d8ed6418c6e0337d4147919b6395914208023e8f907edce",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb128x64m4mwa_170a.masis"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb128x64m4mwa_170a_logicv.lib",
+    "size": 4646,
+    "sha256": "c6a357dda12d22aa27b01558565a0481a3f72fd6f9f3ca3ca9b72d2fa3c554c6",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb128x64m4mwa_170a_logicv.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/GDSII/tsdn28hpcpuhdb128x64m4mwa_170a.gds",
+    "size": 2849142,
+    "sha256": "fc8fd15e0c3d62d145e7782b69e489fa3fd07097cc5b5bcddd14f0825b38d56f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/GDSII/tsdn28hpcpuhdb128x64m4mwa_170a.gds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/LEF/tsdn28hpcpuhdb128x64m4mwa_170a.lef",
+    "size": 441355,
+    "sha256": "d99ceebb72438ba14896d25a55192514fd69d3a509ba3f1e8f5d929e0155993b",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/LEF/tsdn28hpcpuhdb128x64m4mwa_170a.lef"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/LOG/tsdn28hpcpuhdb128x64m4mwa_170a.log",
+    "size": 19124,
+    "sha256": "f0fc46f209bba3238a1aab4b75848353ad2ea5538f96db8139b90f69eb66e30d",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/LOG/tsdn28hpcpuhdb128x64m4mwa_170a.log"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c.lib",
+    "size": 77976,
+    "sha256": "808d0d85ff14708c6f06c3ad4701aedb758806cc87dfa12e460fba3a1dd41bfc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c.lib",
+    "size": 77990,
+    "sha256": "ffdb8327853ce8099432dc7f09c6e77026ca411485edcfc4107425aad826c621",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c.lib",
+    "size": 77985,
+    "sha256": "97a69041a1a86841811e188443d80e3057dfe1c670c087bc5a74744949ac6f83",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c.lib",
+    "size": 77979,
+    "sha256": "56636c12185a1680d49381114991db0c473571d0fcc42f258a343270ae9ebaea",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c.lib",
+    "size": 77991,
+    "sha256": "11bc1174ea5a2d2df541fe6787607d2e731c73e360c261049d826eaab68bf1bc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c.lib",
+    "size": 77987,
+    "sha256": "d891659a3b6f7958720807c0242290812466d012ae00394fc0c71561ee8bb372",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c.lib",
+    "size": 77974,
+    "sha256": "51db61b257cdf3a89e99df040f99dc845447055a60d774e9637d20c6a1b986aa",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c.lib",
+    "size": 77986,
+    "sha256": "f04d2c5763bdd4472d61dcb880dc32eb412d466d2278db55ccb243c5248f18b4",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c.lib",
+    "size": 77984,
+    "sha256": "400fcee063562fd9c292df6d69becfdacb53d798f7951ea780f7222d6b314918",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c.lib",
+    "size": 77971,
+    "sha256": "bfc082b9820169986f56c90d6f332564e57de603c59598046cd40830d5d9aab1",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c.lib",
+    "size": 77983,
+    "sha256": "164805a2c4d9b06f4b2c09bd0316572c01e72581fa12ed61571291a6ec45e583",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c.lib",
+    "size": 77981,
+    "sha256": "1e1df5e3b3fdd889469327380045bbece9a85313c4930fc6d2ba1fd1831aa189",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c.lib",
+    "size": 77974,
+    "sha256": "5bf0b77728f2ad7ece987a96c9208663dd7bd90aa566aa9b05cb55124820d7d2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c.lib",
+    "size": 77975,
+    "sha256": "0b8897ffec736f97e078238b4679fe0b5b6016d304aa61b46d6dc4b1534b0c17",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.lib",
+    "size": 77969,
+    "sha256": "f68057dc9f7a8dea5802b20b6fa1ed72981001ff057d497fb028fb6c1fbcf40e",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c.lib",
+    "size": 77971,
+    "sha256": "137bcd598237015cbb24c1402bab8f898f1f3b2f1a8137cb2c02f20c28abc9f1",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/NLDM/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/SPICE/tsdn28hpcpuhdb128x64m4mwa_170a.hcell",
+    "size": 857,
+    "sha256": "02e8a85eb4da3551ffde1ef5ad120af0a2aefcb7c2ac2597458b364f3f3036ea",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/SPICE/tsdn28hpcpuhdb128x64m4mwa_170a.hcell"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/SPICE/tsdn28hpcpuhdb128x64m4mwa_170a.spi",
+    "size": 347634,
+    "sha256": "0b8341e2460acb03b3f888dca9cda2b7e28f1594917b50684212b8d0142dbcc8",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/SPICE/tsdn28hpcpuhdb128x64m4mwa_170a.spi"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c.v",
+    "size": 278770,
+    "sha256": "b0ed3250803d40205a3d5d4d3d76eb71e3dbad4aa6b4e47a3f7daa7bb7768f78",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c_pwr.v",
+    "size": 298066,
+    "sha256": "e31603261e058b8f7f75c6e0f3d51c0895bf791930c78894031a585c053585c3",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c.v",
+    "size": 278770,
+    "sha256": "073be2f9ea0d2f53a8c677f4e2c65a7cd475435d81c9324f49c6c63cc9db7f9c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c_pwr.v",
+    "size": 298066,
+    "sha256": "9a570a30f6d396ec2067c76468dc58a430a4b38e188827d9131d1fc18527b69e",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c.v",
+    "size": 278770,
+    "sha256": "29f8602ce1463386d1564739e4bd7005b9ac8bb54e2c5eed0d118440a56055fc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c_pwr.v",
+    "size": 298066,
+    "sha256": "12475375573ba4a060120d70a734f68a04c06ce40b7a72e29888013484305370",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg0p99vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c.v",
+    "size": 278770,
+    "sha256": "5c5f21eac9fbb7b07f369e720132c37ed3dc4d4e839ed985367b8c2fd230ec73",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c_pwr.v",
+    "size": 298066,
+    "sha256": "c97dc4115baeffa28341f4037a13017f36a5ae2734ad94077c1409d2f9aebfeb",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c.v",
+    "size": 278770,
+    "sha256": "ab0277e60401181b9164d83be750f1b4f960e49b055bc7360a90018d0afc71e6",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c_pwr.v",
+    "size": 298066,
+    "sha256": "5d3deed19140c838571bf1a9b4b239955993c80edc3c99f10c89c38b3d141c93",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c.v",
+    "size": 278770,
+    "sha256": "b6c46ba6ad077486df2e14f0656fabcd7d6e57508417b96f06a55ca622464293",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c_pwr.v",
+    "size": 298066,
+    "sha256": "7756f20e8a2c74aa11ad2710957bfa435302ac7ea9c6a3c27237493012ec8d8c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ffg1p05vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c.v",
+    "size": 278770,
+    "sha256": "c8ae6717f74716aa80e9f7bd79e9deb6d37cb7a6c7e9a6485171f93f848f54d7",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c_pwr.v",
+    "size": 298066,
+    "sha256": "32eb0ec50fecdf3b7d2c7e53dc03829bc59b80f435c83fac0277ae8e4445cbd1",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c.v",
+    "size": 278770,
+    "sha256": "9b5158e1860515fc4b9ce70eb2601d49879e12ece3165e37663893551c267b02",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c_pwr.v",
+    "size": 298066,
+    "sha256": "5cb8a12b76e79db922742b8fc2f6cf1ce873e3db235255294fa53d993f249146",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c.v",
+    "size": 278770,
+    "sha256": "93cb849f1caa99ae1d7f26c1d356cb070554c8274eb3c01a9a7e47373ba7f79c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c_pwr.v",
+    "size": 298066,
+    "sha256": "5944a876acd2ec3dd9ca7a7a14ef27ed7ba7645b4a6835ee11bff93738c1cbb7",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p81vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c.v",
+    "size": 278770,
+    "sha256": "2a3a71da208a1d66e039ef6691559e100598385357a3252bfdb9d03d9b335a25",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c_pwr.v",
+    "size": 298066,
+    "sha256": "9c7761b66ab472b4776c5e70a48bfa094976eec726cc3b55df0422e322c4f758",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c.v",
+    "size": 278770,
+    "sha256": "f34b935051f8cb3097f4c257e528fd9de00889b34adb4361c2a3756dc2f203bc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c_pwr.v",
+    "size": 298066,
+    "sha256": "6428c7287711b82a77e8493dffd7ceaf2376ba2f75de83b9c0120c0a6c5bac79",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c.v",
+    "size": 278770,
+    "sha256": "f1007e0313835ed7514e6441dedc023edd0030c0575d0aca522e04332a41f614",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c_pwr.v",
+    "size": 298066,
+    "sha256": "f35d7203f250f6c62b4d41730f1af457ff334d04053e766b561ecbc42a7cda24",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_ssg0p9vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c.v",
+    "size": 278770,
+    "sha256": "df8e8805b0efcda8722f7e984b5a5937112cb345be15dee194bf631ebc534f53",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c_pwr.v",
+    "size": 298066,
+    "sha256": "311c788abbd801f7b8feec85ea1e403bac9e267f6559ec0d40b5497b14f16f57",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v25c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c.v",
+    "size": 278770,
+    "sha256": "a1419d782bee6a46485d1e5e85d88ebea47bcba6e7b235b2645d72ae6a440ba3",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c_pwr.v",
+    "size": 298066,
+    "sha256": "75a69dd4c82a2a4a6edf9a64711269968da45e9134771699e79485ccad11b3ed",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt0p9v85c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.v",
+    "size": 278770,
+    "sha256": "f7bea003cfe9da8b418302f12cea44c17dd84d58a7dd721d7e5dfdf57873c7d8",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c_pwr.v",
+    "size": 298066,
+    "sha256": "0377d5b56a6859b564d30801f306d789fafeb80244d2484176adfa7e33750201",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v25c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c.v",
+    "size": 278770,
+    "sha256": "4cf359324988000a24401d002eb9526f14895c59e9ab93f29bda1c5e308b315d",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c_pwr.v",
+    "size": 298066,
+    "sha256": "391011f0a4e9b5951d68e30d4371d16dcb30fdedf09debf5f16403c327d62895",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb128x64m4mwa_170a/VERILOG/tsdn28hpcpuhdb128x64m4mwa_170a_tt1v85c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c.ds",
+    "size": 8368,
+    "sha256": "23bfaf3201ac1d81f481db95758d443855819e41955f6239f5bcb021599dc85f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c.ds",
+    "size": 8370,
+    "sha256": "e2e208bf4202fd7bb6d20f4d9f2e15912f9b92cab08dfa62031a6df21b37bcf9",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c.ds",
+    "size": 8370,
+    "sha256": "346a45783e79cbbe664bbe3e206a54c92fd9fc8efc20611a86a2df64a842962f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c.ds",
+    "size": 8368,
+    "sha256": "41d17ecb680a1e75c76d48fe71b5bc324c7e484a0baf87467178eb8facaeed04",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c.ds",
+    "size": 8370,
+    "sha256": "f7a4cfd146b12fbbd3f80934f3fdfeb821655896d84f3d8379f9f8eeb23ace14",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c.ds",
+    "size": 8370,
+    "sha256": "6721e743957e4a811c2cf274f147d1965bc3728ca77c41e7c90202df17724a4f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c.ds",
+    "size": 8368,
+    "sha256": "8ad0709db236fd915d53e726beb211a6a1dd4fe1e6cf0b244dec80275fad9081",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c.ds",
+    "size": 8370,
+    "sha256": "93d9ca3e7def83a511546f223e5d87714b42460f818c9c877a3bc1b43433385e",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c.ds",
+    "size": 8370,
+    "sha256": "acd9b045e1a26e712b14e3c45b3fa013b7573176e337a88a12fc42e6d02d9eaf",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c.ds",
+    "size": 8368,
+    "sha256": "82943bb3bf4d00292807950def39f40e8608007ae4ef3da996b73d4b78934f11",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c.ds",
+    "size": 8370,
+    "sha256": "d03b194b904a1a5989989e355d468c412b009e0f06fa7df4eae4d76c5e8c391c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c.ds",
+    "size": 8370,
+    "sha256": "fe753a72a564c25f971422b1477b066a16bffe57b5a4fe9c20c9d16e6cc47597",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c.ds",
+    "size": 8372,
+    "sha256": "5ce0807d13b43e1b97444b55b0bf3944e91b80c3d0398efccf7a1da689ac13d0",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c.ds",
+    "size": 8372,
+    "sha256": "aa63b1edce971452320367fe659a6cae6ae5f48726a74e3f8e9f2375cb88af37",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.ds",
+    "size": 8372,
+    "sha256": "158897d0ecc7e042fc33a8c6b40cf673cd571072b34b4a734cef305da745ad03",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c.ds",
+    "size": 8372,
+    "sha256": "1e65516761d5046408d52e339ed5715cafcd3cd798def0582ad91787465f5c0c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DATASHEET/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c.ds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb512x32m4mwa_170a_fscan.lib",
+    "size": 38268,
+    "sha256": "49a8d517070bd283c60280557d0aa34e0d9b530ef970fa1899f3959d3169e39f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb512x32m4mwa_170a_fscan.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb512x32m4mwa_170a_tmax.v",
+    "size": 13629,
+    "sha256": "90943678f7979f56ff1e6c7c03c1b138c3075c897a58ac52fec289a3a8cefb68",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/ATPG/tsdn28hpcpuhdb512x32m4mwa_170a_tmax.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb512x32m4mwa_170a.masis",
+    "size": 9899,
+    "sha256": "0b31c610d3c1e5d05a8fdb6dcba7d23a9c72f99dcb6c303f3a02509b11374051",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb512x32m4mwa_170a.masis"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb512x32m4mwa_170a_logicv.lib",
+    "size": 4649,
+    "sha256": "c2cd033736c17ca0feabd04a27654f86a26b2c1eb9267eea37c70ad0f8231e2c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/DFT/MBIST/tsdn28hpcpuhdb512x32m4mwa_170a_logicv.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/GDSII/tsdn28hpcpuhdb512x32m4mwa_170a.gds",
+    "size": 2404538,
+    "sha256": "93086f6f49e33487b351190ff7f3be9bbe6f7446fed174e2e4c2c2857893ca86",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/GDSII/tsdn28hpcpuhdb512x32m4mwa_170a.gds"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/LEF/tsdn28hpcpuhdb512x32m4mwa_170a.lef",
+    "size": 239616,
+    "sha256": "371d27f619c6c2a00bc46e72a7eb3e04bdc6e19aa8088a17195e63138e4b97c2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/LEF/tsdn28hpcpuhdb512x32m4mwa_170a.lef"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/LOG/tsdn28hpcpuhdb512x32m4mwa_170a.log",
+    "size": 19126,
+    "sha256": "be9b85f4ca1f9c5a65c3e401adb6a1a44d2f95fc3352e3002dc446b79191f2ec",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/LOG/tsdn28hpcpuhdb512x32m4mwa_170a.log"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c.lib",
+    "size": 77975,
+    "sha256": "1a24541a6be9cb5a9d876fdf83db0d2b331c4744073154db8c04b0571d5c8814",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c.lib",
+    "size": 77987,
+    "sha256": "59af03fc3a70fcea65e488302c067cc716db53194e5b3aaaf510187df84ab4be",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c.lib",
+    "size": 77984,
+    "sha256": "83bcf1254ba03d7867cc798bed654beaed18584178d885c50eb02bbe56bf25d7",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c.lib",
+    "size": 77975,
+    "sha256": "9485775e254de0dfdd9b79790f2ac764e9e091917c706ee905c4ee05eb0cccef",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c.lib",
+    "size": 77987,
+    "sha256": "01bc080bf6b723812d3f5633ff66e87bd32df683f2d74959593511681dde44c4",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c.lib",
+    "size": 77984,
+    "sha256": "dcd8180f7019b56fff645b3aa7286a5c351b8527e5797ae4509829708291ef35",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c.lib",
+    "size": 77970,
+    "sha256": "32dd83dbd661f9794d95091810272d83409629ce6f6ec0d261b419f9f8e51e95",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c.lib",
+    "size": 77982,
+    "sha256": "0954ddde5f9495000c025b24f542e40b3817ea5155deca9cde66256fed1253d0",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c.lib",
+    "size": 77980,
+    "sha256": "69aae3b5496b79270fce94c2fb5dc9f0607ebdd791defdab5ae8a23faf58fbd5",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c.lib",
+    "size": 77969,
+    "sha256": "3b505fd185fb626a6df7ca60eaf2ada4b0a66c99837e887fa8b34073830d3f23",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c.lib",
+    "size": 77982,
+    "sha256": "db9e759c82b51d35eeaee06b4f4c62f98713050d19aa56abab85d87809830afa",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c.lib",
+    "size": 77978,
+    "sha256": "58eace629372cbeca00f3007d6f4b5ad1c0080b94edbd13cb756079059f5e951",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c.lib",
+    "size": 77970,
+    "sha256": "72d3f55f4b5c5f770588e6c5889484cd916d6828e1719591c367db0a84ba0603",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c.lib",
+    "size": 77973,
+    "sha256": "458a908f7447804049be589c8f249b45c21c30baceddda1903b53a78fa8709dd",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.lib",
+    "size": 77968,
+    "sha256": "ac6773ac12a62d22e81b8eb9fddabe239ce4ec537d912a8b0374438eb3fcb0a7",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c.lib",
+    "size": 77969,
+    "sha256": "7ca94367f59faf7c682dae1333ca980f884ffc24c0697e3827962fc36e57cf39",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/NLDM/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c.lib"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/SPICE/tsdn28hpcpuhdb512x32m4mwa_170a.hcell",
+    "size": 897,
+    "sha256": "96fbdff0183b7211e7ac9373a8106ff6badb7a03fc56d51ac81cbad727a9b502",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/SPICE/tsdn28hpcpuhdb512x32m4mwa_170a.hcell"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/SPICE/tsdn28hpcpuhdb512x32m4mwa_170a.spi",
+    "size": 324479,
+    "sha256": "13504beb5e954c9ff5994969cba34a6aeece224d466eb6c64877ccd6057948b0",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/SPICE/tsdn28hpcpuhdb512x32m4mwa_170a.spi"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c.v",
+    "size": 165254,
+    "sha256": "38c5da71e9c3764b5a3b526c3f44d280969d9f427a5073bd41580d8d310db99b",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c_pwr.v",
+    "size": 175526,
+    "sha256": "3bc303ea7e761d6664418075130d8ceaa61c12a1f4c49a88847268f5c6e5187f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c.v",
+    "size": 165254,
+    "sha256": "a0f163676ebb8ed160fb429340c9903305666dc0f1f5d4a7a4204db6f0463221",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c_pwr.v",
+    "size": 175526,
+    "sha256": "0a132b7c36ae1b1c6cbb2706e7b3e56da9ac452a4a1ad636df7a783df94150f2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c.v",
+    "size": 165254,
+    "sha256": "c7a0d15cf4f2a41eb8514f2e6a76febbedb8ba986bd5fd007163146fe0b69f46",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c_pwr.v",
+    "size": 175526,
+    "sha256": "0d28957dd4329f8d19ba25ceeb23ceb3b11b3ddd21d352fda2639f6a525f009a",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg0p99vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c.v",
+    "size": 165254,
+    "sha256": "5449f54e97184eccb65ff92b85169aca5abca2bd303e88d1476841874b191544",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c_pwr.v",
+    "size": 175526,
+    "sha256": "d81fe38b50e249017bc00edf1a7d60413e4f4c1b351e6222994af553a4bf4297",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c.v",
+    "size": 165254,
+    "sha256": "fe19b250a265c9c74ab31bfc508c93c8e3a878758a3ab39f65b0d9de0225ce38",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c_pwr.v",
+    "size": 175526,
+    "sha256": "289920589a53fbc94d9838e3f56cbf40985f665a3965d91a9c25401f69a15ac2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c.v",
+    "size": 165254,
+    "sha256": "0a92dcf5c6af019cd713f5c4c281165fa3a7fafc9e28987ae198069915f5d408",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c_pwr.v",
+    "size": 175526,
+    "sha256": "09a309a6c76a43c69073b7277a62c0b83bd877d9d9e31652e81bccc95ddb568c",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ffg1p05vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c.v",
+    "size": 165254,
+    "sha256": "9923f5f7ef8d0f1e6eb1f3869f62cd839c576b6d881ccd84cb1a2b5e8152c45f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c_pwr.v",
+    "size": 175526,
+    "sha256": "687a6392e787c4dac78d4ec3595f154292332ff5a756f1850691d4042ce38bdc",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c.v",
+    "size": 165254,
+    "sha256": "f503a29673ae924a9a9bd9120b8d334bdda584f34f6aad93189c2d3b27fed9b2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c_pwr.v",
+    "size": 175526,
+    "sha256": "109f873dff8b3f294c82569418608dbffb7ab2793a1cff26be10d752116272d3",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c.v",
+    "size": 165254,
+    "sha256": "f61ecb79055144e62daea77a1d4754259d6278f76737cdb860ef479a933297cf",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c_pwr.v",
+    "size": 175526,
+    "sha256": "32e6f8d4ae9e2395ecefd29e25b3d452d8f89cdd736c0b158ac5565f2c3f6a3f",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p81vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c.v",
+    "size": 165254,
+    "sha256": "6a3ed6f3ae6cb32dfeaaa4480de2adb25cc7df310d6d3529c7d26624e47af286",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c_pwr.v",
+    "size": 175526,
+    "sha256": "0d20ec24b71ee3cbaa94a3b2146a234a6cfda993e80d4916ab4db30e8e95df37",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v0c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c.v",
+    "size": 165254,
+    "sha256": "5ee7c67fffdfe2cdc90b3a18ec68b3b09e1592b72c43d6eef72e6a8717a3bb23",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c_pwr.v",
+    "size": 175526,
+    "sha256": "246e9d3befb3d2a1adaa4ad2f166feac876af03e4227e10a636bc49a91e4986d",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9v125c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c.v",
+    "size": 165254,
+    "sha256": "743e064e42bca82fbe4a5aab53ff108182fad272851392fb383a18020220b1f9",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c_pwr.v",
+    "size": 175526,
+    "sha256": "dcdd06ffcfd5310d1277fb29a7e11fd2e1dc8b6a99c32e621666d2f8cf15a46e",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_ssg0p9vm40c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c.v",
+    "size": 165254,
+    "sha256": "83391db1d2f312d8b2103c9e3f9d90fb7b7507962ca3b2570bf544416bfc599a",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c_pwr.v",
+    "size": 175526,
+    "sha256": "861e35cb710a86dd2ea5c2bb1018ee4be344726f92b20191ef864f212254fed5",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v25c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c.v",
+    "size": 165254,
+    "sha256": "c91af361de7716df75a15a037a93a234f0c7db7d92062e7d82b7c5f5ef92a3dd",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c_pwr.v",
+    "size": 175526,
+    "sha256": "408e2c64379ab27b8e37efd72bb44a5f64cfe8a8fdfcae48b83dde24e77c2029",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt0p9v85c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.v",
+    "size": 165254,
+    "sha256": "336d4c9375cdfd6ad45ede1c27ee77851c374448bc5fa346e9c6fc100196cba2",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c_pwr.v",
+    "size": 175526,
+    "sha256": "84df6116204261e29e2e3f7d0b876796a2e1ec01e248290b1885e3df341ddf4b",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v25c_pwr.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c.v",
+    "size": 165254,
+    "sha256": "bb4d5256915e77d01af0d5f3cfe2fa2b131056b86bfaeb799e0ac508239aa62e",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c.v"
+  },
+  {
+    "path": "ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c_pwr.v",
+    "size": 175526,
+    "sha256": "cc6ab892e1a0c64c4bbe1c73edb4c9b96bcca1995d07010e816e1a80fce13457",
+    "local_source": "DAC论文交接包_20261110/ours/rtl_v6/IP/tsdn28hpcpuhdb512x32m4mwa_170a/VERILOG/tsdn28hpcpuhdb512x32m4mwa_170a_tt1v85c_pwr.v"
+  }
+]

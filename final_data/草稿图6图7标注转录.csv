@@ -1,0 +1,23 @@
+﻿figure,metric,value,unit,note
+Fig6a,Pose network parameter reduction,93.01,%,图内标注；正文取约93%
+Fig6a,Total parameter budget reduction,85.28,%,图内标注
+Fig6a,Skip30 THuman PSNR drop,1.0252,dB,图内标注
+Fig6a,Skip30 AvatarReX PSNR drop,0.3227,dB,图内标注
+Fig6a,Skip50 THuman PSNR drop,4.6727,dB,图内标注
+Fig6a,Skip50 AvatarReX PSNR drop,0.8710,dB,图内标注
+Fig6a,Skip70 THuman PSNR drop,7.6901,dB,图内标注
+Fig6a,Skip70 AvatarReX PSNR drop,1.9800,dB,图内标注
+Fig6b,K8,33.67,MFLOP/frame,图内标注
+Fig6b,K4,64.67,MFLOP/frame,图内标注
+Fig6b,K2,121.77,MFLOP/frame,图内标注
+Fig6b,Baseline,233.80,MFLOP/frame,图内标注；正文结论233.81，按正文主口径
+Fig6c,Area reduction,19,%,图内标注舍入值；正文5.3.1采用18.43%
+Fig6c,On-chip SRAM,768,KiB,图注；与Table1边界待核对
+Fig7a,Frame energy reduction,55.16,%,模型估算；保留原图归一化定义
+Fig7b,Area reduction,84,%,按正文外推假设
+Fig7b,C3 figure-caption factor,18.73,%,图注原文；正文18.43%，保留差异供校对
+Fig7c,AvatarReX-lbn1 PSNR drop,1.15,dB,图内舍入值
+Fig7c,THuman Subject02 PSNR drop,2.80,dB,图内舍入值
+Fig7c,AvatarReX-ZZR-0710 PSNR drop,2.43,dB,图内舍入值
+Fig7c,AvatarReX-ZZR-0714 PSNR drop,2.13,dB,图内舍入值
+Fig7c,AvatarReX-ZZR-0716 PSNR drop,1.95,dB,图内舍入值

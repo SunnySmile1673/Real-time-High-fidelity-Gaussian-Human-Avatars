@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "subjects": 2,
+  "K_values": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "configurations": 12,
+  "quality_frames": 1656,
+  "continuous_stability_frames": 12012,
+  "original_network_parameters": 91017000,
+  "innovation1_enabled": false,
+  "source_unchanged_during_sweep": true,
+  "baseline_sources_unchanged": true,
+  "per_K_banks_fitted_on_0_1399": true,
+  "formula_errors": 0,
+  "prior_K4_quality_comparison": [
+    {
+      "subject": "black_skirt",
+      "previous_psnr": 28.216699616838387,
+      "current_psnr": 28.216699616838387,
+      "delta_db": 0.0
+    },
+    {
+      "subject": "white_jacket",
+      "previous_psnr": 32.52472716778389,
+      "current_psnr": 32.525465604475094,
+      "delta_db": 0.0007384366912077667
+    }
+  ],
+  "server_temporary_cleanup": "complete",
+  "archive_verified": true,
+  "workbook_visual_QA": "6 sheets reviewed"
+}

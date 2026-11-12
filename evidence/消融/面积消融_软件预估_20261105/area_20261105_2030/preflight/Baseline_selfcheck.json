@@ -1,0 +1,32 @@
+{
+  "1": {
+    "frames": 1,
+    "finite": true,
+    "sha256": "8d196db5dc3cc3e218e9f70e3d58b9ea9eaaeee87759dd4cf66603b0eef79827"
+  },
+  "2": {
+    "frames": 2,
+    "finite": true,
+    "sha256": "a8f536ce6ff67a8cdb8e923db50a6ced7f1ee381d8a0ee3db1a698df823011f9"
+  },
+  "3": {
+    "frames": 3,
+    "finite": true,
+    "sha256": "8739347db54e44825aa34225e5fb7ebafef0d1e074c87ea330e53929ef6f94a1"
+  },
+  "5": {
+    "frames": 5,
+    "finite": true,
+    "sha256": "6f9c0b502b80bfedad765101a3516f73672b355a191e79d52a7b6434bf983277"
+  },
+  "7": {
+    "frames": 7,
+    "finite": true,
+    "sha256": "8f136d090ae61b9cdc85cb4700f71e24048529f755440983333f83fed07f040f"
+  },
+  "20": {
+    "frames": 20,
+    "finite": true,
+    "sha256": "c90d4800141f63bab0d3e55b031a9c2937e8e25e3969e7376a23e49ceb6a1c6d"
+  }
+}

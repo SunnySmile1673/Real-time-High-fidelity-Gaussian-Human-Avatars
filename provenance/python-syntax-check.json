@@ -1,0 +1,10 @@
+{
+  "files": 307,
+  "errors": [
+    {
+      "path": "ours/rtl_v6/scripts/develop_v6.py",
+      "error": "invalid syntax (<unknown>, line 18)"
+    }
+  ],
+  "imports_executed": false
+}

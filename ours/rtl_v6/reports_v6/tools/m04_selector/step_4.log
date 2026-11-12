@@ -1,0 +1,69 @@
+Reading E:/modeltech64_10.7/tcl/vsim/pref.tcl
+
+# 10.7
+
+# vsim -c work.tb_geometry_select -do "run -all; quit -f" 
+# Start time: 14:04:22 on Nov 09,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2685) [TFMPC] - Too few port connections for 'dut'.  Expected 46, found 6.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'add_y'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'mul_y'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'add_b'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'add_a'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'mul_b'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'mul_a'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'add_valid'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'mul_valid'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_done'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_take'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_data_valid'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_bits'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_object'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_addr'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_ready'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'write_valid'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'block_done'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'grant'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'block_ready'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'data_last'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'data_offset'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'data'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'data_valid'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'req_object'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'req_bytes'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'req_addr'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'req_ready'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'req_valid'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'error_ref'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'error_index'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'error_object'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'error_status'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'error'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'done'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'busy'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'count'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'kernel_base'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'screen_base'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'camera_base'.
+# ** Warning: M04/verification/tb_geometry_select.v(6): (vopt-2718) [TFMPC] - Missing connection for port 'world_base'.
+# //  ModelSim SE-64 10.7 Dec  7 2017
+# //
+# //  Copyright 1991-2017 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.tb_geometry_select(fast)
+# Loading work.m04_geometry_engine(fast)
+# run -all
+# PASS GEOMETRY SELECT checks=172908
+# ** Note: $finish    : M04/verification/tb_geometry_select.v(35)
+#    Time: 172941 ns  Iteration: 0  Instance: /tb_geometry_select
+# End time: 14:04:25 on Nov 09,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 41

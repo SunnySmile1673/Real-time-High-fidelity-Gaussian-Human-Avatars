@@ -1,0 +1,13 @@
+﻿Metric,Baseline,CloseupAvatar,ASPLOS24 GSCore,MICRO25 GCC,Ours
+Model,3DGS Avatar,3DGS Avatar,3DGS,3DGS,3DGS Avatar
+PSNR,32.7456 dB,27.66 dB,34.4 dB,34.9 dB,—
+Platform,RTX 3090,RTX 4090,ASIC design,ASIC design,ASIC
+Process,Samsung 8N / TSMC 4N,Samsung 8N / TSMC 5N,28 nm,28 nm,28 nm
+Die Area,628.4 mm²,608.5 mm²,3.95 mm² (Synth.),2.71 mm² (Synth.),7.18 mm²
+Data Type,FP32,FP32,FP16,Exp,FP16
+On-chip SRAM,—,—,272 KB,190 KB,"1,099 KiB"
+Frequency,"1,700 MHz","2,520 MHz","1,000 MHz","1,000 MHz",500 MHz
+Supply Voltage,—,—,—,—,0.9 V
+Power,350 W (rated),450 W (rated),0.87 W (est.),0.79 W (est.),1.01 W
+Area-normalized Throughput,0.264 FPS/mm²,0.668 FPS/mm²,48.10 FPS/mm²,246 FPS/mm²,10.50–10.62 FPS/mm²
+Energy per Frame,"2,108.43 mJ/frame","1,105.65 mJ/frame",4.58 mJ/frame,1.18 mJ/frame,13.3 mJ/frame

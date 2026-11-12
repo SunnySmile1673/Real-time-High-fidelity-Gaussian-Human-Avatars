@@ -1,0 +1,27 @@
+{
+  "Baseline": {
+    "counts_identical": true,
+    "output_hashes_identical": true,
+    "frames": 1001
+  },
+  "C1": {
+    "counts_identical": true,
+    "output_hashes_identical": true,
+    "frames": 1001
+  },
+  "C2": {
+    "counts_identical": true,
+    "output_hashes_identical": true,
+    "frames": 1001
+  },
+  "C1+C2": {
+    "counts_identical": true,
+    "output_hashes_identical": true,
+    "frames": 1001
+  },
+  "C1+C2+C3": {
+    "shared_algorithm_trace": true,
+    "source": "C1+C2",
+    "algorithm_equal_by_construction": true
+  }
+}

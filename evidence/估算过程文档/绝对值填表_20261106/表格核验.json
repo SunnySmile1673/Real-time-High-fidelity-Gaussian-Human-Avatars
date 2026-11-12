@@ -1,0 +1,119 @@
+{
+  "formulaCrosscheck": "PASS",
+  "fpsInputRecalculation": "PASS",
+  "powerAt30fps": 0.16963175706716893,
+  "main": [
+    [
+      null,
+      "Baseline",
+      null,
+      null,
+      null,
+      "Ours (EST)"
+    ],
+    [
+      "model",
+      null,
+      null,
+      null,
+      null,
+      "3DGS Avatar"
+    ],
+    [
+      "PSNR (dB)",
+      null,
+      null,
+      null,
+      null,
+      "—"
+    ],
+    [
+      "Platform",
+      "RTX 3090",
+      null,
+      null,
+      null,
+      "ASIC (analytic)"
+    ],
+    [
+      "Process (nm)",
+      null,
+      null,
+      null,
+      null,
+      28
+    ],
+    [
+      "Area (core; mm²)",
+      null,
+      null,
+      null,
+      null,
+      2.6566922215384614
+    ],
+    [
+      "Datatype",
+      null,
+      null,
+      null,
+      null,
+      "Mixed*"
+    ],
+    [
+      "On-chip SRAM (KiB)",
+      null,
+      null,
+      null,
+      null,
+      524.0849609375
+    ],
+    [
+      "Frequency (MHz)",
+      null,
+      null,
+      null,
+      null,
+      500
+    ],
+    [
+      "Supply Voltage (V)",
+      null,
+      null,
+      null,
+      null,
+      0.9
+    ],
+    [
+      "Power (W)",
+      null,
+      null,
+      null,
+      null,
+      0.25040539213701585
+    ],
+    [
+      "Energy Efficiency (frame/J)",
+      null,
+      null,
+      null,
+      null,
+      239.6114536030815
+    ],
+    [
+      "Area-normalized Throughput\n(frame/s/mm²)",
+      null,
+      null,
+      null,
+      null,
+      22.584475353812213
+    ],
+    [
+      "Energy per Frame (mJ)",
+      null,
+      null,
+      null,
+      null,
+      4.1734232022835975
+    ]
+  ]
+}

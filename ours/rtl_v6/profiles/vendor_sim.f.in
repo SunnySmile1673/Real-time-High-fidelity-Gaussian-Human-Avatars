@@ -1,0 +1,2 @@
+# Select exactly one compatible corner per macro from IP/; no project model or stub.
+-f profiles/rtl_design.f

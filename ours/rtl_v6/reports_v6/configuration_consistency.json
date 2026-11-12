@@ -1,0 +1,262 @@
+[
+  {
+    "case": "G0/backpressure",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "9a44c16ce38fdba7a9384908b14b726dca2f0024a8f512640853ab37cc92f203",
+    "v6_executed_case_sha256": "cf773c5197f94c800fa75bfb70dee654724e4da61ef03936fdfa5dffacd1531c"
+  },
+  {
+    "case": "G0/development",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "9a44c16ce38fdba7a9384908b14b726dca2f0024a8f512640853ab37cc92f203",
+    "v6_executed_case_sha256": "cf773c5197f94c800fa75bfb70dee654724e4da61ef03936fdfa5dffacd1531c"
+  },
+  {
+    "case": "G0/holdout",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "8dc43837b182af2307a9ceef5566f5b7fadb117012e92158829c24c4ed793090",
+    "v6_executed_case_sha256": "f3eab20f094f63c0fd56e79070aee0e68dc11d3b10416ec318c000eccc51db1c"
+  },
+  {
+    "case": "G1/development",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "9fcb1f9a42b7a6a32badd5e1d8c4faa1825f79075ad76276d4aa8966de75a10e",
+    "v6_executed_case_sha256": "642bd9e92a768098bb9f9c93bbae572341b6fadee2fdd102f399498866be6b7d"
+  },
+  {
+    "case": "G1/holdout",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "a2fcde8519bee7fa65201efc07d0fcc1af502c7b42995b9304bc2df550e4c6e1",
+    "v6_executed_case_sha256": "f9503fcf1dd8304f2789ae43b469bcb58ba9a6f7bc72a1ab8fa031f6f22c7f9f"
+  },
+  {
+    "case": "G2/development",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "302b8a7fb32981187a8d101bd7423756914c0c59b5fb9a89ac1f28a15afcb6b0",
+    "v6_executed_case_sha256": "5249bab9ade2e49478f5f7fcb0c6984656822737760d21a0050a63552fa6d588"
+  },
+  {
+    "case": "G2/holdout",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "bc6a48956ace147727d4433a0d9275d39e732046429dbcf9efed29036cfdc2ae",
+    "v6_executed_case_sha256": "d253c6e175a31851e989f50d4cd64e57cc671acbc40ab8a3d1dc71946059f388"
+  },
+  {
+    "case": "G3/development",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "888f8d572f16943a6c2baa3fb1c013442c128fd81eb7ce12fc13d6c1df70fca0",
+    "v6_executed_case_sha256": "6eb479fa5e499cfff38e6ad3b33b5cbe17044ca5aa6c763f94936e2f0f416134"
+  },
+  {
+    "case": "G3/holdout",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "b1df46c54aa68a48c22bc603a6fd4853fc4a4cb80f63453ceb850c49096f2695",
+    "v6_executed_case_sha256": "04a7e5cbc5d74600b77f3203847ebd65b7d41fe57f2e2829f9bbcd9f5f7c8ec2"
+  },
+  {
+    "case": "H0/development",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "870756c7e5285ed2b6eaab7a6d9c2d2e74e4b8ac338ef3eb7bd8cdfa598bf26d",
+    "v6_executed_case_sha256": "99440deb87a88697ff7f8938e6de78bc2d40a55cdd61c7920146f8dff445a673"
+  },
+  {
+    "case": "H0/holdout",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "5191814ed4c3ab4bbfecba6e2f1b20df5f581231eb26cb4fa23560636998422d",
+    "v6_executed_case_sha256": "f2e7cbe31b2ed668d495e453b196139a724adadf42b814e6df67b89b011698b1"
+  },
+  {
+    "case": "H1/development",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "0b0bb26061290fae440688021e577696d543d4bbf6f21872671b97e6ab1eaa1c",
+    "v6_executed_case_sha256": "ef5674a0082435c47f20361697f77437cbbd1ac2109ea0f8f2299f91616c81b1"
+  },
+  {
+    "case": "H1/holdout",
+    "same_configuration_and_input": true,
+    "checked_run_fields": [
+      "v5_config",
+      "v7_config",
+      "v6_gate",
+      "profile",
+      "backpressure_seed",
+      "ddr_latency"
+    ],
+    "checked_case_fields": [
+      "vectors_sha256",
+      "reference_sha256",
+      "ordinary_policy_sha256",
+      "samples"
+    ],
+    "v5_executed_case_sha256": "c33f001cff1aea225276a2a26918c714e0dd99f7cc900c6187ea9726d75847dc",
+    "v6_executed_case_sha256": "ab99f989294a254b9aeafd3557982797e73fa88d65a713d0d62e40f9f7e244b6"
+  }
+]

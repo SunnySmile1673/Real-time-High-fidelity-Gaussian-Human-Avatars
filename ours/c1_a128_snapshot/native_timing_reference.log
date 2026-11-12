@@ -1,0 +1,12 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+Loading checkpoint from ITER 120000
+{"mode": "native", "subject": "black_skirt_a128", "rep": 0, "seconds": 3.7867843378335238, "counts": {"mlp": 1001, "fk": 1001}}
+{"mode": "native", "subject": "black_skirt_a128", "rep": 1, "seconds": 2.8381941858679056, "counts": {"mlp": 1001, "fk": 1001}}
+{"mode": "native", "subject": "black_skirt_a128", "rep": 2, "seconds": 2.8131746873259544, "counts": {"mlp": 1001, "fk": 1001}}
+{"mode": "native", "subject": "black_skirt_a128", "rep": 3, "seconds": 2.7982626110315323, "counts": {"mlp": 1001, "fk": 1001}}
+{"mode": "native", "subject": "black_skirt_a128", "rep": 4, "seconds": 2.7991107907146215, "counts": {"mlp": 1001, "fk": 1001}}
+{"mode": "native", "subject": "black_skirt_a128", "rep": 5, "seconds": 2.7912060376256704, "counts": {"mlp": 1001, "fk": 1001}}
+{"mode": "native", "subject": "black_skirt_a128", "rep": 6, "seconds": 2.77273634262383, "counts": {"mlp": 1001, "fk": 1001}}
+BENCHMARK_COMPLETE /tmp/black_a128_20261103/native_timing_reference.json FPS=357.72196506996113

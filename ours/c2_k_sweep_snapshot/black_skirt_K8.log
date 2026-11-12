@@ -1,0 +1,12 @@
+FIT_BANK black_skirt_K8 frames0..1399 original MLP
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY black_skirt_K8 validation 0 28.120701143501062
+QUALITY black_skirt_K8 validation 25 25.72095705075716
+QUALITY black_skirt_K8 test 0 28.73319863145964
+QUALITY black_skirt_K8 test 25 26.540185572628708
+QUALITY black_skirt_K8 test 50 26.029699811576307
+QUALITY black_skirt_K8 test 75 27.586200654781507
+QUALITY black_skirt_K8 test 100 27.371106320362987
+COMPLETE black_skirt_K8 27.368564291818398

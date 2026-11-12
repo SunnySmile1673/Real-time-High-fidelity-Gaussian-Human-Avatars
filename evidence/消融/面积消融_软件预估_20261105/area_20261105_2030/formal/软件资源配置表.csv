@@ -1,0 +1,6 @@
+﻿configuration,covered_stage_pareto_candidates,whole_pipeline_60fps,C3_resource_savings,onchip_bank_count,area_minimum
+Baseline,"lanes=128,logical_B_per_cycle=256",unverified,N/A: no format-specific sharing proof,N/A,N/A
+C1,"lanes=128,logical_B_per_cycle=64",unverified,N/A: no format-specific sharing proof,N/A,N/A
+C2,"lanes=128,logical_B_per_cycle=64",unverified,N/A: no format-specific sharing proof,N/A,N/A
+C1+C2,"lanes=128,logical_B_per_cycle=64; lanes=256,logical_B_per_cycle=16",unverified,N/A: no format-specific sharing proof,N/A,N/A
+C1+C2+C3,"lanes=128,logical_B_per_cycle=64; lanes=256,logical_B_per_cycle=16",unverified,N/A: no format-specific sharing proof,N/A,N/A

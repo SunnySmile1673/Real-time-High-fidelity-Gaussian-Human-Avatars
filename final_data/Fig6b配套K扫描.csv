@@ -1,0 +1,9 @@
+﻿person,K,MFLOP_per_frame,PSNR_dB,scope,source
+black_skirt,1,233.806668,28.913294371697166,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+black_skirt,2,121.77336921782178,28.707207170925372,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+black_skirt,4,64.66953332673268,28.216699616838387,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+black_skirt,8,33.66784781188118,27.3685642918184,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+white_jacket,1,233.806668,34.14390971502245,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+white_jacket,2,121.77336921782178,33.38225866327291,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+white_jacket,4,64.66953332673268,32.525465604475094,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json
+white_jacket,8,33.66784781188118,31.004529100598415,仅C2，原始300MLP；不是联合Ours,evidence/创新点2/仅创新点2_K扫描_汇总.json

@@ -1,0 +1,27 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Gate_q70 validation 0 26.33374581817208
+QUALITY Gate_q70 validation 25 26.02665349517874
+QUALITY Gate_q70 test 0 26.830947942859936
+QUALITY Gate_q70 test 25 26.318085010752426
+QUALITY Gate_q70 test 50 27.697998467916936
+QUALITY Gate_q70 test 75 27.916760804582125
+QUALITY Gate_q70 test 100 27.143878751623546
+TIMING Gate_q70 frontend 0 2.05867269821465
+TIMING Gate_q70 frontend 1 2.077833041548729
+TIMING Gate_q70 frontend 2 2.1743189617991447
+TIMING Gate_q70 frontend 3 2.102714268490672
+TIMING Gate_q70 frontend 4 2.0356523245573044
+TIMING Gate_q70 frontend 5 2.119762571528554
+TIMING Gate_q70 frontend 6 2.063288636505604
+TIMING Gate_q70 rgb 0 2.819218136370182
+TIMING Gate_q70 rgb 1 2.7738566771149635
+TIMING Gate_q70 rgb 2 2.771525679156184
+TIMING Gate_q70 rgb 3 2.7511574272066355
+TIMING Gate_q70 rgb 4 2.753233989700675
+TIMING Gate_q70 rgb 5 2.8123598638921976
+TIMING Gate_q70 rgb 6 2.780039381235838
+COMPLETE_CONFIG Gate_q70 361.1729119193164

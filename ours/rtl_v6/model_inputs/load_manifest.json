@@ -1,0 +1,91 @@
+{
+  "byte_order": "little endian",
+  "threshold_metadata_offset": 32,
+  "required_pairing": "Use these static inputs with DC_RTL; do not load the old 47.5% threshold or old residual bank.",
+  "assets": [
+    {
+      "file": "skeleton.bin",
+      "address": "0x100000",
+      "bytes": 2200,
+      "object": 17,
+      "sha256": "58fe358ced94a7314ee374148cbf2baabc96d46cb7bce7d8978ac79d3bdbae11"
+    },
+    {
+      "file": "network_meta.bin",
+      "address": "0x1000000",
+      "bytes": 4096,
+      "object": 1025,
+      "sha256": "6e1c442edd054dc63a3848bd89b80c0e10a92035145a6d86dbdd86a03ca1dcaf"
+    },
+    {
+      "file": "network_model.bin",
+      "address": "0x1001000",
+      "bytes": 4404256,
+      "object": 1026,
+      "sha256": "b38ebbde26cecaf958c5b49e13d5e196ff771a8caffcd3a922653493c1890c3f"
+    },
+    {
+      "file": "basis.bin",
+      "address": "0x2000000",
+      "bytes": 8600000,
+      "object": 1281,
+      "sha256": "5da9e016abe7fff0285a3ca99fe55b9e0df0c3d2e4cb2cc7ff57d1d8bb3e175a"
+    },
+    {
+      "file": "prototypes.bin",
+      "address": "0x4000000",
+      "bytes": 4608,
+      "object": 11,
+      "sha256": "838c17e6f4ea91d5f6d6876c0e21943e1edb65f029e7a7c8e350dc97db31376e"
+    },
+    {
+      "file": "staticxyz.bin",
+      "address": "0x4100000",
+      "bytes": 280000,
+      "object": 12,
+      "sha256": "c2841d5af9442cd413425d251384a6703bf8cf02c93e3abf3e340b14f1e9b1ac"
+    },
+    {
+      "file": "centers.bin",
+      "address": "0x4200000",
+      "bytes": 3024,
+      "object": 12,
+      "sha256": "040d3a17d846266c45605bc46a505aacfcc3edb0780f3f2d19dd9fdf8e50658f"
+    },
+    {
+      "file": "masks.bin",
+      "address": "0x4210000",
+      "bytes": 48,
+      "object": 12,
+      "sha256": "a0cb61a13eaae010e765a64bbeb81ae198e488e8919480d62f14a7aff1f679d6"
+    },
+    {
+      "file": "parts.bin",
+      "address": "0x4220000",
+      "bytes": 20000,
+      "object": 12,
+      "sha256": "d814bc80ea8150b2304992ee7cf864c192ad5b81806a350bb934520c8a146842"
+    },
+    {
+      "file": "bank.bin",
+      "address": "0x4300000",
+      "bytes": 2880000,
+      "object": 12,
+      "sha256": "ef92273eac062a1e4308b8cd4ce887b4ed439337aac40dd00eb5bccdc90a39ff"
+    },
+    {
+      "file": "pred_static.bin",
+      "address": "0x4600000",
+      "bytes": 640000,
+      "object": 12,
+      "sha256": "a7eaa874124acb7f2071583e7958b2b956433b1c2b039e87dc8e60f79ed3b9d3"
+    },
+    {
+      "file": "pred_scales.bin",
+      "address": "0x46a0000",
+      "bytes": 280,
+      "object": 12,
+      "sha256": "d4381739317eb240ddf7f4c6da5523eb72f844ca4202753c0a93ec86577008ad"
+    }
+  ]
+}

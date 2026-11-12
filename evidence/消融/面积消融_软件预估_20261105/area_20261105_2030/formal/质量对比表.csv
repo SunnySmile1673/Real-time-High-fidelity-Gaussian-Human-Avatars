@@ -1,0 +1,6 @@
+﻿configuration,frames,interval,scope,GT_PSNR,GT_LPIPS,common_baseline_mean_rgb_mse,common_baseline_psnr_db,max_rgb_abs,pass_status
+Baseline,101,1800..1900,development retest; same P12 renderer,N/A: GT absent,N/A: GT absent,0.0,identical,0.0,no predefined threshold; differences only
+C1,101,1800..1900,development retest; same P12 renderer,N/A: GT absent,N/A: GT absent,0.00011843580276739481,39.26516991921534,0.9038146138191223,no predefined threshold; differences only
+C2,101,1800..1900,development retest; same P12 renderer,N/A: GT absent,N/A: GT absent,0.00046319061790858746,33.34240245981387,0.8925262093544006,no predefined threshold; differences only
+C1+C2,101,1800..1900,development retest; same P12 renderer,N/A: GT absent,N/A: GT absent,0.0005185573928051874,32.852031698454326,0.895659863948822,no predefined threshold; differences only
+C1+C2+C3,101,1800..1900,development retest; same P12 renderer,N/A: GT absent,N/A: GT absent,0.0005185573928051874,32.852031698454326,0.895659863948822,no predefined threshold; differences only

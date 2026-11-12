@@ -1,0 +1,4 @@
+﻿resource,source,coefficient,area_usable
+FP32 / mixed arithmetic unit,no matching 28nm library or hierarchical DC available,N/A,False
+SRAM / registers,no macro width/ports/bank selection or compiler data,N/A,False
+C3 control / selectors,RTL structure read; not synthesized,N/A,False

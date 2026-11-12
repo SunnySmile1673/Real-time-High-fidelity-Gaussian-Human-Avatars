@@ -1,0 +1,306 @@
+{
+  "per_model": [
+    {
+      "subject": "black",
+      "mse": 4.048231890576049e-05,
+      "psnr_db": 43.927346182252904,
+      "max_abs": 0.5969020128250122,
+      "changed_pixels_mean": 31828.333333333332,
+      "visible_xyz_mean": 0.001170761534012854,
+      "visible_xyz_rmse": 0.0017594576347619295,
+      "visible_xyz_p95": 0.0035983966663479805,
+      "visible_xyz_max": 0.045245278626680374,
+      "frames": [
+        {
+          "frame": 900,
+          "mse": 3.1200221968647895e-05,
+          "psnr_db": 45.05842316256684,
+          "max_abs": 0.43424344062805176,
+          "changed_pixels": 28510
+        },
+        {
+          "frame": 936,
+          "mse": 4.8094715989745876e-05,
+          "psnr_db": 43.17902635529559,
+          "max_abs": 0.46577680110931396,
+          "changed_pixels": 35299
+        },
+        {
+          "frame": 1000,
+          "mse": 6.018672443677414e-05,
+          "psnr_db": 42.20499291793064,
+          "max_abs": 0.558157742023468,
+          "changed_pixels": 36167
+        },
+        {
+          "frame": 1100,
+          "mse": 1.9015348825141308e-05,
+          "psnr_db": 47.20895703308172,
+          "max_abs": 0.4470275938510895,
+          "changed_pixels": 28769
+        },
+        {
+          "frame": 1200,
+          "mse": 3.5382523259387304e-05,
+          "psnr_db": 44.51211199166452,
+          "max_abs": 0.46939975023269653,
+          "changed_pixels": 31307
+        },
+        {
+          "frame": 1300,
+          "mse": 4.557857354651604e-05,
+          "psnr_db": 43.41239270875056,
+          "max_abs": 0.5109015703201294,
+          "changed_pixels": 37974
+        },
+        {
+          "frame": 1400,
+          "mse": 3.668099745528802e-05,
+          "psnr_db": 44.355588632027334,
+          "max_abs": 0.42618298530578613,
+          "changed_pixels": 28083
+        },
+        {
+          "frame": 1500,
+          "mse": 3.89345132349805e-05,
+          "psnr_db": 44.096652505474765,
+          "max_abs": 0.43206194043159485,
+          "changed_pixels": 31789
+        },
+        {
+          "frame": 1600,
+          "mse": 4.132179859176747e-05,
+          "psnr_db": 43.83820783437996,
+          "max_abs": 0.4613521695137024,
+          "changed_pixels": 30466
+        },
+        {
+          "frame": 1700,
+          "mse": 3.1291025044346475e-05,
+          "psnr_db": 45.045802098224314,
+          "max_abs": 0.4242381155490875,
+          "changed_pixels": 30756
+        },
+        {
+          "frame": 1800,
+          "mse": 6.536501684266028e-05,
+          "psnr_db": 41.84654622579228,
+          "max_abs": 0.5969020128250122,
+          "changed_pixels": 32608
+        },
+        {
+          "frame": 1900,
+          "mse": 3.273636767387064e-05,
+          "psnr_db": 44.84969510223663,
+          "max_abs": 0.3707846999168396,
+          "changed_pixels": 30212
+        }
+      ],
+      "scope": "K1 same a128 and FP32 gsplat, only skinning differs; union of projected visible radii for visible XYZ; no GT or RTL"
+    },
+    {
+      "subject": "white",
+      "mse": 7.123425685313737e-05,
+      "psnr_db": 41.473111020882804,
+      "max_abs": 0.954535722732544,
+      "changed_pixels_mean": 24135.75,
+      "visible_xyz_mean": 0.002582538640126586,
+      "visible_xyz_rmse": 0.03649476170539856,
+      "visible_xyz_p95": 0.004093571007251732,
+      "visible_xyz_max": 2.2088027000427246,
+      "frames": [
+        {
+          "frame": 900,
+          "mse": 0.00011154328207659032,
+          "psnr_db": 39.52556580870263,
+          "max_abs": 0.954535722732544,
+          "changed_pixels": 29658
+        },
+        {
+          "frame": 936,
+          "mse": 0.0001248369886319534,
+          "psnr_db": 39.03656716106508,
+          "max_abs": 0.8210245966911316,
+          "changed_pixels": 28577
+        },
+        {
+          "frame": 1000,
+          "mse": 7.005850994217684e-05,
+          "psnr_db": 41.54539103826377,
+          "max_abs": 0.8336549997329712,
+          "changed_pixels": 28705
+        },
+        {
+          "frame": 1100,
+          "mse": 5.68141775895637e-05,
+          "psnr_db": 42.45543275546012,
+          "max_abs": 0.8556735515594482,
+          "changed_pixels": 16423
+        },
+        {
+          "frame": 1200,
+          "mse": 5.058140145045113e-05,
+          "psnr_db": 42.9600914190016,
+          "max_abs": 0.8786168694496155,
+          "changed_pixels": 37619
+        },
+        {
+          "frame": 1300,
+          "mse": 4.591024244252142e-05,
+          "psnr_db": 43.38090413808337,
+          "max_abs": 0.8386602401733398,
+          "changed_pixels": 20940
+        },
+        {
+          "frame": 1400,
+          "mse": 6.4818314550668e-05,
+          "psnr_db": 41.88302265973681,
+          "max_abs": 0.849301815032959,
+          "changed_pixels": 19269
+        },
+        {
+          "frame": 1500,
+          "mse": 3.045871246039619e-05,
+          "psnr_db": 45.162884589501914,
+          "max_abs": 0.7240246534347534,
+          "changed_pixels": 18281
+        },
+        {
+          "frame": 1600,
+          "mse": 8.873444555605164e-05,
+          "psnr_db": 40.51907759976626,
+          "max_abs": 0.8050709366798401,
+          "changed_pixels": 25730
+        },
+        {
+          "frame": 1700,
+          "mse": 4.22866925874827e-05,
+          "psnr_db": 43.73796281445134,
+          "max_abs": 0.6216216087341309,
+          "changed_pixels": 24023
+        },
+        {
+          "frame": 1800,
+          "mse": 8.675222762076439e-05,
+          "psnr_db": 40.61719364594903,
+          "max_abs": 0.9515045285224915,
+          "changed_pixels": 19906
+        },
+        {
+          "frame": 1900,
+          "mse": 8.201608732902877e-05,
+          "psnr_db": 40.86100953067847,
+          "max_abs": 0.8150051236152649,
+          "changed_pixels": 20498
+        }
+      ],
+      "scope": "K1 same a128 and FP32 gsplat, only skinning differs; union of projected visible radii for visible XYZ; no GT or RTL"
+    },
+    {
+      "subject": "zzr",
+      "mse": 0.00013370117791871165,
+      "psnr_db": 38.73864766549959,
+      "max_abs": 0.7367124557495117,
+      "changed_pixels_mean": 29760.583333333332,
+      "visible_xyz_mean": 0.0021392598282545805,
+      "visible_xyz_rmse": 0.034781575202941895,
+      "visible_xyz_p95": 0.0039943939773365855,
+      "visible_xyz_max": 1.990997076034546,
+      "frames": [
+        {
+          "frame": 900,
+          "mse": 6.317007708485706e-05,
+          "psnr_db": 41.9948859314667,
+          "max_abs": 0.639335036277771,
+          "changed_pixels": 33730
+        },
+        {
+          "frame": 936,
+          "mse": 0.00019144247329909466,
+          "psnr_db": 37.17961703585957,
+          "max_abs": 0.7367124557495117,
+          "changed_pixels": 34762
+        },
+        {
+          "frame": 1000,
+          "mse": 0.00010524646048930355,
+          "psnr_db": 39.77792500868182,
+          "max_abs": 0.6334787607192993,
+          "changed_pixels": 32300
+        },
+        {
+          "frame": 1100,
+          "mse": 0.00013818459036762186,
+          "psnr_db": 38.59540384541,
+          "max_abs": 0.6050355434417725,
+          "changed_pixels": 25179
+        },
+        {
+          "frame": 1200,
+          "mse": 9.250232123210263e-05,
+          "psnr_db": 40.3384736903778,
+          "max_abs": 0.6502684354782104,
+          "changed_pixels": 19030
+        },
+        {
+          "frame": 1300,
+          "mse": 0.00013605783374577468,
+          "psnr_db": 38.662764479700854,
+          "max_abs": 0.6804081797599792,
+          "changed_pixels": 32956
+        },
+        {
+          "frame": 1400,
+          "mse": 0.0002528744510761203,
+          "psnr_db": 35.970950469591344,
+          "max_abs": 0.7116396427154541,
+          "changed_pixels": 27181
+        },
+        {
+          "frame": 1500,
+          "mse": 0.00018095138297713695,
+          "psnr_db": 37.42438093312654,
+          "max_abs": 0.5952202081680298,
+          "changed_pixels": 31838
+        },
+        {
+          "frame": 1600,
+          "mse": 0.00012227283086421398,
+          "psnr_db": 39.126700328784516,
+          "max_abs": 0.5085364580154419,
+          "changed_pixels": 31003
+        },
+        {
+          "frame": 1700,
+          "mse": 0.00010593594757271502,
+          "psnr_db": 39.7495664439334,
+          "max_abs": 0.591162919998169,
+          "changed_pixels": 31209
+        },
+        {
+          "frame": 1800,
+          "mse": 0.00010630957406257111,
+          "psnr_db": 39.73427621880195,
+          "max_abs": 0.6620609760284424,
+          "changed_pixels": 27384
+        },
+        {
+          "frame": 1900,
+          "mse": 0.0001094661922530281,
+          "psnr_db": 39.607199884495294,
+          "max_abs": 0.5551415681838989,
+          "changed_pixels": 30555
+        }
+      ],
+      "scope": "K1 same a128 and FP32 gsplat, only skinning differs; union of projected visible radii for visible XYZ; no GT or RTL"
+    }
+  ],
+  "average": {
+    "mse": 8.180591789253651e-05,
+    "psnr_from_mean_mse": 40.87215278051058,
+    "mean_psnr_db": 41.379701622878436,
+    "max_abs_mean": 0.7627167304356893,
+    "changed_pixels_mean": 28574.888888888887
+  },
+  "scope": "paired FP32 software rendering, not GT"
+}

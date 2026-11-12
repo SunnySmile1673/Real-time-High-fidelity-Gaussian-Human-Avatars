@@ -1,0 +1,275 @@
+{
+  "gaussians": 20000,
+  "bones": 55,
+  "dense_weight_bytes_fp32": 4400000,
+  "teacher_layers": [
+    {
+      "name": "layers.0.weight",
+      "shape": [
+        300,
+        512,
+        63
+      ],
+      "per_anchor_weight_bytes": 129024,
+      "per_anchor_bias_bytes": 2048
+    },
+    {
+      "name": "layers.2.weight",
+      "shape": [
+        300,
+        256,
+        512
+      ],
+      "per_anchor_weight_bytes": 524288,
+      "per_anchor_bias_bytes": 1024
+    },
+    {
+      "name": "layers.4.weight",
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "per_anchor_weight_bytes": 262144,
+      "per_anchor_bias_bytes": 1024
+    },
+    {
+      "name": "layers.6.weight",
+      "shape": [
+        300,
+        256,
+        256
+      ],
+      "per_anchor_weight_bytes": 262144,
+      "per_anchor_bias_bytes": 1024
+    },
+    {
+      "name": "layers.8.weight",
+      "shape": [
+        300,
+        30,
+        256
+      ],
+      "per_anchor_weight_bytes": 30720,
+      "per_anchor_bias_bytes": 120
+    }
+  ],
+  "student_layers": [
+    {
+      "name": "w1",
+      "shape": [
+        300,
+        128,
+        128
+      ],
+      "weight_bytes": 65536,
+      "bias_bytes": 512
+    },
+    {
+      "name": "w2",
+      "shape": [
+        300,
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "trunks.0.0.weight",
+      "shape": [
+        192,
+        63
+      ],
+      "weight_bytes": 48384,
+      "bias_bytes": 768
+    },
+    {
+      "name": "trunks.0.2.weight",
+      "shape": [
+        128,
+        192
+      ],
+      "weight_bytes": 98304,
+      "bias_bytes": 512
+    },
+    {
+      "name": "trunks.1.0.weight",
+      "shape": [
+        192,
+        63
+      ],
+      "weight_bytes": 48384,
+      "bias_bytes": 768
+    },
+    {
+      "name": "trunks.1.2.weight",
+      "shape": [
+        128,
+        192
+      ],
+      "weight_bytes": 98304,
+      "bias_bytes": 512
+    },
+    {
+      "name": "trunks.2.0.weight",
+      "shape": [
+        192,
+        63
+      ],
+      "weight_bytes": 48384,
+      "bias_bytes": 768
+    },
+    {
+      "name": "trunks.2.2.weight",
+      "shape": [
+        128,
+        192
+      ],
+      "weight_bytes": 98304,
+      "bias_bytes": 512
+    },
+    {
+      "name": "trunks.3.0.weight",
+      "shape": [
+        192,
+        63
+      ],
+      "weight_bytes": 48384,
+      "bias_bytes": 768
+    },
+    {
+      "name": "trunks.3.2.weight",
+      "shape": [
+        128,
+        192
+      ],
+      "weight_bytes": 98304,
+      "bias_bytes": 512
+    },
+    {
+      "name": "trunks.4.0.weight",
+      "shape": [
+        192,
+        63
+      ],
+      "weight_bytes": 48384,
+      "bias_bytes": 768
+    },
+    {
+      "name": "trunks.4.2.weight",
+      "shape": [
+        128,
+        192
+      ],
+      "weight_bytes": 98304,
+      "bias_bytes": 512
+    },
+    {
+      "name": "trunks.5.0.weight",
+      "shape": [
+        192,
+        63
+      ],
+      "weight_bytes": 48384,
+      "bias_bytes": 768
+    },
+    {
+      "name": "trunks.5.2.weight",
+      "shape": [
+        128,
+        192
+      ],
+      "weight_bytes": 98304,
+      "bias_bytes": 512
+    },
+    {
+      "name": "heads.0.weight",
+      "shape": [
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "heads.1.weight",
+      "shape": [
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "heads.2.weight",
+      "shape": [
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "heads.3.weight",
+      "shape": [
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "heads.4.weight",
+      "shape": [
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "heads.5.weight",
+      "shape": [
+        30,
+        128
+      ],
+      "weight_bytes": 15360,
+      "bias_bytes": 120
+    },
+    {
+      "name": "summary.weight",
+      "shape": [
+        16,
+        128
+      ],
+      "weight_bytes": 8192,
+      "bias_bytes": 64
+    },
+    {
+      "name": "gate.0.weight",
+      "shape": [
+        8,
+        20
+      ],
+      "weight_bytes": 640,
+      "bias_bytes": 32
+    },
+    {
+      "name": "gate.2.weight",
+      "shape": [
+        1,
+        8
+      ],
+      "weight_bytes": 32,
+      "bias_bytes": 4
+    }
+  ],
+  "teacher_largest_layer_bytes": 525312,
+  "student_largest_layer_bytes": 98816,
+  "shared384_fp32_weights_u16_indices_bytes": 49216,
+  "sha256": {
+    "chkpnt120000.pth": "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+    "frozen_v11_a128.pt": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69"
+  }
+}

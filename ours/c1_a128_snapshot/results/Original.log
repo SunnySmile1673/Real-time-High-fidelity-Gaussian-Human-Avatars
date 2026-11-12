@@ -1,0 +1,28 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+Loading checkpoint from ITER 120000
+QUALITY Original validation 0 28.12070805722518
+QUALITY Original validation 25 28.591779616574282
+QUALITY Original test 0 28.73319665186873
+QUALITY Original test 25 28.339980247455046
+QUALITY Original test 50 29.16501347542686
+QUALITY Original test 75 30.170705124513834
+QUALITY Original test 100 28.67228971100638
+TIMING Original frontend 0 2.0294540282338858
+TIMING Original frontend 1 2.0089099872857332
+TIMING Original frontend 2 2.020170321688056
+TIMING Original frontend 3 2.0060944259166718
+TIMING Original frontend 4 2.0115599036216736
+TIMING Original frontend 5 2.020919444039464
+TIMING Original frontend 6 2.0325975231826305
+TIMING Original rgb 0 2.7236971091479063
+TIMING Original rgb 1 2.6804096456617117
+TIMING Original rgb 2 2.6713365484029055
+TIMING Original rgb 3 2.657183902338147
+TIMING Original rgb 4 2.6617466788738966
+TIMING Original rgb 5 2.658399047330022
+TIMING Original rgb 6 2.68033773265779
+COMPLETE_CONFIG Original 376.0688452980403

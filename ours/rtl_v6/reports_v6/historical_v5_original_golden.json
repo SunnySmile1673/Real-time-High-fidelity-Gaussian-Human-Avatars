@@ -1,0 +1,582 @@
+{
+  "scope": "HISTORICAL_V5_ONLY_NOT_V6_RESULT",
+  "source_report_sha256": "9ebfde187a5353ada8d87d9e20894eeba05c564e364ee55329acbe6ebb8cdf78",
+  "provenance_verified_against_frozen_v5": true,
+  "case_count": 13,
+  "passed": 6,
+  "failed": 7,
+  "cases": [
+    {
+      "group": "G0",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G0\\bp29_gate30_32\\20261107T144408Z_5b4de917",
+      "backpressure": 29,
+      "cancel": false,
+      "reference_sha256": "8924aa0e0b36319b909aa2629d3f404747a512bbad6c68b89057585d5a2d89a9",
+      "capture_sha256": "9ac3b85149e53ce24fa853b25e9bad3b6491526e9b8016c9218b9ccf85cfe547",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.019622425357709715,
+          "max_relative_error": 0.12106792574446461,
+          "max_absolute_error": 0.018231794238090515,
+          "worst_pixel": 2757625,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.02123252277371545,
+          "max_relative_error": 0.12914191885817278,
+          "max_absolute_error": 0.020495325326919556,
+          "worst_pixel": 2757625,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.02073196596090534,
+          "max_relative_error": 0.1297279412299986,
+          "max_absolute_error": 0.018853500485420227,
+          "worst_pixel": 2757625,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.001440737920617226,
+          "max_relative_error": 0.005686031990189156,
+          "max_absolute_error": 0.005651533603668213,
+          "worst_pixel": 1218545,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "G0",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G0\\normal_gate30_32\\20261107T114251Z_5fc21c18",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "8924aa0e0b36319b909aa2629d3f404747a512bbad6c68b89057585d5a2d89a9",
+      "capture_sha256": "9ac3b85149e53ce24fa853b25e9bad3b6491526e9b8016c9218b9ccf85cfe547",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.019622425357709715,
+          "max_relative_error": 0.12106792574446461,
+          "max_absolute_error": 0.018231794238090515,
+          "worst_pixel": 2757625,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.02123252277371545,
+          "max_relative_error": 0.12914191885817278,
+          "max_absolute_error": 0.020495325326919556,
+          "worst_pixel": 2757625,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.02073196596090534,
+          "max_relative_error": 0.1297279412299986,
+          "max_absolute_error": 0.018853500485420227,
+          "worst_pixel": 2757625,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.001440737920617226,
+          "max_relative_error": 0.005686031990189156,
+          "max_absolute_error": 0.005651533603668213,
+          "worst_pixel": 1218545,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "G0",
+      "ordinary_policy": "holdout_remaining.json",
+      "sample_count": 16,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G0\\normal_gate30_holdout_remaining\\20261107T114309Z_8ce20b54",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "8924aa0e0b36319b909aa2629d3f404747a512bbad6c68b89057585d5a2d89a9",
+      "capture_sha256": "2772af5bd3d52370acf2729567521f96ae930af198d4a8c26bc5d14cae54b948",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.0378003924961286,
+          "max_relative_error": 0.13905512298157424,
+          "max_absolute_error": 0.0271293967962265,
+          "worst_pixel": 1614642,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.037120016523368826,
+          "max_relative_error": 0.12293610308715534,
+          "max_absolute_error": 0.02191832661628723,
+          "worst_pixel": 1614642,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.036233619543923096,
+          "max_relative_error": 0.13874517661309677,
+          "max_absolute_error": 0.02171027660369873,
+          "worst_pixel": 1614642,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0018126911462659735,
+          "max_relative_error": 0.010985059741350462,
+          "max_absolute_error": 0.010976910591125488,
+          "worst_pixel": 2525259,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    },
+    {
+      "group": "G1",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G1\\normal_gate30_32\\20261107T114251Z_52389a65",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "2465a35a3db8d3c8cbf87edf131d22633eb375aacb6246f5220ef4e71177be05",
+      "capture_sha256": "5fee3da786653d69d363129de714ac1cacbe14806dd97c943f9bf18df7096f79",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.020253565970395616,
+          "max_relative_error": 0.11282063818090755,
+          "max_absolute_error": 0.04800981283187866,
+          "worst_pixel": 1236636,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.020112576575554167,
+          "max_relative_error": 0.07658352008186474,
+          "max_absolute_error": 0.049202144145965576,
+          "worst_pixel": 1106094,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.021173562260685272,
+          "max_relative_error": 0.09968816335520497,
+          "max_absolute_error": 0.04083251953125,
+          "worst_pixel": 1236636,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0011761197500166467,
+          "max_relative_error": 0.004238910342628859,
+          "max_absolute_error": 0.004238247871398926,
+          "worst_pixel": 929243,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "G1",
+      "ordinary_policy": "holdout_remaining.json",
+      "sample_count": 16,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G1\\normal_gate30_holdout_remaining\\20261107T131308Z_a3f75b91",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "2465a35a3db8d3c8cbf87edf131d22633eb375aacb6246f5220ef4e71177be05",
+      "capture_sha256": "d22146484d2f82350d5e22077927e5d0d9b9257daceecc5772e2bd4e97b02ca8",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.02720637315032522,
+          "max_relative_error": 0.08708411238097596,
+          "max_absolute_error": 0.015300780534744263,
+          "worst_pixel": 1944706,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.030910875727988625,
+          "max_relative_error": 0.08742249402105745,
+          "max_absolute_error": 0.013424724340438843,
+          "worst_pixel": 1944706,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.029656894283214948,
+          "max_relative_error": 0.10055786435430332,
+          "max_absolute_error": 0.014558285474777222,
+          "worst_pixel": 1944706,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0012870525772283408,
+          "max_relative_error": 0.005569709489958133,
+          "max_absolute_error": 0.005568087100982666,
+          "worst_pixel": 2805706,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    },
+    {
+      "group": "G2",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G2\\normal_gate30_32\\20261107T114251Z_7b22db1e",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "21600babb40abbe655c7f528099272d7da2c57c4d5371855544ce94a2ed63763",
+      "capture_sha256": "db47ed4994f1109d3a329fcd3d73f9b9b15eab296a9ade4ede1d2afcc5e786a1",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.021700168038525366,
+          "max_relative_error": 0.10234777146940947,
+          "max_absolute_error": 0.018587186932563782,
+          "worst_pixel": 1731743,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.024096719913705343,
+          "max_relative_error": 0.13268789051029378,
+          "max_absolute_error": 0.021721452474594116,
+          "worst_pixel": 1731743,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.023133168611545712,
+          "max_relative_error": 0.11736235292466311,
+          "max_absolute_error": 0.01719386875629425,
+          "worst_pixel": 1731743,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0009200757037629153,
+          "max_relative_error": 0.004852733358014755,
+          "max_absolute_error": 0.004847824573516846,
+          "worst_pixel": 1731743,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "G2",
+      "ordinary_policy": "holdout_remaining.json",
+      "sample_count": 16,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G2\\normal_gate30_holdout_remaining\\20261107T131647Z_2e7e5e02",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "21600babb40abbe655c7f528099272d7da2c57c4d5371855544ce94a2ed63763",
+      "capture_sha256": "b2a5b5cbb0b9ceba705574e9e8e3840f295f16c63181fe63afb0e5c2f123a78b",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.018271935695830015,
+          "max_relative_error": 0.07536781411685041,
+          "max_absolute_error": 0.013012722134590149,
+          "worst_pixel": 1904243,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.020179694000813368,
+          "max_relative_error": 0.08977487833676646,
+          "max_absolute_error": 0.013847202062606812,
+          "worst_pixel": 1904243,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.017356788671004496,
+          "max_relative_error": 0.07510636568411555,
+          "max_absolute_error": 0.01021626591682434,
+          "worst_pixel": 1904243,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0012937507746771909,
+          "max_relative_error": 0.007612119662167761,
+          "max_absolute_error": 0.007550656795501709,
+          "worst_pixel": 1935686,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "G3",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G3\\normal_gate30_32\\20261107T114251Z_0ff02d3a",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "6ea186d83d2ee3f3eb3f274e982acb5426a566111f70cc18694906ebb632f4af",
+      "capture_sha256": "0f023930e5ae742b8d4edb0667d8ff7603460efd1a78c9731b222d750da9470e",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.0247144648428741,
+          "max_relative_error": 0.09694685209635791,
+          "max_absolute_error": 0.023331820964813232,
+          "worst_pixel": 1230636,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.029315357797585574,
+          "max_relative_error": 0.08319835119587324,
+          "max_absolute_error": 0.03870946168899536,
+          "worst_pixel": 1230636,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.02940608023269201,
+          "max_relative_error": 0.08074238331451669,
+          "max_absolute_error": 0.032512545585632324,
+          "worst_pixel": 1230636,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0016244463037205573,
+          "max_relative_error": 0.007333657222264992,
+          "max_absolute_error": 0.007330119609832764,
+          "worst_pixel": 1199167,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    },
+    {
+      "group": "G3",
+      "ordinary_policy": "holdout_remaining.json",
+      "sample_count": 16,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\G3\\normal_gate30_holdout_remaining\\20261107T133901Z_be9876ab",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "6ea186d83d2ee3f3eb3f274e982acb5426a566111f70cc18694906ebb632f4af",
+      "capture_sha256": "872557a9daa6f417c71e2232960a922924d0e5c22a6622f8640f354adb56d7bb",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.027032250453576923,
+          "max_relative_error": 0.07287956976287867,
+          "max_absolute_error": 0.010442271828651428,
+          "worst_pixel": 2651146,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.0283474697732285,
+          "max_relative_error": 0.07650374336885497,
+          "max_absolute_error": 0.011336088180541992,
+          "worst_pixel": 2651146,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.028837030730555997,
+          "max_relative_error": 0.08151677036436687,
+          "max_absolute_error": 0.01179814338684082,
+          "worst_pixel": 2651146,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0012916023180998878,
+          "max_relative_error": 0.006468065151996751,
+          "max_absolute_error": 0.006379842758178711,
+          "worst_pixel": 1836847,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    },
+    {
+      "group": "H0",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\H0\\normal_gate30_32\\20261107T133935Z_e2ef83a8",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "110fef8f0fd8cc2ddd7b128e141320507a367b475fcd94f36d138fc4d671d74a",
+      "capture_sha256": "5acf1dfbbe78b4c48e61d588c57f538dc7af288c9e95c5a1225c12e59e4db009",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.03588190428463993,
+          "max_relative_error": 0.24223375333895572,
+          "max_absolute_error": 0.11441248655319214,
+          "worst_pixel": 977180,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.0375400375163552,
+          "max_relative_error": 0.2031921167150147,
+          "max_absolute_error": 0.07925409078598022,
+          "worst_pixel": 977180,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.03206300551015786,
+          "max_relative_error": 0.18332814482243595,
+          "max_absolute_error": 0.06072413921356201,
+          "worst_pixel": 977180,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0010638078952083273,
+          "max_relative_error": 0.006735824959278472,
+          "max_absolute_error": 0.0067351460456848145,
+          "worst_pixel": 875270,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    },
+    {
+      "group": "H0",
+      "ordinary_policy": "holdout_remaining.json",
+      "sample_count": 16,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\H0\\normal_gate30_holdout_remaining\\20261107T135359Z_a449e865",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "110fef8f0fd8cc2ddd7b128e141320507a367b475fcd94f36d138fc4d671d74a",
+      "capture_sha256": "2f4f14bf241528534840c1c4f31c2c36743a7c9127cee173a85e06c1e845e187",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.021865967940513504,
+          "max_relative_error": 0.1174025148455419,
+          "max_absolute_error": 0.014816910028457642,
+          "worst_pixel": 2711184,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.021961823906814247,
+          "max_relative_error": 0.12449836700809254,
+          "max_absolute_error": 0.017124339938163757,
+          "worst_pixel": 2711184,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.020744884538350144,
+          "max_relative_error": 0.10372300520486101,
+          "max_absolute_error": 0.01298956573009491,
+          "worst_pixel": 2711184,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.001055473271133486,
+          "max_relative_error": 0.0022506843772410043,
+          "max_absolute_error": 0.0022502541542053223,
+          "worst_pixel": 2664820,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "H1",
+      "ordinary_policy": null,
+      "sample_count": 32,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\H1\\normal_gate30_32\\20261107T134058Z_5c007ab4",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "2643e3bff614194f9093112d5a2a1c77911be7e40f0dce6e12d0e6647335aa24",
+      "capture_sha256": "6c2e6d000c0eea64631e9f5ef2ae9ec6ec67d2bf83afab3af070716a99c3395a",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.023380137871530225,
+          "max_relative_error": 0.1035070744766286,
+          "max_absolute_error": 0.04935485124588013,
+          "worst_pixel": 1838373,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.028399341528501935,
+          "max_relative_error": 0.17435238151921903,
+          "max_absolute_error": 0.06923136115074158,
+          "worst_pixel": 1035608,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.026680172585843348,
+          "max_relative_error": 0.17155973447083048,
+          "max_absolute_error": 0.0586320161819458,
+          "worst_pixel": 1035608,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0013785585239489955,
+          "max_relative_error": 0.011287601636721802,
+          "max_absolute_error": 0.011176764965057373,
+          "worst_pixel": 1842885,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    },
+    {
+      "group": "H1",
+      "ordinary_policy": "holdout_remaining.json",
+      "sample_count": 16,
+      "fixed_reference_passed": true,
+      "run_directory": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v5\\build\\candidate-v5\\cases\\candidate_P12\\H1\\normal_gate30_holdout_remaining\\20261107T144315Z_cea429ed",
+      "backpressure": null,
+      "cancel": false,
+      "reference_sha256": "2643e3bff614194f9093112d5a2a1c77911be7e40f0dce6e12d0e6647335aa24",
+      "capture_sha256": "dda9ecc4e04df4e9ba81a7255ef6a5301dc3575abd1f02acff69c4697da5c2f6",
+      "threshold": 0.025,
+      "epsilon": null,
+      "channels": {
+        "R": {
+          "mean_relative_error": 0.023510568402900275,
+          "max_relative_error": 0.05240922350036198,
+          "max_absolute_error": 0.009118914604187012,
+          "worst_pixel": 2318293,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "G": {
+          "mean_relative_error": 0.031324996226437675,
+          "max_relative_error": 0.06392048710054471,
+          "max_absolute_error": 0.008688092231750488,
+          "worst_pixel": 2262769,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "B": {
+          "mean_relative_error": 0.028539766666076005,
+          "max_relative_error": 0.0701527047856226,
+          "max_absolute_error": 0.00790616124868393,
+          "worst_pixel": 2318293,
+          "zero_reference_nonzero_DUT": 0
+        },
+        "Alpha": {
+          "mean_relative_error": 0.0018537898497489515,
+          "max_relative_error": 0.009361037124775587,
+          "max_absolute_error": 0.009357213973999023,
+          "worst_pixel": 2262769,
+          "zero_reference_nonzero_DUT": 0
+        }
+      },
+      "passed": false
+    }
+  ]
+}

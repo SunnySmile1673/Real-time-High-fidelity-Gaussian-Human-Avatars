@@ -1,0 +1,766 @@
+﻿name,depth,width,hierarchy,logical_bits,status,audit
+base,8,64,skegs_top.u01,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+dst,8,2,skegs_top.u01,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+evdata,3,232,skegs_top.u01,696,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+expected_bytes,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+obj,8,16,skegs_top.u01,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+orig_txn,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pe,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pl,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pm,8,8,skegs_top.u01,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+po,8,8,skegs_top.u01,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pt,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+received_bits,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+status,8,8,skegs_top.u01,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+te,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tl,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tt,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+wire_txn,8,32,skegs_top.u01,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,2,321,skegs_top.u01.desc_boundary,642,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,321,skegs_top.u01.descq,2568,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u01.ev4,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u01.ev5,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u01.ev7,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,322,skegs_top.u01.ingress,644,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u01.out4,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u01.out5,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u01.out7,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u01.q4,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u01.q5,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u01.q7,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,324,skegs_top.u01.route_boundary,648,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,410,skegs_top.u02.commands,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u02.events,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+av,4,32,skegs_top.u02.matrix,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bv,4,32,skegs_top.u02.matrix,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,10,4,skegs_top.u02.matrix,40,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,322,skegs_top.u02.memory.dq,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u02.memory.eq,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+aa,3,32,skegs_top.u02.rotate,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ab,3,32,skegs_top.u02.rotate,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ad,3,6,skegs_top.u02.rotate,18,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+adst,3,6,skegs_top.u02.rotate,18,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ma,3,32,skegs_top.u02.rotate,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mb,3,32,skegs_top.u02.rotate,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+md,3,6,skegs_top.u02.rotate,18,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mdst,3,6,skegs_top.u02.rotate,18,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,64,32,skegs_top.u02.rotate,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ageometry,2,64,skegs_top.u03,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+alocal,2,32,skegs_top.u03,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+arefs,2,16,skegs_top.u03,32,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+asource,2,64,skegs_top.u03,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+astate,2,3,skegs_top.u03,6,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+atask,2,32,skegs_top.u03,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cp,5,410,skegs_top.u03,2050,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+desc,8,321,skegs_top.u03,2568,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+rdesc,4,321,skegs_top.u03,1284,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+rerror,4,8,skegs_top.u03,32,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+retry_task,4,32,skegs_top.u03,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+rl,4,32,skegs_top.u03,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+rt,4,32,skegs_top.u03,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cmd,2,410,skegs_top.u04,820,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ctx_state,2,3,skegs_top.u04,6,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+desc,2,640,skegs_top.u04,1280,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+error_payload,2,232,skegs_top.u04,464,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+failed_task,2,32,skegs_top.u04,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fault_code,2,8,skegs_top.u04,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fault_index,2,32,skegs_top.u04,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fault_object,2,32,skegs_top.u04,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fault_ref,2,64,skegs_top.u04,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,410,skegs_top.u04.commands,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u04.errors,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u04.events,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+kernel_saved,8,128,skegs_top.u04.geo,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+saved,8,384,skegs_top.u04.geo,3072,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[0].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[0].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[1].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[1].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[2].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[2].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[3].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[3].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[4].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[4].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[5].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[5].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[6].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[6].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+edges,4,32,skegs_top.u04.geo.engine[7].e,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,68,32,skegs_top.u04.geo.engine[7].e,2176,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,322,skegs_top.u04.input_stream,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+active,300,1,skegs_top.u04.net,300,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+active_ids,300,16,skegs_top.u04.net,4800,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+adapter_hidden,40,16,skegs_top.u04.net,640,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+features,64,16,skegs_top.u04.net,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+gate_hidden,8,16,skegs_top.u04.net,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+score_observe,300,11,skegs_top.u04.net,3300,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+scores,300,32,skegs_top.u04.net,9600,SIMULATION_ONLY,Testbench score capture; excluded by synopsys translate_off.
+shared_head,180,16,skegs_top.u04.net,2880,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+summary,96,16,skegs_top.u04.net,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trunk1,192,16,skegs_top.u04.net,3072,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ps,32,32,skegs_top.u04.net.dots,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,2,skegs_top.u04.net.dots,30,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,322,skegs_top.u04.output_stream,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+ctx_cmd,4,410,skegs_top.u05,1640,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ctx_count,4,32,skegs_top.u05,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ctx_error,4,232,skegs_top.u05,928,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ctx_height,4,16,skegs_top.u05,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ctx_kernel,4,64,skegs_top.u05,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ctx_width,4,16,skegs_top.u05,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_ctx,48,2,skegs_top.u05,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_status,48,8,skegs_top.u05,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lh,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lw,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+origin_x,96,16,skegs_top.u05,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+origin_y,96,16,skegs_top.u05,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+param_tag,96,144,skegs_top.u05,13824,lane-local two-slot cache,48 independent lanes each compare two tags in parallel; each lane stores 288 tag bits.
+params,96,116,skegs_top.u05,11136,lane-local two-slot cache,48 independent lanes each select one of two payloads on the pool issue path; each lane stores 232 payload bits.
+tile_origin_height,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_origin_tag,48,96,skegs_top.u05,4608,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_origin_tile,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_origin_width,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_origin_x,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_origin_y,48,16,skegs_top.u05,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+unknown_error,48,232,skegs_top.u05,11136,lane-local event mailbox,One pending 232-bit event per lane with local busy/pending state and global arbitration.
+unknown_tag,48,96,skegs_top.u05,4608,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,2,256,skegs_top.u05.aboundary,512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u05.eq,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,410,skegs_top.u05.gq,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u05.inf,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[0].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[1].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[2].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[3].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[4].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[5].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[6].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[7].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[8].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[9].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[10].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[11].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[12].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[13].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[14].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[15].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[16].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[17].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[18].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[19].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[20].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[21].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[22].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[23].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[24].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[25].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[26].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[27].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[28].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[29].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[30].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[31].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[32].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[33].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[34].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[35].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[36].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[37].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[38].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[39].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[40].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[41].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[42].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[43].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[44].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[45].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[46].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,224,skegs_top.u05.lanes[47].iq,448,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u05.peq,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[0].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[0].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[1].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[1].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[2].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[2].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[3].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[3].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[4].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[4].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[5].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[5].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[6].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[6].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[7].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[7].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[8].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[8].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[9].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[9].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[10].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[10].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[11].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[11].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[12].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[12].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[13].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[13].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[14].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[14].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[15].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[15].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[16].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[16].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[17].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[17].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[18].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[18].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[19].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[19].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[20].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[20].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[21].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[21].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[22].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[22].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[23].return0,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,314,skegs_top.u05.pool.physical[23].return1,2512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,410,skegs_top.u05.pq,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+anchors,3,330,skegs_top.u05.pre,990,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bp,60,32,skegs_top.u05.pre,1920,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bt,56,32,skegs_top.u05.pre,1792,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+disp,3,36,skegs_top.u05.pre,108,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+product,45,32,skegs_top.u05.pre,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+sum,15,32,skegs_top.u05.pre,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,2,256,skegs_top.u05.rboundary,512,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u05.sf,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,322,skegs_top.u05.wboundary,644,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+address,24,64,skegs_top.u06,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_count,5,32,skegs_top.u06,160,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_epoch,5,32,skegs_top.u06,160,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_g,5,64,skegs_top.u06,320,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_h,5,64,skegs_top.u06,320,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_inv,5,64,skegs_top.u06,320,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_pose,5,64,skegs_top.u06,320,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_profile,5,4,skegs_top.u06,20,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_raw63,630,8,skegs_top.u06,5040,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+anchor_world,5,64,skegs_top.u06,320,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+delta_hat,126,32,skegs_top.u06,4032,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+desc_packet,256,8,skegs_top.u06,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+dims_count,6,4,skegs_top.u06,24,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+distances,4,32,skegs_top.u06,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+first_xyz,48,32,skegs_top.u06,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+homo_packet,128,8,skegs_top.u06,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+load_data,4,32,skegs_top.u06,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+nearest,12,2,skegs_top.u06,24,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+operand,4,32,skegs_top.u06,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+second_xyz,48,32,skegs_top.u06,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+weights,12,32,skegs_top.u06,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+window_address,5,14,skegs_top.u06,70,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+window_data,5,224,skegs_top.u06,1120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+aa,12,32,skegs_top.u06.clusters[0].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ab,12,32,skegs_top.u06.clusters[0].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ad,12,10,skegs_top.u06.clusters[0].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+adst,12,10,skegs_top.u06.clusters[0].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ma,12,32,skegs_top.u06.clusters[0].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mb,12,32,skegs_top.u06.clusters[0].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+md,12,10,skegs_top.u06.clusters[0].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mdst,12,10,skegs_top.u06.clusters[0].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+published,64,32,skegs_top.u06.clusters[0].core,2048,LOCAL_OPERAND_REGISTERS,64 words per cluster retained for concurrent result observation and fixed-program operands.
+aa,12,32,skegs_top.u06.clusters[1].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ab,12,32,skegs_top.u06.clusters[1].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ad,12,10,skegs_top.u06.clusters[1].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+adst,12,10,skegs_top.u06.clusters[1].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ma,12,32,skegs_top.u06.clusters[1].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mb,12,32,skegs_top.u06.clusters[1].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+md,12,10,skegs_top.u06.clusters[1].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mdst,12,10,skegs_top.u06.clusters[1].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+published,64,32,skegs_top.u06.clusters[1].core,2048,LOCAL_OPERAND_REGISTERS,64 words per cluster retained for concurrent result observation and fixed-program operands.
+aa,12,32,skegs_top.u06.clusters[2].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ab,12,32,skegs_top.u06.clusters[2].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ad,12,10,skegs_top.u06.clusters[2].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+adst,12,10,skegs_top.u06.clusters[2].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ma,12,32,skegs_top.u06.clusters[2].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mb,12,32,skegs_top.u06.clusters[2].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+md,12,10,skegs_top.u06.clusters[2].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mdst,12,10,skegs_top.u06.clusters[2].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+published,64,32,skegs_top.u06.clusters[2].core,2048,LOCAL_OPERAND_REGISTERS,64 words per cluster retained for concurrent result observation and fixed-program operands.
+aa,12,32,skegs_top.u06.clusters[3].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ab,12,32,skegs_top.u06.clusters[3].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ad,12,10,skegs_top.u06.clusters[3].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+adst,12,10,skegs_top.u06.clusters[3].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ma,12,32,skegs_top.u06.clusters[3].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mb,12,32,skegs_top.u06.clusters[3].core,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+md,12,10,skegs_top.u06.clusters[3].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mdst,12,10,skegs_top.u06.clusters[3].core,120,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+published,64,32,skegs_top.u06.clusters[3].core,2048,LOCAL_OPERAND_REGISTERS,64 words per cluster retained for concurrent result observation and fixed-program operands.
+mem,8,410,skegs_top.u06.commands,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u06.raw_fifo,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+ack_addr,8,64,skegs_top.u07,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ack_bytes,8,32,skegs_top.u07,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ack_object,8,16,skegs_top.u07,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ack_txn,8,32,skegs_top.u07,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+row_lut,256,14,skegs_top.u07,3584,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,2,128,skegs_top.u07.address_pipeline.high_stage.payload_registers,256,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,132,skegs_top.u07.address_pipeline.low_stage.payload_registers,264,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,586,skegs_top.u07.cache_boundary.payload_registers,1172,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mask,128,8,skegs_top.u07.combine,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,128,51,skegs_top.u07.combine,6528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,448,skegs_top.u07.cq.payload_registers,3584,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,2,322,skegs_top.u07.write_boundary.payload_registers,644,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+bases,9,64,skegs_top.u08,576,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+caps,9,64,skegs_top.u08,576,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+counts,16,32,skegs_top.u08,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+needs,9,64,skegs_top.u08,576,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ranks,16,32,skegs_top.u08,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tiles,16,16,skegs_top.u08,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,232,skegs_top.u08.commands,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u08.events,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+failure,17,8,skegs_top.u08.memory_port,136,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pos,17,32,skegs_top.u08.memory_port,544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+remaining,17,32,skegs_top.u08.memory_port,544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+request,17,256,skegs_top.u08.memory_port,4352,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+state,17,3,skegs_top.u08.memory_port,51,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,322,skegs_top.u08.read_stream_queue,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,16,322,skegs_top.u08.write_stream_queue,5152,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+bg_ack,8,256,skegs_top.u09,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bg_addr,8,64,skegs_top.u09,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bg_count,8,32,skegs_top.u09,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bg_frame,8,2,skegs_top.u09,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bg_tile,8,16,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+error_code,4,8,skegs_top.u09,32,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fb,4,48,skegs_top.u09,192,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fe,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fh,4,16,skegs_top.u09,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fi,4,64,skegs_top.u09,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fl,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fn,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+frame_refs,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fs,4,64,skegs_top.u09,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ft,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fw,4,16,skegs_top.u09,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+key_cache_count,48,4,skegs_top.u09,192,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+key_cache_first,48,32,skegs_top.u09,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_base,48,64,skegs_top.u09,3072,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_count,48,32,skegs_top.u09,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_descriptor,48,64,skegs_top.u09,3072,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_frame,48,2,skegs_top.u09,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_identity,48,96,skegs_top.u09,4608,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_offset,48,32,skegs_top.u09,1536,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_origin_x,48,16,skegs_top.u09,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_origin_y,48,16,skegs_top.u09,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_slot,48,3,skegs_top.u09,144,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_tile,48,16,skegs_top.u09,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pixel_read_header,8,201,skegs_top.u09,1608,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pixel_read_index,8,8,skegs_top.u09,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pixel_read_slot,8,3,skegs_top.u09,24,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pp,8,201,skegs_top.u09,1608,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pp_index,8,8,skegs_top.u09,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pp_slot,8,3,skegs_top.u09,24,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+schedule_pixel,8,8,skegs_top.u09,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+schedule_slot,8,3,skegs_top.u09,24,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_ack,8,256,skegs_top.u09,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_acked,8,9,skegs_top.u09,72,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_expected,8,9,skegs_top.u09,72,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_frame,8,2,skegs_top.u09,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_lane,8,6,skegs_top.u09,48,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_origin_x,8,16,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_origin_y,8,16,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_reserved,8,256,skegs_top.u09,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_sent,8,256,skegs_top.u09,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_tile,8,16,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+slot_visible,8,256,skegs_top.u09,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_seen,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+written,4,32,skegs_top.u09,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+generation,4,32,skegs_top.u09.color_store.compact,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,410,skegs_top.u09.commands,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u09.events,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+a,7,32,skegs_top.u09.pool.physical[0].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[0].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[0].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[0].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[0].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[0].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[0].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[0].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[1].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[1].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[1].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[1].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[1].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[1].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[1].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[1].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[2].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[2].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[2].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[2].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[2].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[2].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[2].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[2].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[3].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[3].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[3].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[3].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[3].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[3].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[3].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[3].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[4].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[4].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[4].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[4].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[4].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[4].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[4].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[4].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[5].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[5].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[5].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[5].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[5].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[5].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[5].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[5].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[6].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[6].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[6].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[6].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[6].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[6].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[6].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[6].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[7].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[7].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[7].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[7].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[7].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[7].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[7].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[7].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[8].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[8].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[8].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[8].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[8].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[8].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[8].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[8].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[9].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[9].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[9].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[9].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[9].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[9].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[9].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[9].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[10].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[10].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[10].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[10].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[10].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[10].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[10].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[10].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[11].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[11].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[11].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[11].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[11].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[11].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[11].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[11].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[12].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[12].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[12].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[12].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[12].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[12].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[12].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[12].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[13].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[13].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[13].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[13].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[13].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[13].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[13].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[13].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[14].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[14].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[14].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[14].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[14].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[14].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[14].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[14].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[15].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[15].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[15].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[15].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[15].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[15].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[15].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[15].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[16].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[16].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[16].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[16].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[16].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[16].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[16].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[16].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[17].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[17].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[17].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[17].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[17].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[17].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[17].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[17].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[18].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[18].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[18].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[18].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[18].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[18].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[18].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[18].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[19].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[19].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[19].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[19].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[19].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[19].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[19].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[19].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[20].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[20].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[20].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[20].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[20].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[20].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[20].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[20].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[21].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[21].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[21].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[21].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[21].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[21].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[21].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[21].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[22].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[22].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[22].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[22].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[22].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[22].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[22].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[22].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+a,7,32,skegs_top.u09.pool.physical[23].blend,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+colors,15,96,skegs_top.u09.pool.physical[23].blend,1440,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+complement,15,32,skegs_top.u09.pool.physical[23].blend,480,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+old,15,117,skegs_top.u09.pool.physical[23].blend,1755,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tags,15,9,skegs_top.u09.pool.physical[23].blend,135,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trial,15,21,skegs_top.u09.pool.physical[23].blend,315,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[23].return0,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+memory,8,193,skegs_top.u09.pool.physical[23].return1,1544,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,232,skegs_top.u09.reports,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+error_payload,12,232,skegs_top.u10.access_control,2784,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+queue_rd,12,3,skegs_top.u10.access_control,36,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+queue_wr,12,3,skegs_top.u10.access_control,36,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+queued_tag,96,96,skegs_top.u10.access_control,9216,parallel identity match,Queues expose tags for concurrent cancellation and visibility checks.
+queued_valid,12,8,skegs_top.u10.access_control,96,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+to,32,8,skegs_top.u10.access_control,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tp,32,256,skegs_top.u10.access_control,8192,active transaction metadata,In-flight transaction metadata is used by identity checks and separate issue/completion paths.
+tr,32,7,skegs_top.u10.access_control,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,232,skegs_top.u10.access_control.events[0].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[1].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[2].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[3].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[4].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[5].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[6].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[7].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[8].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[9].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[10].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.access_control.events[11].completed,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[0].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[1].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[2].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[3].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[4].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[5].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[6].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[7].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[8].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[9].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[10].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.access_control.queues[11].requests,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+match_tag,64,112,skegs_top.u10.bindings,7168,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,410,skegs_top.u10.commands5.queue,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,410,skegs_top.u10.commands9.queue,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+address,32,64,skegs_top.u10.dma,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+custom_keep,32,64,skegs_top.u10.dma,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+evslot,13,5,skegs_top.u10.dma,65,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+fill,32,11,skegs_top.u10.dma,352,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+inputbits,32,32,skegs_top.u10.dma,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+outputbits,32,32,skegs_top.u10.dma,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner,32,8,skegs_top.u10.dma,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner_grants,13,64,skegs_top.u10.dma,832,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner_read_bus_bytes,13,64,skegs_top.u10.dma,832,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner_read_payload_bytes,13,64,skegs_top.u10.dma,832,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner_wait_cycles,13,64,skegs_top.u10.dma,832,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner_write_bus_bytes,13,64,skegs_top.u10.dma,832,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+owner_write_payload_bytes,13,64,skegs_top.u10.dma,832,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+rdslot,13,5,skegs_top.u10.dma,65,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+read_packet,13,322,skegs_top.u10.dma,4186,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+request,32,256,skegs_top.u10.dma,8192,active transaction metadata,Request identity is compared across live DMA slots while independent owners consume data/events.
+retired_write_identity,104,144,skegs_top.u10.dma,14976,parallel identity match,Each owner compares eight live history tokens against its own write stream.
+retired_write_next,13,3,skegs_top.u10.dma,39,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+skip,32,7,skegs_top.u10.dma,224,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+status,32,8,skegs_top.u10.dma,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+totalbits,32,32,skegs_top.u10.dma,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+wireid,32,32,skegs_top.u10.dma,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,232,skegs_top.u10.faults.queue,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,233,skegs_top.u10.host_events.queue,1864,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+age,8,8,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ba,8,64,skegs_top.u10.image_store,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+background,4,48,skegs_top.u10.image_store,192,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+base,4,64,skegs_top.u10.image_store,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bd,8,512,skegs_top.u10.image_store,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bf,8,2,skegs_top.u10.image_store,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bm,8,8,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bpos,64,8,skegs_top.u10.image_store,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bs,8,3,skegs_top.u10.image_store,24,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bstatus,8,8,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+btag,8,96,skegs_top.u10.image_store,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+btile,64,3,skegs_top.u10.image_store,192,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+candidate,8,4,skegs_top.u10.image_store,32,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cc,8,16,skegs_top.u10.image_store,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ce,8,8,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cf,8,2,skegs_top.u10.image_store,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+confirmed,4,32,skegs_top.u10.image_store,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cp,8,201,skegs_top.u10.image_store,1608,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cr,8,32,skegs_top.u10.image_store,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+data_next,8,512,skegs_top.u10.image_store,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+expected,8,256,skegs_top.u10.image_store,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ftag,4,96,skegs_top.u10.image_store,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+height,4,16,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_identity,8,7,skegs_top.u10.image_store,56,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+lane_width,8,16,skegs_top.u10.image_store,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+line_address,8,64,skegs_top.u10.image_store,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+linear,8,32,skegs_top.u10.image_store,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mask_next,8,8,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pending,4,32,skegs_top.u10.image_store,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pos_next,64,8,skegs_top.u10.image_store,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+received,8,256,skegs_top.u10.image_store,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+recv_next,8,256,skegs_top.u10.image_store,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tf,8,2,skegs_top.u10.image_store,16,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tid,8,14,skegs_top.u10.image_store,112,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_next,64,3,skegs_top.u10.image_store,192,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_number,8,32,skegs_top.u10.image_store,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tile_pixel,8,8,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tiles_x,4,16,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+total,4,32,skegs_top.u10.image_store,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+width,4,16,skegs_top.u10.image_store,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+written,8,256,skegs_top.u10.image_store,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,232,skegs_top.u10.image_store.acknowledgments,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,256,skegs_top.u10.image_store.background_commands,2048,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[0].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[0].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[0].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[0].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[0].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[1].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[1].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[1].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[1].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[1].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[2].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[2].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[2].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[2].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[2].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[3].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[3].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[3].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[3].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[3].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[4].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[4].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[4].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[4].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[4].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[5].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[5].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[5].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[5].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[5].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[6].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[6].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[6].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[6].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[6].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+d,33,16,skegs_top.u10.image_store.lanes[7].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+q,33,32,skegs_top.u10.image_store.lanes[7].divide,1056,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+r,33,16,skegs_top.u10.image_store.lanes[7].divide,528,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+tag,33,208,skegs_top.u10.image_store.lanes[7].divide,6864,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,16,201,skegs_top.u10.image_store.lanes[7].input_pixels,3216,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+descriptor,128,64,skegs_top.u10.key_leases,8192,parallel range match,Participates in the live lease overlap scan and selection.
+length,128,32,skegs_top.u10.key_leases,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+start,128,64,skegs_top.u10.key_leases,8192,parallel range match,Participates in the live lease overlap scan and selection.
+tag,128,96,skegs_top.u10.key_leases,12288,parallel identity match,"Parallel matching for lease lookup, cancellation and retirement."
+txn,128,32,skegs_top.u10.key_leases,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ae,2,32,skegs_top.u10.lifecycle,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+al,2,32,skegs_top.u10.lifecycle,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+amask,4,2,skegs_top.u10.lifecycle,8,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ar,2,16,skegs_top.u10.lifecycle,32,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+as,2,3,skegs_top.u10.lifecycle,6,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+at,2,32,skegs_top.u10.lifecycle,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ce,4,32,skegs_top.u10.lifecycle,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+cl,4,32,skegs_top.u10.lifecycle,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+ct,4,32,skegs_top.u10.lifecycle,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+image_base,4,64,skegs_top.u10.lifecycle,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+original,4,410,skegs_top.u10.lifecycle,1640,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+pixels,4,32,skegs_top.u10.lifecycle,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+trigger,4,32,skegs_top.u10.lifecycle,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,2,410,skegs_top.u10.lifecycle.cancellations,820,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,410,skegs_top.u10.lifecycle.normal_commands,3280,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.lifecycle.reports.queue,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.m09_events.queue,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.mode_control.q5,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+mem,8,232,skegs_top.u10.mode_control.q9,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.
+asset_model,128,32,skegs_top.u10.regions,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bank,128,6,skegs_top.u10.regions,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bank_quarters,32,4,skegs_top.u10.regions,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+bank_slot,128,2,skegs_top.u10.regions,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+base,128,64,skegs_top.u10.regions,8192,parallel range match,Participates in region configuration and parallel input/image address checks.
+bits,128,32,skegs_top.u10.regions,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+canceled_tag,128,96,skegs_top.u10.regions,12288,parallel identity match,Parallel cancellation history match on request and cancel channels.
+capacity,128,32,skegs_top.u10.regions,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+epoch,128,32,skegs_top.u10.regions,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+flags,128,8,skegs_top.u10.regions,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+grain,128,16,skegs_top.u10.regions,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+input_slot,128,3,skegs_top.u10.regions,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+key_bank,128,3,skegs_top.u10.regions,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+local_id,128,32,skegs_top.u10.regions,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mapping_base,8,64,skegs_top.u10.regions,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mapping_capacity,8,32,skegs_top.u10.regions,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mapping_flags,8,8,skegs_top.u10.regions,64,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mapping_identity,8,96,skegs_top.u10.regions,768,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mapping_object,8,16,skegs_top.u10.regions,128,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mapping_region,8,7,skegs_top.u10.regions,56,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+meta_bank,128,4,skegs_top.u10.regions,512,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+nblocks,128,16,skegs_top.u10.regions,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+object_id,128,16,skegs_top.u10.regions,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+partial_block,16,16,skegs_top.u10.regions,256,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+partial_region,16,7,skegs_top.u10.regions,112,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+record_shift,128,3,skegs_top.u10.regions,384,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+refs,128,16,skegs_top.u10.regions,2048,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+task_id,128,32,skegs_top.u10.regions,4096,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+writer,128,8,skegs_top.u10.regions,1024,REGISTER_ARRAY_REMAINS,Below one 8192-bit supported macro per elaborated array. See module scope and dimensions.
+mem,8,232,skegs_top.u10.scheduler_events.queue,1856,SHALLOW_QUEUE,Per-channel queue; logical storage is smaller than one existing macro.

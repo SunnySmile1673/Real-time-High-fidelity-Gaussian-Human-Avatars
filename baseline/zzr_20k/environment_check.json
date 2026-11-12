@@ -1,0 +1,11 @@
+{
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "torch": "2.4.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gsplat": "1.5.3+pt24cu121",
+  "gsplat_extension_loaded": true,
+  "smplx_loaded": true,
+  "lpips_inference": 0.4538455009460449,
+  "training_steps": 0
+}

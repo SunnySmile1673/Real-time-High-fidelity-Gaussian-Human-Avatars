@@ -1,0 +1,66 @@
+{
+  "group": "G1",
+  "passed": true,
+  "channels": {
+    "R": {
+      "mean_absolute_error": 0.0029785223305225372,
+      "max_absolute_error": 0.012077510356903076,
+      "mean_relative_error": 0.01932963168319495,
+      "P80_relative_error": 0.028607786056047066,
+      "P95_relative_error": 0.06894994649094599,
+      "P99_relative_error": 0.06894994649094599,
+      "max_relative_error": 0.06894994649094599,
+      "over_2_5_percent_count": 5,
+      "over_5_percent_count": 1,
+      "over_5_percent_fraction": 0.0625,
+      "zero_reference_count": 0,
+      "zero_reference_nonzero_DUT": 0,
+      "worst_sample": 2816181
+    },
+    "G": {
+      "mean_absolute_error": 0.0031303069554269314,
+      "max_absolute_error": 0.012250959873199463,
+      "mean_relative_error": 0.021276742758792447,
+      "P80_relative_error": 0.02847253710238608,
+      "P95_relative_error": 0.06609754756317611,
+      "P99_relative_error": 0.06609754756317611,
+      "max_relative_error": 0.06609754756317611,
+      "over_2_5_percent_count": 7,
+      "over_5_percent_count": 1,
+      "over_5_percent_fraction": 0.0625,
+      "zero_reference_count": 0,
+      "zero_reference_nonzero_DUT": 0,
+      "worst_sample": 2816181
+    },
+    "B": {
+      "mean_absolute_error": 0.0029282602481544018,
+      "max_absolute_error": 0.013281971216201782,
+      "mean_relative_error": 0.02107736522777751,
+      "P80_relative_error": 0.03593895387849285,
+      "P95_relative_error": 0.07690518365258596,
+      "P99_relative_error": 0.07690518365258596,
+      "max_relative_error": 0.07690518365258596,
+      "over_2_5_percent_count": 5,
+      "over_5_percent_count": 1,
+      "over_5_percent_fraction": 0.0625,
+      "zero_reference_count": 0,
+      "zero_reference_nonzero_DUT": 0,
+      "worst_sample": 2816181
+    },
+    "Alpha": {
+      "mean_absolute_error": 0.0012456215918064117,
+      "max_absolute_error": 0.005563080310821533,
+      "mean_relative_error": 0.0012479583845799642,
+      "P80_relative_error": 0.0018152122296064036,
+      "P95_relative_error": 0.005564729110503692,
+      "P99_relative_error": 0.005564729110503692,
+      "max_relative_error": 0.005564729110503692,
+      "over_2_5_percent_count": 0,
+      "over_5_percent_count": 0,
+      "over_5_percent_fraction": 0.0,
+      "zero_reference_count": 0,
+      "zero_reference_nonzero_DUT": 0,
+      "worst_sample": 2805706
+    }
+  }
+}

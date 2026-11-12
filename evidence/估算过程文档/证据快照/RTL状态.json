@@ -1,0 +1,25 @@
+{
+  "local_release": "PASS",
+  "fresh_functional_runs": {
+    "baseline-v3": 14,
+    "candidate-v4": 14
+  },
+  "v3_v4_bitwise_and_events": "PASS",
+  "fixed384_frozen_mean_gate": "PASS",
+  "original55_separate_2_5_percent_comparison": "FAIL_INHERITED_BASELINE_DIFFERENCE",
+  "real_vendor_SRAM": "NOT_RUN",
+  "DC": "NOT_RUN",
+  "GLS": "NOT_RUN",
+  "SDF": "NOT_RUN",
+  "ASIC_PPA_signoff": "NOT_RUN",
+  "IP_files_unchanged": true,
+  "original_v3_unchanged": true,
+  "macro_interface_count": 202,
+  "Verilog2001_compilers": "PASS",
+  "SRAM_unit_tests": "PASS",
+  "module_tests_passed": 6,
+  "fixed384_frozen_sample_counts": {
+    "development_frozen96.json": 96,
+    "ordinary_holdout_v7_192.json": 192
+  }
+}

@@ -1,0 +1,67 @@
+PROFILE fine_grain_resident Baseline 98619336.5
+PROFILE fine_grain_resident C1 84816644.5
+PROFILE fine_grain_resident C2 30803124.5
+PROFILE fine_grain_resident C1+C2 17189636.5
+PROFILE fine_grain_resident C1+C2+C3 17168624.0
+PROFILE RTL_block_resident Baseline 101065990.0
+PROFILE RTL_block_resident C1 87452502.0
+PROFILE RTL_block_resident C2 33438982.0
+PROFILE RTL_block_resident C1+C2 19825494.0
+PROFILE RTL_block_resident C1+C2+C3 18986852.0
+[
+  {
+    "profile": "RTL_block_resident",
+    "configuration": "Baseline",
+    "relative_area_pct": 100.0,
+    "saving_pct": 0.0,
+    "planned_resident_SRAM_KiB": 5856.0,
+    "additional_coefficient_cache_KiB": 12.0849609375,
+    "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+    "scenario_relative_min_pct": 100.0,
+    "scenario_relative_max_pct": 100.0
+  },
+  {
+    "profile": "RTL_block_resident",
+    "configuration": "C1",
+    "relative_area_pct": 86.53009978925651,
+    "saving_pct": 13.46990021074349,
+    "planned_resident_SRAM_KiB": 5024.0,
+    "additional_coefficient_cache_KiB": 12.0849609375,
+    "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+    "scenario_relative_min_pct": 85.33125035508644,
+    "scenario_relative_max_pct": 90.78809227831769
+  },
+  {
+    "profile": "RTL_block_resident",
+    "configuration": "C2",
+    "relative_area_pct": 33.08628550514372,
+    "saving_pct": 66.91371449485628,
+    "planned_resident_SRAM_KiB": 1728.0,
+    "additional_coefficient_cache_KiB": 12.0849609375,
+    "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+    "scenario_relative_min_pct": 30.430503041538206,
+    "scenario_relative_max_pct": 53.8251732826537
+  },
+  {
+    "profile": "RTL_block_resident",
+    "configuration": "C1+C2",
+    "relative_area_pct": 19.616385294400224,
+    "saving_pct": 80.38361470559977,
+    "planned_resident_SRAM_KiB": 896.0,
+    "additional_coefficient_cache_KiB": 12.0849609375,
+    "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+    "scenario_relative_min_pct": 16.44351485169252,
+    "scenario_relative_max_pct": 44.47482174553658
+  },
+  {
+    "profile": "RTL_block_resident",
+    "configuration": "C1+C2+C3",
+    "relative_area_pct": 18.78658884160735,
+    "saving_pct": 81.21341115839265,
+    "planned_resident_SRAM_KiB": 896.0,
+    "additional_coefficient_cache_KiB": 12.0849609375,
+    "interpretation": "conditional resident-table/full-layer-buffer profile; not minimum-area independent sizing",
+    "scenario_relative_min_pct": 16.03329931776579,
+    "scenario_relative_max_pct": 38.77350839549323
+  }
+]

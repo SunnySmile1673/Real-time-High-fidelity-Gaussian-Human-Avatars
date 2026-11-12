@@ -1,0 +1,6 @@
+{
+  "status": "download_failed",
+  "url": "https://drive.google.com/uc?id=1sCQJ3YU-F3lY9p_HYNIQbT7QyfVKy0HT",
+  "target": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\\u5f00\u53d1\u8d44\u6e90\\\u6570\u636e\u96c6\\avatarrex_zzr_original.7z",
+  "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1sCQJ3YU-F3lY9p_HYNIQbT7QyfVKy0HT\n\nbut Gdown can't. Please check connections and permissions."
+}

@@ -1,0 +1,102 @@
+{
+  "inputs": {
+    "frequency_MHz": 500,
+    "fps": 60,
+    "voltage_V": 0.9,
+    "process_nm": 28,
+    "logic_GE": 2290560.0,
+    "SRAM_bits": 4293304.0,
+    "SRAM_KiB": 524.0849609375,
+    "nand2_um2": 0.486,
+    "logic_utilization": 0.65,
+    "physical_logic_overhead": 0.1,
+    "SRAM_bit_um2": 0.12,
+    "SRAM_macro_overhead": 1.5,
+    "ordinary_pJ": 3.7,
+    "integer_pJ": 0.1,
+    "SRAM_pJ_per_64bit": 20,
+    "clock_interconnect_dynamic_overhead": 0.2,
+    "SRAM_leak_W_per_MiB": 0.1,
+    "logic_leak_W_per_mm2": 0.02,
+    "frontend_ops": 11089749.413586413,
+    "logical_bytes": 90849589.54645355,
+    "compare_convert": 502477.91508491506,
+    "special_ops": 158498.6923076923,
+    "analytic_ops": 25444.223776223775,
+    "raster_ops": 521278602.7972028,
+    "extra_geometry_color_ops": 10209626.0,
+    "sort_integer_ops": 1085231.849150849,
+    "tile_refs": 90135.9040959041,
+    "energy_equivalent_ops": 544980902.819181
+  },
+  "results": {
+    "logic_mm2": 1.8838975015384616,
+    "SRAM_macro_mm2": 0.7727947199999999,
+    "core_area_mm2": 2.6566922215384614,
+    "arithmetic_mJ": 2.016588111407393,
+    "SRAM_mJ": 0.2271239738661339,
+    "dynamic_mJ": 2.692454502328232,
+    "leak_W": 0.08885812199732196,
+    "power_W": 0.25040539213701585,
+    "energy_mJ_per_frame": 4.1734232022835975,
+    "efficiency_frames_per_J": 239.6114536030815,
+    "area_eff_fps_per_mm2": 22.584475353812213
+  },
+  "energy_sensitivity_ranges": {
+    "power_W": [
+      0.14509366654859815,
+      0.5271917466747419
+    ],
+    "energy_mJ_per_frame": [
+      2.418227775809969,
+      8.786529111245699
+    ],
+    "efficiency_frames_per_J": [
+      113.81058292063479,
+      413.5259755111599
+    ]
+  },
+  "area_sensitivity_range_mm2": [
+    2.302466592,
+    4.34242304
+  ],
+  "existing_capacity_fps_min": 75.40584254221812,
+  "existing_playout_offset_ms": 78.78071,
+  "frames": 1001,
+  "operation_histogram_total": {
+    "_to_copy": 0,
+    "mv": 36433152,
+    "add": 530676858,
+    "relu": 8085280,
+    "bmm": 8786547040,
+    "index": 0,
+    "addmm": 32171172,
+    "cat": 0,
+    "ge": 0,
+    "nonzero": 0,
+    "clone": 0,
+    "add_": 1686030,
+    "index_put_": 0,
+    "mul": 1082525466,
+    "sum": 270687938,
+    "div": 80237512,
+    "tanh": 15060000,
+    "exp": 15060000,
+    "linalg_vector_norm": 40919024,
+    "clamp_min": 5023012,
+    "rsub": 22560000,
+    "sub": 60534012,
+    "stack": 0,
+    "pow": 15060000,
+    "diag_embed": 0,
+    "sigmoid": 5020000,
+    "topk": 0,
+    "reciprocal": 3012,
+    "linalg_inv_ex": 2360655,
+    "_linalg_check_errors": 0,
+    "ones_like": 0,
+    "round": 45094500,
+    "clamp": 45094500
+  },
+  "classification": "Conditional architecture budget. Not calibrated ASIC prediction. No GPU time/power used. External DRAM, PHY, host and pad ring excluded."
+}

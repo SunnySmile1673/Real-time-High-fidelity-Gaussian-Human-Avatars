@@ -1,0 +1,19 @@
+{
+  "v5": {
+    "division_or_modulo_operators": [
+      "    %div;",
+      "    %div;",
+      "    %mod;",
+      "    %div;"
+    ],
+    "count": 4
+  },
+  "v6": {
+    "division_or_modulo_operators": [
+      "    %div;",
+      "    %div;"
+    ],
+    "count": 2
+  },
+  "scope": "Icarus elaborated operator inspection only, NOT mapped gate count, area, timing or DC memory measurement"
+}

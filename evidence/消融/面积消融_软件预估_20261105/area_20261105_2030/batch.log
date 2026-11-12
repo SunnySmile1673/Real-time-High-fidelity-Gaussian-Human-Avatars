@@ -1,0 +1,15 @@
+START ['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/measure_area.py', '--runtime', '/tmp/area_20261105_2030/runtime', '--out', '/tmp/area_20261105_2030/preflight', '--case', 'Baseline', '--frames', '20', '--repeat', '1']
+Traceback (most recent call last):
+  File "/tmp/area_20261105_2030/run_remote.py", line 20, in <module>
+    for case in cases:run(case,20,1,R/'preflight')
+  File "/tmp/area_20261105_2030/run_remote.py", line 16, in run
+    if r.returncode:raise RuntimeError((out/(case+f'_r{rep}.log')).read_text()[-4000:])
+RuntimeError: Traceback (most recent call last):
+  File "/tmp/area_20261105_2030/measure_area.py", line 19, in <module>
+    exec(compile(src,'new_area_setup','exec'),ns)
+  File "new_area_setup", line 41, in <module>
+  File "subject_setup", line 20, in <module>
+  File "/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/numpy/lib/npyio.py", line 427, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: '/root/autodl-tmp/experiment_data/datasets/avatarrex_lbn1/smpl_params.npz'
+

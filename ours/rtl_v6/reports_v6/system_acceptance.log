@@ -1,0 +1,17 @@
+G0 development 0
+G1 development 0
+G2 development 0
+G3 development 0
+H0 development 0
+H1 development 0
+G1 holdout 0
+G0 holdout 0
+G3 holdout 0
+G2 holdout 0
+H1 holdout 0
+H0 holdout 0
+G0 backpressure 0
+G0 cancel 0
+Original Golden cases 14 passed 7
+cases 14 functional 14 original Golden passed 7 samples 352 accepted False
+ORIGINAL_GOLDEN_SYSTEM_ACCEPTANCE FAIL {'accepted': False, 'legacy_runner_exit': 0, 'original_golden_passed_cases': 7, 'expected_cases': 14, 'criterion': 'unchanged original Golden threshold; encoded-reference checks are supplemental'}

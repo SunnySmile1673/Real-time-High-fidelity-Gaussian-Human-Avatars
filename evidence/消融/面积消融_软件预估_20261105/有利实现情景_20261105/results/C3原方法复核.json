@@ -1,0 +1,65 @@
+{
+  "C3_method": "original fixed64-slot M04 and24-kernel M05 resource/Boolean area proxy",
+  "original_model_unchanged": true,
+  "original_scope_GE": 4551302.0,
+  "reconfigurable_scope_GE": 3712660.0,
+  "saved_GE": 838642.0,
+  "C3_subsystem_saving_pct": 18.42641951687671,
+  "C3_subsystem_relative_area_pct": 81.5735804831233,
+  "unchanged_other_GE": 15274192.0,
+  "affected_scope_fraction": 0.22956815098781397,
+  "resident_C1C2_total_GE": 19825494.0,
+  "resident_C1C2C3_total_GE": 18986852.0,
+  "total_saving_vs_C1C2_pct": 4.230119057815155,
+  "total_area_relative_to_Baseline_pct": 18.78658884160735,
+  "identical_unaffected_resource_counts": {
+    "FP32_ADD": 64.0,
+    "FA": 256.0,
+    "FP32_MUL": 16.0,
+    "SRAM_BIT": 7340032.0,
+    "M12_MUL": 64.0,
+    "FF_BIT": 8120.0
+  },
+  "table": [
+    {
+      "configuration": "Baseline",
+      "total_area_relative_to_Baseline_pct": 100.0,
+      "total_area_saving_vs_Baseline_pct": 0.0,
+      "C3_subsystem_area_relative_to_independent_pct": "N/A",
+      "C3_subsystem_saving_pct": "N/A",
+      "profile": "conditional resident-table implementation; original64-slot/24-kernel C3 method retained"
+    },
+    {
+      "configuration": "C1",
+      "total_area_relative_to_Baseline_pct": 86.53009978925651,
+      "total_area_saving_vs_Baseline_pct": 13.469900210743491,
+      "C3_subsystem_area_relative_to_independent_pct": "N/A",
+      "C3_subsystem_saving_pct": "N/A",
+      "profile": "conditional resident-table implementation; original64-slot/24-kernel C3 method retained"
+    },
+    {
+      "configuration": "C2",
+      "total_area_relative_to_Baseline_pct": 33.08628550514372,
+      "total_area_saving_vs_Baseline_pct": 66.91371449485628,
+      "C3_subsystem_area_relative_to_independent_pct": "N/A",
+      "C3_subsystem_saving_pct": "N/A",
+      "profile": "conditional resident-table implementation; original64-slot/24-kernel C3 method retained"
+    },
+    {
+      "configuration": "C1+C2",
+      "total_area_relative_to_Baseline_pct": 19.616385294400224,
+      "total_area_saving_vs_Baseline_pct": 80.38361470559978,
+      "C3_subsystem_area_relative_to_independent_pct": 100,
+      "C3_subsystem_saving_pct": "N/A",
+      "profile": "conditional resident-table implementation; original64-slot/24-kernel C3 method retained"
+    },
+    {
+      "configuration": "C1+C2+C3",
+      "total_area_relative_to_Baseline_pct": 18.78658884160735,
+      "total_area_saving_vs_Baseline_pct": 81.21341115839265,
+      "C3_subsystem_area_relative_to_independent_pct": 81.5735804831233,
+      "C3_subsystem_saving_pct": 18.42641951687671,
+      "profile": "conditional resident-table implementation; original64-slot/24-kernel C3 method retained"
+    }
+  ]
+}

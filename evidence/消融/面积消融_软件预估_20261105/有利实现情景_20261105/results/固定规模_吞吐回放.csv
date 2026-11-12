@@ -1,0 +1,6 @@
+﻿configuration,min_modeled_capacity_fps,same_workload,shared_memory_bandwidth_B_per_cycle
+Baseline,81.55875357069785,True,256
+C1,146.43524803890017,True,256
+C2,208.10351858186047,True,256
+C1+C2,208.46442156501857,True,256
+C1+C2+C3,152.1767878383578,True,256

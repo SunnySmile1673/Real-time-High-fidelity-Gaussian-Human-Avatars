@@ -1,0 +1,87 @@
+SELECT Baseline (0.5, 0.25, 0.25, 0.5, 16) 11063240.5 63.95493443516525
+SELECT C1 (0.125, 0.25, 0.25, 0.5, 16) 10892036.5 91.92165275215397
+SELECT C2 (0.125, 0.25, 0.25, 0.5, 16) 10880180.5 91.59289472970538
+SELECT C1+C2 (0.125, 0.25, 0.25, 0.5, 16) 10898180.5 91.95404885351867
+SELECT C1+C2+C3 (0.25, 0.25, 0.5, 0.5, 16) 10877168.0 75.40584254221812
+[
+  {
+    "configuration": "Baseline",
+    "relative_area_pct": 100.0,
+    "area_reduction_vs_Baseline_pct": 0.0,
+    "area_proxy_GE": 11063240.5,
+    "network_mul_slots": 32.0,
+    "geometry_mul_slots": 16.0,
+    "pre_mul_slots": 18.0,
+    "physical_kernels": 12.0,
+    "M06_scalar_lanes": 16,
+    "capacity_fps_min": 63.95493443516525,
+    "common_SRAM_KiB": 512,
+    "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+    "sensitivity_relative_area_min_pct": 100.0,
+    "sensitivity_relative_area_max_pct": 100.0
+  },
+  {
+    "configuration": "C1",
+    "relative_area_pct": 98.4524968068804,
+    "area_reduction_vs_Baseline_pct": 1.5475031931195957,
+    "area_proxy_GE": 10892036.5,
+    "network_mul_slots": 8.0,
+    "geometry_mul_slots": 16.0,
+    "pre_mul_slots": 18.0,
+    "physical_kernels": 12.0,
+    "M06_scalar_lanes": 16,
+    "capacity_fps_min": 91.92165275215397,
+    "common_SRAM_KiB": 512,
+    "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+    "sensitivity_relative_area_min_pct": 96.65785355981004,
+    "sensitivity_relative_area_max_pct": 99.549340484684
+  },
+  {
+    "configuration": "C2",
+    "relative_area_pct": 98.3453310989669,
+    "area_reduction_vs_Baseline_pct": 1.654668901033105,
+    "area_proxy_GE": 10880180.5,
+    "network_mul_slots": 8.0,
+    "geometry_mul_slots": 16.0,
+    "pre_mul_slots": 18.0,
+    "physical_kernels": 12.0,
+    "M06_scalar_lanes": 16,
+    "capacity_fps_min": 91.59289472970538,
+    "common_SRAM_KiB": 512,
+    "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+    "sensitivity_relative_area_min_pct": 96.46257179708869,
+    "sensitivity_relative_area_max_pct": 99.52027896121085
+  },
+  {
+    "configuration": "C1+C2",
+    "relative_area_pct": 98.5080320725198,
+    "area_reduction_vs_Baseline_pct": 1.4919679274802036,
+    "area_proxy_GE": 10898180.5,
+    "network_mul_slots": 8.0,
+    "geometry_mul_slots": 16.0,
+    "pre_mul_slots": 18.0,
+    "physical_kernels": 12.0,
+    "M06_scalar_lanes": 16,
+    "capacity_fps_min": 91.95404885351867,
+    "common_SRAM_KiB": 512,
+    "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+    "sensitivity_relative_area_min_pct": 96.72795224390235,
+    "sensitivity_relative_area_max_pct": 99.56440070737455
+  },
+  {
+    "configuration": "C1+C2+C3",
+    "relative_area_pct": 98.31810128325421,
+    "area_reduction_vs_Baseline_pct": 1.681898716745792,
+    "area_proxy_GE": 10877168.0,
+    "network_mul_slots": 16.0,
+    "geometry_mul_slots": 16.0,
+    "pre_mul_slots": 36.0,
+    "physical_kernels": 12.0,
+    "M06_scalar_lanes": 16,
+    "capacity_fps_min": 75.40584254221812,
+    "common_SRAM_KiB": 512,
+    "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+    "sensitivity_relative_area_min_pct": 96.37623733754785,
+    "sensitivity_relative_area_max_pct": 99.51709851867489
+  }
+]

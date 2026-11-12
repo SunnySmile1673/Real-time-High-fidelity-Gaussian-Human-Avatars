@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+/assets/
+/baseline/smpl_model/
+/ours/rtl_v6/IP/

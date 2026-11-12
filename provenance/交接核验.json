@@ -1,0 +1,11 @@
+{
+  "copied_files": 1848,
+  "source_hash_errors": [],
+  "main_python_syntax_errors": [],
+  "paired_psnr_rows_recomputed": 690,
+  "psnr_recompute_errors": [],
+  "missing_asset_hashes": 9,
+  "gpu_experiment_rerun": false,
+  "rtl_simulation_rerun": false,
+  "draft_priority": "paper/DAC论文草稿.docx; no replacement by newer experiment results"
+}

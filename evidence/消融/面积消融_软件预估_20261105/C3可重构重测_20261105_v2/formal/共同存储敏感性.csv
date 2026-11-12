@@ -1,0 +1,21 @@
+﻿additional_common_storage_KiB,area_proxy_GE_per_bit,relative_pct,saving_pct,scope
+0,1.5,81.5735804831233,18.42641951687671,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+0,2,81.5735804831233,18.42641951687671,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+0,3,81.5735804831233,18.42641951687671,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+0,9,81.5735804831233,18.42641951687671,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+128,1.5,86.3060210974033,13.693978902596696,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+128,2,87.3859095663443,12.614090433655704,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+128,3,89.10434284392811,10.895657156071888,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+128,9,94.00476935102198,5.995230648978024,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+512,1.5,92.26541807905332,7.734581920946682,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+512,2,93.51895028636211,6.481049713637884,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+512,3,95.10545391810794,4.894546081892055,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+512,9,98.01739658011655,1.9826034198834526,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+1024,1.5,95.10545391810794,4.894546081892055,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+1024,2,96.06797809393039,3.9320219060696107,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+1024,3,97.1779168685424,2.822083131457598,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+1024,9,98.95233623440629,1.0476637655937115,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+2048,1.5,97.1779168685424,2.822083131457598,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+2048,2,97.7991711168718,2.200828883128193,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+2048,3,98.47194438345606,1.5280556165439358,C3 subsystem plus stated extra common memory; excludes other accelerator logic
+2048,9,99.46084073285832,0.5391592671416834,C3 subsystem plus stated extra common memory; excludes other accelerator logic

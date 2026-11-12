@@ -1,0 +1,284 @@
+{
+  "Baseline": [
+    {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10874036.5,
+      "feasible": false,
+      "reason": "resource load exceeds 60fps budget",
+      "bound_utilization": 1.5685849611188813
+    },
+    {
+      "config": [
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10937104.5,
+      "feasible": false,
+      "reason": "queue replay below60fps",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 46.84833853916502
+        }
+      ]
+    },
+    {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        32
+      ],
+      "area_GE": 10973536.5,
+      "feasible": false,
+      "reason": "resource load exceeds 60fps budget",
+      "bound_utilization": 1.5685849611188813
+    },
+    {
+      "config": [
+        0.125,
+        0.5,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 11016012.5,
+      "feasible": false,
+      "reason": "resource load exceeds 60fps budget",
+      "bound_utilization": 1.5685849611188813
+    },
+    {
+      "config": [
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        32
+      ],
+      "area_GE": 11036604.5,
+      "feasible": false,
+      "reason": "queue replay below60fps",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 53.31806326727673
+        }
+      ]
+    },
+    {
+      "config": [
+        0.5,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 11063240.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 63.9676101906296
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 63.95493443516525
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 63.99874629665533
+        }
+      ],
+      "required_playout_offset_ms": 39.937114,
+      "bom": {
+        "M04_NETWORK_MUL": 32.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 199.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 4396.0,
+        "FA": 256.0
+      }
+    }
+  ],
+  "C1": [
+    {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10892036.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 91.92360823658774
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 91.93003588154751
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 91.92165275215397
+        }
+      ],
+      "required_playout_offset_ms": 32.85329,
+      "bom": {
+        "M04_NETWORK_MUL": 8.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 175.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 7396.0,
+        "FA": 256.0
+      }
+    }
+  ],
+  "C2": [
+    {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10880180.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 91.59351793599568
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 91.603040721299
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 91.59289472970538
+        }
+      ],
+      "required_playout_offset_ms": 104.145822,
+      "bom": {
+        "M04_NETWORK_MUL": 8.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 175.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 5420.0,
+        "FA": 256.0
+      }
+    }
+  ],
+  "C1+C2": [
+    {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10898180.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 91.9556001220265
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 91.962368428507
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 91.95404885351867
+        }
+      ],
+      "required_playout_offset_ms": 79.67191,
+      "bom": {
+        "M04_NETWORK_MUL": 8.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 175.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 8420.0,
+        "FA": 256.0
+      }
+    }
+  ],
+  "C1+C2+C3": [
+    {
+      "config": [
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        16
+      ],
+      "area_GE": 10877168.0,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 76.32512336046538
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 75.40584254221812
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 75.61382035228837
+        }
+      ],
+      "required_playout_offset_ms": 78.78071,
+      "bom": {
+        "M04_SHARED_MUL": 16.0,
+        "FP32_ADD": 152.0,
+        "FP32_MUL": 60.0,
+        "M10_MUL": 48.0,
+        "M12_MUL": 80.0,
+        "M10_EXTRA_ROUNDER": 24.0,
+        "M12_EXTRA_ROUNDER": 8.0,
+        "MUX_BIT": 6272.0,
+        "FF_BIT": 9188.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FA": 256.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Compact_Gate validation 0 27.799085187179244
+QUALITY Compact_Gate validation 25 28.051317043186156
+QUALITY Compact_Gate test 0 28.34840541697773
+QUALITY Compact_Gate test 25 28.17192915233943
+QUALITY Compact_Gate test 50 28.721251035305432
+QUALITY Compact_Gate test 75 30.004276344140003
+QUALITY Compact_Gate test 100 28.484542498671196
+TIMING Compact_Gate frontend 0 1.9605405554175377
+TIMING Compact_Gate frontend 1 1.997484551742673
+TIMING Compact_Gate frontend 2 2.0265059284865856
+TIMING Compact_Gate frontend 3 1.977212730795145
+TIMING Compact_Gate frontend 4 1.9767587408423424
+TIMING Compact_Gate frontend 5 1.9857477638870478
+TIMING Compact_Gate frontend 6 1.9802707955241203
+TIMING Compact_Gate rgb 0 2.7073290161788464
+TIMING Compact_Gate rgb 1 2.6860430650413036
+TIMING Compact_Gate rgb 2 2.6960987355560064
+TIMING Compact_Gate rgb 3 2.7145901061594486
+TIMING Compact_Gate rgb 4 2.7033996302634478
+TIMING Compact_Gate rgb 5 2.69182544760406
+TIMING Compact_Gate rgb 6 2.683451345190406
+COMPLETE_CONFIG Compact_Gate 371.2772039090651

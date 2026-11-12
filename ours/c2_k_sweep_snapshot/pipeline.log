@@ -1,0 +1,25 @@
+START black_skirt_K1
+SKIP_COMPLETE black_skirt_K1
+START black_skirt_K2
+DONE black_skirt_K2
+START black_skirt_K4
+DONE black_skirt_K4
+START black_skirt_K6
+DONE black_skirt_K6
+START black_skirt_K8
+DONE black_skirt_K8
+START black_skirt_K10
+DONE black_skirt_K10
+START white_jacket_K1
+DONE white_jacket_K1
+START white_jacket_K2
+DONE white_jacket_K2
+START white_jacket_K4
+DONE white_jacket_K4
+START white_jacket_K6
+DONE white_jacket_K6
+START white_jacket_K8
+DONE white_jacket_K8
+START white_jacket_K10
+DONE white_jacket_K10
+ALL_PURE_TEMPORAL_COMPLETE

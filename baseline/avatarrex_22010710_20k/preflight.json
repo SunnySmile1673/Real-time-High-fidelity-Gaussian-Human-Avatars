@@ -1,0 +1,23 @@
+{
+  "ready": true,
+  "training_started": false,
+  "data_dir": "/root/autodl-tmp/experiment_data/datasets/avatarrex_22010710",
+  "config": "/root/autodl-tmp/code/baseline/avatarrex_22010710_20k/config.yaml",
+  "stats": {
+    "train": {
+      "expected_pairs": 2000,
+      "missing_files": 0,
+      "documented_missing_files": 0,
+      "examples": [],
+      "actual_pairs": 2000
+    },
+    "test": {
+      "expected_pairs": 500,
+      "missing_files": 0,
+      "documented_missing_files": 0,
+      "examples": [],
+      "actual_pairs": 500
+    }
+  },
+  "errors": []
+}

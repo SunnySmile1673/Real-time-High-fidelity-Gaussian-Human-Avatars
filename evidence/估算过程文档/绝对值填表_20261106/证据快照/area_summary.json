@@ -1,0 +1,321 @@
+{
+  "cases": {
+    "Baseline": {
+      "config": [
+        0.5,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 11063240.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 63.9676101906296
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 63.95493443516525
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 63.99874629665533
+        }
+      ],
+      "required_playout_offset_ms": 39.937114,
+      "bom": {
+        "M04_NETWORK_MUL": 32.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 199.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 4396.0,
+        "FA": 256.0
+      }
+    },
+    "C1": {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10892036.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 91.92360823658774
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 91.93003588154751
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 91.92165275215397
+        }
+      ],
+      "required_playout_offset_ms": 32.85329,
+      "bom": {
+        "M04_NETWORK_MUL": 8.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 175.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 7396.0,
+        "FA": 256.0
+      }
+    },
+    "C2": {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10880180.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 91.59351793599568
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 91.603040721299
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 91.59289472970538
+        }
+      ],
+      "required_playout_offset_ms": 104.145822,
+      "bom": {
+        "M04_NETWORK_MUL": 8.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 175.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 5420.0,
+        "FA": 256.0
+      }
+    },
+    "C1+C2": {
+      "config": [
+        0.125,
+        0.25,
+        0.25,
+        0.5,
+        16
+      ],
+      "area_GE": 10898180.5,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 91.9556001220265
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 91.962368428507
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 91.95404885351867
+        }
+      ],
+      "required_playout_offset_ms": 79.67191,
+      "bom": {
+        "M04_NETWORK_MUL": 8.0,
+        "M04_GEO_SERIAL_MUL": 16.0,
+        "FP32_ADD": 175.0,
+        "FP32_MUL": 46.0,
+        "M10_MUL": 72.0,
+        "M12_MUL": 88.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FF_BIT": 8420.0,
+        "FA": 256.0
+      }
+    },
+    "C1+C2+C3": {
+      "config": [
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        16
+      ],
+      "area_GE": 10877168.0,
+      "feasible": true,
+      "reason": "",
+      "checks": [
+        {
+          "seed": 1,
+          "capacity_fps": 76.32512336046538
+        },
+        {
+          "seed": 17,
+          "capacity_fps": 75.40584254221812
+        },
+        {
+          "seed": 257,
+          "capacity_fps": 75.61382035228837
+        }
+      ],
+      "required_playout_offset_ms": 78.78071,
+      "bom": {
+        "M04_SHARED_MUL": 16.0,
+        "FP32_ADD": 152.0,
+        "FP32_MUL": 60.0,
+        "M10_MUL": 48.0,
+        "M12_MUL": 80.0,
+        "M10_EXTRA_ROUNDER": 24.0,
+        "M12_EXTRA_ROUNDER": 8.0,
+        "MUX_BIT": 6272.0,
+        "FF_BIT": 9188.0,
+        "FIFO_REGISTER_BIT": 79684.0,
+        "SRAM_BIT": 4293304.0,
+        "FA": 256.0
+      }
+    }
+  },
+  "normalization": "Baseline=100% for whole modeled accelerator area",
+  "common_logical_B_per_cycle": 256,
+  "pre_profile_per_full_update": {
+    "mul": 5280000,
+    "add": 5060000,
+    "other": 0,
+    "bytes": 45720000,
+    "ops": 17,
+    "mm": 5
+  },
+  "source_trace_class": "prior measured1001-frame traces; repeated counts already verified; macro stages regrouped for rough area sizing",
+  "assumptions": {
+    "granularity": "M04 network8 slots, geometry8 slots/engine; PRE18mul+15add tiles; kernel6-engine tiles; all cases use same choices",
+    "network_format": "same16-bit multiplier service hypothesis for teacher/student; original FP32 traces provide work counts, not quality validation of quantized deployment",
+    "memory": "common512KiB banked scratch SRAM including64KiB weight tile,128-Gaussian temporal working windows and shared384 metadata; full models/bank/large caches external",
+    "bandwidth": "256 logical B/cycle uniformly; not measured DRAM bandwidth",
+    "common_blocks": "explicit M06 variable math pool,8-pair skeleton engine,16-lane composite,integer compare/prefix/list logic,control bits; all costs explicit not fixed area fraction",
+    "capacity": "three seeds1/17/257; order all candidates by central proxy, reject bottleneck bound then run1001-frame dependency queues until first feasible",
+    "sensitivity": "fixed central sized resources; FA/FF/MUX/SRAM and common scratch capacity varied in243 scenes; not confidence intervals",
+    "macro_order": "network then interpolation/Basis then remaining frontend; current full/predicted frame anchor peak preserved via full_calls and lookahead, fine operator interleaving approximated"
+  },
+  "coefficients": {
+    "M04_NETWORK_MUL": 5328.0,
+    "M04_GEO_SERIAL_MUL": 6318.0,
+    "M04_SHARED_MUL": 6522.0,
+    "FP32_MUL": 9882.0,
+    "M10_MUL": 2666.0,
+    "M12_MUL": 3446.0,
+    "FP32_ADD": 2555.5,
+    "M10_EXTRA_ROUNDER": 209.5,
+    "M12_EXTRA_ROUNDER": 234.5,
+    "MUX_BIT": 3,
+    "FF_BIT": 6,
+    "FIFO_REGISTER_BIT": 9,
+    "SRAM_BIT": 2,
+    "FA": 12.5,
+    "AND": 1.5
+  },
+  "table": [
+    {
+      "configuration": "Baseline",
+      "relative_area_pct": 100.0,
+      "area_reduction_vs_Baseline_pct": 0.0,
+      "area_proxy_GE": 11063240.5,
+      "network_mul_slots": 32.0,
+      "geometry_mul_slots": 16.0,
+      "pre_mul_slots": 18.0,
+      "physical_kernels": 12.0,
+      "M06_scalar_lanes": 16,
+      "capacity_fps_min": 63.95493443516525,
+      "common_SRAM_KiB": 512,
+      "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+      "sensitivity_relative_area_min_pct": 100.0,
+      "sensitivity_relative_area_max_pct": 100.0
+    },
+    {
+      "configuration": "C1",
+      "relative_area_pct": 98.4524968068804,
+      "area_reduction_vs_Baseline_pct": 1.5475031931195957,
+      "area_proxy_GE": 10892036.5,
+      "network_mul_slots": 8.0,
+      "geometry_mul_slots": 16.0,
+      "pre_mul_slots": 18.0,
+      "physical_kernels": 12.0,
+      "M06_scalar_lanes": 16,
+      "capacity_fps_min": 91.92165275215397,
+      "common_SRAM_KiB": 512,
+      "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+      "sensitivity_relative_area_min_pct": 96.65785355981004,
+      "sensitivity_relative_area_max_pct": 99.549340484684
+    },
+    {
+      "configuration": "C2",
+      "relative_area_pct": 98.3453310989669,
+      "area_reduction_vs_Baseline_pct": 1.654668901033105,
+      "area_proxy_GE": 10880180.5,
+      "network_mul_slots": 8.0,
+      "geometry_mul_slots": 16.0,
+      "pre_mul_slots": 18.0,
+      "physical_kernels": 12.0,
+      "M06_scalar_lanes": 16,
+      "capacity_fps_min": 91.59289472970538,
+      "common_SRAM_KiB": 512,
+      "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+      "sensitivity_relative_area_min_pct": 96.46257179708869,
+      "sensitivity_relative_area_max_pct": 99.52027896121085
+    },
+    {
+      "configuration": "C1+C2",
+      "relative_area_pct": 98.5080320725198,
+      "area_reduction_vs_Baseline_pct": 1.4919679274802036,
+      "area_proxy_GE": 10898180.5,
+      "network_mul_slots": 8.0,
+      "geometry_mul_slots": 16.0,
+      "pre_mul_slots": 18.0,
+      "physical_kernels": 12.0,
+      "M06_scalar_lanes": 16,
+      "capacity_fps_min": 91.95404885351867,
+      "common_SRAM_KiB": 512,
+      "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+      "sensitivity_relative_area_min_pct": 96.72795224390235,
+      "sensitivity_relative_area_max_pct": 99.56440070737455
+    },
+    {
+      "configuration": "C1+C2+C3",
+      "relative_area_pct": 98.31810128325421,
+      "area_reduction_vs_Baseline_pct": 1.681898716745792,
+      "area_proxy_GE": 10877168.0,
+      "network_mul_slots": 16.0,
+      "geometry_mul_slots": 16.0,
+      "pre_mul_slots": 36.0,
+      "physical_kernels": 12.0,
+      "M06_scalar_lanes": 16,
+      "capacity_fps_min": 75.40584254221812,
+      "common_SRAM_KiB": 512,
+      "scope": "accelerator logic plus modeled onchip memories; uncalibrated software estimate",
+      "sensitivity_relative_area_min_pct": 96.37623733754785,
+      "sensitivity_relative_area_max_pct": 99.51709851867489
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Model Technology ModelSim SE-64 vlog 10.7 Compiler 2017.12 Dec  7 2017
+Start time: 14:04:20 on Nov 09,2026
+vlog -vlog01compat M04/m04_array.v M04/m04_coeff_decoder.v M04/m04_dot8.v M04/m04_fifo.v M04/m04_fp32_add.v M04/m04_geometry.v M04/m04_geometry_engine.v M04/m04_iter.v M04/m04_mul_slot.v M04/m04_network.v M04/m04_transport.v M04/verification/tb_geometry_select.v 
+-- Compiling module m04_array
+-- Compiling module m04_coeff_decoder
+-- Compiling module m04_dot8
+-- Compiling module m04_fifo
+-- Compiling module m04_fp32_add
+-- Compiling module m04_geometry
+-- Compiling module m04_geometry_engine
+-- Compiling module m04_iter
+-- Compiling module m04_mul_slot
+-- Compiling module m04_network
+-- Compiling module m04_transport
+-- Compiling module tb_geometry_select
+
+Top level modules:
+	m04_array
+	m04_coeff_decoder
+	tb_geometry_select
+End time: 14:04:20 on Nov 09,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

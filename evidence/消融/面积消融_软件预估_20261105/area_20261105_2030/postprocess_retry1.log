@@ -1,0 +1,15 @@
+MODEL_START Baseline
+MODEL_FRAME Baseline 0
+MODEL_FRAME Baseline 250
+MODEL_FRAME Baseline 500
+MODEL_FRAME Baseline 750
+MODEL_FRAME Baseline 1000
+MODEL_START C1
+MODEL_FRAME C1 0
+MODEL_FRAME C1 250
+Traceback (most recent call last):
+  File "/tmp/area_20261105_2030/postprocess.py", line 6, in <module>
+    subprocess.run([sys.executable,'-u',str(R/script),'--out',str(R/'formal')],check=True)
+  File "/root/miniconda3/envs/mmlphuman/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/resource_model.py', '--out', '/tmp/area_20261105_2030/formal']' died with <Signals.SIGTERM: 15>.

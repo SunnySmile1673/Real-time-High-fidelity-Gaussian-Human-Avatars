@@ -1,0 +1,186 @@
+[
+  {
+    "matches": [
+      {
+        "LineNumber": 2,
+        "Line": "module m04_array #(parameter M08_SHARED_CMP_ENABLE=0)("
+      },
+      {
+        "LineNumber": 17,
+        "Line": " generate if(M08_SHARED_CMP_ENABLE!=0)begin:unsupported"
+      },
+      {
+        "LineNumber": 18,
+        "Line": "  M04_SHARED_COMPARISON_IS_NOT_IMPLEMENTED illegal_configuration();"
+      },
+      {
+        "LineNumber": 46,
+        "Line": " wire geometry=owner_valid&&owner;"
+      }
+    ],
+    "sha256": "56CB535C05F62F0F708F2BBCA882C88A6DB69A3AF6DF950C2DE3ADE466B9601F",
+    "path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\交付包\\v11_gate30_shared384_r03_20261103\\DC_RTL\\M04\\m04_array.v"
+  },
+  {
+    "matches": [
+      {
+        "LineNumber": 81,
+        "Line": "// Signed 16-bit block mantissa, value = signed(h) * 2^(shared_exp-141)."
+      },
+      {
+        "LineNumber": 82,
+        "Line": "// Shared exponents occupy existing unused metadata bytes, not data words."
+      },
+      {
+        "LineNumber": 84,
+        "Line": " input [31:0] a;input [7:0] shared_exp;"
+      },
+      {
+        "LineNumber": 87,
+        "Line": "  n=shared_exp-a[30:23]+9;m={8'b0,(a[30:23]!=0),a[22:0]};v=0;guard=0;sticky=0;"
+      },
+      {
+        "LineNumber": 95,
+        "Line": " input [15:0] h;input [7:0] shared_exp;"
+      },
+      {
+        "LineNumber": 100,
+        "Line": "  frac={16'b0,mag}<<(23-top);e=shared_exp-14+top;"
+      }
+    ],
+    "sha256": "5063D01C2E617423473E84D85ED3530F57A97ECA1CD5DD1EEAFDC1B5080947EC",
+    "path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\交付包\\v11_gate30_shared384_r03_20261103\\DC_RTL\\M04\\m04_mul_slot.v"
+  },
+  {
+    "matches": [
+      {
+        "LineNumber": 102,
+        "Line": "// Signed 16-bit block mantissa, value = signed(h) * 2^(shared_exp-141)."
+      },
+      {
+        "LineNumber": 103,
+        "Line": "// Shared exponents occupy existing unused metadata bytes, not data words."
+      },
+      {
+        "LineNumber": 105,
+        "Line": " input [31:0] a;input [7:0] shared_exp;"
+      },
+      {
+        "LineNumber": 108,
+        "Line": "  n=shared_exp-a[30:23]+9;m={8'b0,(a[30:23]!=0),a[22:0]};v=0;guard=0;sticky=0;"
+      },
+      {
+        "LineNumber": 116,
+        "Line": " input [15:0] h;input [7:0] shared_exp;"
+      },
+      {
+        "LineNumber": 121,
+        "Line": "  frac={16'b0,mag}<<(23-top);e=shared_exp-14+top;"
+      },
+      {
+        "LineNumber": 354,
+        "Line": " reg [7:0] state;reg kernel_mode,pre_pending,pre_announced,empty_announced;"
+      },
+      {
+        "LineNumber": 406,
+        "Line": " assign pre_active=state>=10&&state<=17;assign kernel_active=kernel_mode;"
+      },
+      {
+        "LineNumber": 440,
+        "Line": "   .in_valid(i0905_valid[g]&&kernel_mode&&!stop_kernel_accept&&!flushing&&!flush_valid),.in_ready(qinput_ready[g]),.in_data(i0905_payload[g*224+:224]),"
+      },
+      {
+        "LineNumber": 442,
+        "Line": "  assign i0905_ready[g]=qinput_ready[g]&&kernel_mode&&!stop_kernel_accept&&!flushing&&!flush_valid;"
+      },
+      {
+        "LineNumber": 455,
+        "Line": "  .enable(kernel_mode&&!stop_kernel_accept&&!flushing&&!flush_valid),.pre_active(pre_active),.pmce(pmce),.pace(pace),"
+      },
+      {
+        "LineNumber": 475,
+        "Line": " wire l2_lookup=0&&state==0&&kernel_mode&&miss_valid&&!gcv&&!(pcv&&pcr)&&lane_status[miss_lane]==0&&!flushing&&!flush_valid;"
+      },
+      {
+        "LineNumber": 484,
+        "Line": " generate if(0)begin:shared_parameter_cache"
+      },
+      {
+        "LineNumber": 563,
+        "Line": "  else if(!0&&state==0&&kernel_mode&&miss_valid&&!gcv&&!(pcv&&pcr))begin rv=1;rp=req(ctx_cmd[miss_ctx],txn,0,14,ctx_kernel[miss_ctx]+{44'b0,qp[miss_lane][175:160],4'b0},16);end"
+      },
+      {
+        "LineNumber": 571,
+        "Line": "   state<=0;kernel_mode<=0;pre_pending<=0;pre_announced<=0;empty_announced<=0;ctx_valid<=0;ctx_failed<=0;error_pending<=0;"
+      }
+    ],
+    "sha256": "B6A2B9881EE579D001E8142673009E57A5A0069B9F64563D9CB6C07C06540F58",
+    "path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\交付包\\v11_gate30_shared384_r03_20261103\\DC_RTL\\M05\\m05_array.v"
+  },
+  {
+    "matches": [
+      {
+        "LineNumber": 2,
+        "Line": "module m05_precision_mul #(parameter M=12,parameter SHARED=0)("
+      },
+      {
+        "LineNumber": 3,
+        "Line": " input wire clk,rst_n,ce,kernel_mode,input wire[31:0]a,b,output wire[31:0]y);"
+      },
+      {
+        "LineNumber": 82,
+        "Line": "// Signed 16-bit block mantissa, value = signed(h) * 2^(shared_exp-141)."
+      },
+      {
+        "LineNumber": 83,
+        "Line": "// Shared exponents occupy existing unused metadata bytes, not data words."
+      },
+      {
+        "LineNumber": 85,
+        "Line": " input [31:0] a;input [7:0] shared_exp;"
+      },
+      {
+        "LineNumber": 88,
+        "Line": "  n=shared_exp-a[30:23]+9;m={8'b0,(a[30:23]!=0),a[22:0]};v=0;guard=0;sticky=0;"
+      },
+      {
+        "LineNumber": 96,
+        "Line": " input [15:0] h;input [7:0] shared_exp;"
+      },
+      {
+        "LineNumber": 101,
+        "Line": "  frac={16'b0,mag}<<(23-top);e=shared_exp-14+top;"
+      },
+      {
+        "LineNumber": 249,
+        "Line": " localparam P=SHARED?23:M;"
+      },
+      {
+        "LineNumber": 280,
+        "Line": " wire[31:0]qa=(SHARED&&!kernel_mode)?a:quantize(a);"
+      },
+      {
+        "LineNumber": 281,
+        "Line": " wire[31:0]qb=(SHARED&&!kernel_mode)?b:quantize(b);"
+      },
+      {
+        "LineNumber": 286,
+        "Line": " reg[31:0]shared_y;"
+      },
+      {
+        "LineNumber": 288,
+        "Line": " // Isolate the added narrow rounder while a shared slot carries PRE."
+      },
+      {
+        "LineNumber": 290,
+        "Line": " wire narrow_active=(!SHARED)||narrow2;"
+      },
+      {
+        "LineNumber": 308,
+        "Line": "  narrow1<=kernel_mode;narrow2<=narrow1;"
+      }
+    ],
+    "sha256": "B93D8E7D567C7F0D2C9542C01948E773AD766B25860B2FE8706E51833678571A",
+    "path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\交付包\\v11_gate30_shared384_r03_20261103\\DC_RTL\\M05\\m05_precision_mul.v"
+  }
+]

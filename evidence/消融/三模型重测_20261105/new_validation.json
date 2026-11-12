@@ -1,0 +1,14 @@
+{
+  "production_kernel_vectors": 24771,
+  "kernel_exact_matches": 24771,
+  "ABC_LUT_values": 65536,
+  "ABC_LUT_matches": true,
+  "cycle_event_known_case": {
+    "compute": 28,
+    "memory": 6,
+    "setup": 4,
+    "total": 38
+  },
+  "cycle_validation_scope": "arithmetic/formula unit check only, not RTL cycle-by-cycle alignment",
+  "RGB_scope": "new approximate RGB accumulator has no full RTL verification"
+}

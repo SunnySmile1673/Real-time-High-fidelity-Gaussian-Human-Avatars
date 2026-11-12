@@ -1,0 +1,12 @@
+FIT_BANK white_jacket_K4 frames0..1399 original MLP
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY white_jacket_K4 validation 0 35.315364627123856
+QUALITY white_jacket_K4 validation 25 34.40536878256524
+QUALITY white_jacket_K4 test 0 35.23415009187595
+QUALITY white_jacket_K4 test 25 32.14484304269127
+QUALITY white_jacket_K4 test 50 31.960087106776115
+QUALITY white_jacket_K4 test 75 29.374471110227958
+QUALITY white_jacket_K4 test 100 33.57237935678116
+COMPLETE white_jacket_K4 32.525465604475094

@@ -1,0 +1,339 @@
+{
+  "summary": [
+    {
+      "person": "black_skirt",
+      "K": 1,
+      "psnr": 28.913294371697166,
+      "flop": 233806668,
+      "mac": 114314000,
+      "full_calls": 101,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 0
+    },
+    {
+      "person": "black_skirt",
+      "K": 2,
+      "psnr": 28.707207170925372,
+      "flop": 121773369.21782178,
+      "mac": 58835306.93069307,
+      "full_calls": 51,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 1
+    },
+    {
+      "person": "black_skirt",
+      "K": 4,
+      "psnr": 28.216699616838387,
+      "flop": 64669533.32673267,
+      "mac": 31095960.396039605,
+      "full_calls": 26,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 3
+    },
+    {
+      "person": "black_skirt",
+      "K": 6,
+      "psnr": 27.611357336438452,
+      "flop": 43206827.97029703,
+      "mac": 20709333.069306932,
+      "full_calls": 17,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 4
+    },
+    {
+      "person": "black_skirt",
+      "K": 8,
+      "psnr": 27.3685642918184,
+      "flop": 33667847.811881185,
+      "mac": 16093054.257425742,
+      "full_calls": 13,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 5
+    },
+    {
+      "person": "black_skirt",
+      "K": 10,
+      "psnr": 26.915962465546027,
+      "flop": 28898357.73267327,
+      "mac": 13784914.851485148,
+      "full_calls": 11,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 6
+    },
+    {
+      "person": "white_jacket",
+      "K": 1,
+      "psnr": 34.14390971502245,
+      "flop": 233806668,
+      "mac": 114314000,
+      "full_calls": 101,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 0
+    },
+    {
+      "person": "white_jacket",
+      "K": 2,
+      "psnr": 33.38225866327291,
+      "flop": 121773369.21782178,
+      "mac": 58835306.93069307,
+      "full_calls": 51,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 1
+    },
+    {
+      "person": "white_jacket",
+      "K": 4,
+      "psnr": 32.525465604475094,
+      "flop": 64669533.32673267,
+      "mac": 31095960.396039605,
+      "full_calls": 26,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 3
+    },
+    {
+      "person": "white_jacket",
+      "K": 6,
+      "psnr": 31.619441196725273,
+      "flop": 43206827.97029703,
+      "mac": 20709333.069306932,
+      "full_calls": 17,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 4
+    },
+    {
+      "person": "white_jacket",
+      "K": 8,
+      "psnr": 31.004529100598415,
+      "flop": 33667847.811881185,
+      "mac": 16093054.257425742,
+      "full_calls": 13,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 5
+    },
+    {
+      "person": "white_jacket",
+      "K": 10,
+      "psnr": 30.472763391200058,
+      "flop": 28898357.73267327,
+      "mac": 13784914.851485148,
+      "full_calls": 11,
+      "bone_calls": 101,
+      "finite": true,
+      "test_frames": 101,
+      "validation_frames": 37,
+      "stability_frames": 1001,
+      "lookahead": 6
+    }
+  ],
+  "protocol": [
+    [
+      "范围",
+      "仅创新点2",
+      "保留Baseline原始300个MLP，共91017000参数；禁止实例化Student，不加载a128/a40学生、重心化系数、Adapter或门控。a128不参与本次链路。"
+    ],
+    [
+      "K扫描",
+      "1/2/4/6/8/10",
+      "K1为直接官方Baseline RGB质量与共同参考方程计数；K>1均仅时间更新；所有K提前固定，不按PSNR挑选。"
+    ],
+    [
+      "计算量",
+      "MFLOP/帧",
+      "101帧测试段所有输出帧的总前端浮点方程等价量均值÷10^6，包含完整更新、未来锚点预计算、骨骼和预测，不含RGB光栅化、GT指标或离线拟合。不是仅网络算量，不代表GPU指令。"
+    ],
+    [
+      "统一计数",
+      "两人物同一脚本",
+      "相同未融合方程Counter；Numba FK21668 FLOP/次，残差SO3每关节每锚点120 FLOP补计。避免历史两批计数版本混用。"
+    ],
+    [
+      "质量",
+      "PSNR dB",
+      "对各自相机原分辨率渲染，与去畸变GT、mask>128白背景比较；每帧先算MSE→PSNR再取101帧算术平均。验证1400..1436单列。"
+    ],
+    [
+      "拟合",
+      "每K单独bank",
+      "仅原始教师网络输出拟合；0..1399、ridge0.0005、INT8残差bank、FP32缓存。每个K使用独立bank，不把K4 bank复用于其他K。"
+    ],
+    [
+      "稳定性",
+      "每配置1001帧",
+      "900..1900连续输出有限值、20000高斯、前视检查；每个配置完整网络更新次数应为floor(1000/K)+1。"
+    ],
+    [
+      "开发范围",
+      "开发复测",
+      "原始教师已训练0..1900姿态，bank只用0..1399；不称独立未见姿态测试。"
+    ],
+    [
+      "前视",
+      "保留V11融合调度",
+      "K2/4/6/8/10允许上限分别2/3/4/5/6帧，实际前视逐帧记录；K1无前视。吞吐与交互响应延迟不同。"
+    ],
+    [
+      "精度",
+      "FP32",
+      "网络及缓存FP32 highest，TF32关闭，4线程/1interop；残差bank INT8、姿态差分10位、预测XYZ16位的原算法量化保持。"
+    ],
+    [
+      "本次指标",
+      "PSNR和算量",
+      "本次未重新测FPS、LPIPS、SSIM或功耗；不将历史联合链路性能当成本次纯创新点2性能。硬件未测。"
+    ]
+  ],
+  "sources": [
+    [
+      "black_skirt",
+      1,
+      "创新点2\\仅创新点2_black_skirt_K1.json",
+      "91f0b5e6b01ff90d4219404bbd2a7f82b760058df40299a0c6168df4523e29ad",
+      "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      "不适用",
+      "不适用"
+    ],
+    [
+      "black_skirt",
+      2,
+      "创新点2\\仅创新点2_black_skirt_K2.json",
+      "3614d066ee49ed0fc38eee045425433f40b9972cef12343dc1984ad48f9e9d15",
+      "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      2,
+      "6cf6525472bc69edbf41bf9069e7328d21d0415345ac8a18adea5ecbf899ef82"
+    ],
+    [
+      "black_skirt",
+      4,
+      "创新点2\\仅创新点2_black_skirt_K4.json",
+      "b9d15fe7b8adbb0e91cd896677c7c9d8024db6b3be4f6a876ed2d51d6f9c065d",
+      "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      4,
+      "669d2246b62d74813f981cbe19a1d3e852d997f653f63a4c3e88f6f4d7ef7723"
+    ],
+    [
+      "black_skirt",
+      6,
+      "创新点2\\仅创新点2_black_skirt_K6.json",
+      "62917259356f604e408ae2c67aefbb3a4d1ccd4409a39b4e2d88ecd84a6e4388",
+      "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      6,
+      "0eb4203b8fb3e6178247eaa6b16cc67fa33c3c35a15ede8a4133a3013f43ffff"
+    ],
+    [
+      "black_skirt",
+      8,
+      "创新点2\\仅创新点2_black_skirt_K8.json",
+      "1afdd99de7d51cbcdf248c1d13125a744b51bea13fceb91d306a68de464949f4",
+      "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      8,
+      "1ba1ebc9cd286c153c852b24656cdc0f9626442ed9166060d47e33dd7376b1aa"
+    ],
+    [
+      "black_skirt",
+      10,
+      "创新点2\\仅创新点2_black_skirt_K10.json",
+      "6299d1ed8222c117520b888cfa06732f92bedc6b752befeb7bd1c8d80452a244",
+      "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      10,
+      "7c4595ba3d1fc38c7eb76dc3e7ab8aef21679676ebc8941b7fcf284ff7c1c6cb"
+    ],
+    [
+      "white_jacket",
+      1,
+      "创新点2\\仅创新点2_white_jacket_K1.json",
+      "5f8f37dc88444c2c6c5cbfe5ba53c8ced4a2b5cffe66f682bd568807f67a2934",
+      "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      "不适用",
+      "不适用"
+    ],
+    [
+      "white_jacket",
+      2,
+      "创新点2\\仅创新点2_white_jacket_K2.json",
+      "ed7f28e45b504e2397948c7fcf5d19d24d9a804ee45f897c83b880be827231d3",
+      "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      2,
+      "09c24514437e83881a569e189d9e836ba272d568a0cc11ce39139e8b4364422e"
+    ],
+    [
+      "white_jacket",
+      4,
+      "创新点2\\仅创新点2_white_jacket_K4.json",
+      "7f24676b21ac0be996ee6a254625af283466c19f2896271dc0e7a6d73b39b68a",
+      "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      4,
+      "2b026417a6bb8c6abdb8becb47d5a4ca0ff2a170b6ecb203794d2b5fc1adf01f"
+    ],
+    [
+      "white_jacket",
+      6,
+      "创新点2\\仅创新点2_white_jacket_K6.json",
+      "ec8bcf12b174e6e07421a6f96995b32431eebbfb762a4b9d9ae60306b26a0f2f",
+      "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      6,
+      "cc918c4a37a5cd38ed797ed519df60ca3d5c788911029ae3c76a840792cbe3e4"
+    ],
+    [
+      "white_jacket",
+      8,
+      "创新点2\\仅创新点2_white_jacket_K8.json",
+      "61522188827c8ffbd285fc66a7f085f1bfe7b02a31ef84f47dd52473d32e80e0",
+      "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      8,
+      "e3734b586070d15d92431deca030ffa3f54ba95bc3f3bad2dbc838a6b9399fe9"
+    ],
+    [
+      "white_jacket",
+      10,
+      "创新点2\\仅创新点2_white_jacket_K10.json",
+      "45b846b86ad80eb977612938c60970a321076a62a17115257b1f642b96e08a3e",
+      "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      10,
+      "c9732b4d2d55ff279e02106f4595fd894abd79d080cb5ca1213151a15d8cd846"
+    ]
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "ProcessId": 5452,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 11964,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 5412,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 6840,
+    "Before": 65535,
+    "After": 3,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 31332,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 16160,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 38492,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 18092,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 17468,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 10748,
+    "Before": 65535,
+    "After": 12,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 40720,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 17960,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 17000,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  },
+  {
+    "ProcessId": 34400,
+    "Before": 4294967295,
+    "After": 4294967280,
+    "Scope": "Current v6 simulation only"
+  }
+]

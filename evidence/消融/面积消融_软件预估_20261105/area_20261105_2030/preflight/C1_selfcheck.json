@@ -1,0 +1,42 @@
+{
+  "1": {
+    "frames": 1,
+    "finite": true,
+    "sha256": "45d16326f63bee6d1ee599881db259cf8ecd6b03962ea35509a3169f4b855cee"
+  },
+  "2": {
+    "frames": 2,
+    "finite": true,
+    "sha256": "2c1ab8242021ddb30d732a2c22985b51011c0cbf7a8c8a5fe9a5cabf93d678d0"
+  },
+  "3": {
+    "frames": 3,
+    "finite": true,
+    "sha256": "07665b70bda0823e267a1f85173ebc7570bc9be48afd0a35670dfa74f7bc4db8"
+  },
+  "5": {
+    "frames": 5,
+    "finite": true,
+    "sha256": "29f916d8d2efa492a989f517853fd351d18256c56383a07667e83e4317fbc0e1"
+  },
+  "7": {
+    "frames": 7,
+    "finite": true,
+    "sha256": "3f401a71acfb6097e9c03237da9d728a72c85cd1f98b3d4e64fc9350b0e79898"
+  },
+  "20": {
+    "frames": 20,
+    "finite": true,
+    "sha256": "80e636aa2d6fea43d51709373212e58fe8d8329d6ed4482496e5e8a835365f66"
+  },
+  "gate_extremes": {
+    "all_on": {
+      "active": 300,
+      "max_abs": 0.0
+    },
+    "all_off": {
+      "active": 0,
+      "max_abs": 0.0
+    }
+  }
+}

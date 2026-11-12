@@ -1,0 +1,7 @@
+SEARCH dedicated 64 81
+SEARCH dedicated 128 81
+SEARCH dedicated 256 81
+SEARCH reconfigurable 64 9
+SEARCH reconfigurable 128 9
+SEARCH reconfigurable 256 9
+AREA_RESULT {"relative_area_pct": 81.5735804831233, "area_saving_pct": 18.426419516876706, "sensitivity_saving_pct": [16.358204375613163, 20.431419267417617]}

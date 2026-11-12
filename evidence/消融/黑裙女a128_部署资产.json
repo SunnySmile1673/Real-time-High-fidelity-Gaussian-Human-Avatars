@@ -1,0 +1,17 @@
+{
+  "subject": "black_skirt",
+  "aliases": [
+    "black_skirt_a128"
+  ],
+  "model": "avrex_lbn1_full",
+  "width": 128,
+  "profile": "medium_a128",
+  "recommended_default": true,
+  "student_file": "frozen_v11_a128.pt",
+  "bank_file": "v11_K4_a128_bank8.pt.gz",
+  "student_sha256": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69",
+  "bank_file_sha256": "ba8ba32fbaa4945616181e1fdd5736f8f372becfad997a028772145bc69418c8",
+  "bank_sha256": "7c6f743a03fb73deec3c16ba245649f83a089dc1a61e9ce4cd3acfc75764d463",
+  "deployed_student": "/root/autodl-tmp/experiment_data/models/avrex_lbn1_full/frozen_v11_a128.pt",
+  "deployed_bank": "/root/autodl-tmp/experiment_data/models/avrex_lbn1_full/v11_K4_a128_bank8.pt.gz"
+}

@@ -1,0 +1,6 @@
+﻿configuration,relative_area_pct,area_reduction_vs_Baseline_pct,area_proxy_GE,network_mul_slots,geometry_mul_slots,pre_mul_slots,physical_kernels,M06_scalar_lanes,capacity_fps_min,common_SRAM_KiB,scope,sensitivity_relative_area_min_pct,sensitivity_relative_area_max_pct
+Baseline,100.0,0.0,11063240.5,32.0,16.0,18.0,12.0,16,63.95493443516525,512,accelerator logic plus modeled onchip memories; uncalibrated software estimate,100.0,100.0
+C1,98.4524968068804,1.5475031931195957,10892036.5,8.0,16.0,18.0,12.0,16,91.92165275215397,512,accelerator logic plus modeled onchip memories; uncalibrated software estimate,96.65785355981004,99.549340484684
+C2,98.3453310989669,1.654668901033105,10880180.5,8.0,16.0,18.0,12.0,16,91.59289472970538,512,accelerator logic plus modeled onchip memories; uncalibrated software estimate,96.46257179708869,99.52027896121085
+C1+C2,98.5080320725198,1.4919679274802036,10898180.5,8.0,16.0,18.0,12.0,16,91.95404885351867,512,accelerator logic plus modeled onchip memories; uncalibrated software estimate,96.72795224390235,99.56440070737455
+C1+C2+C3,98.31810128325421,1.681898716745792,10877168.0,16.0,16.0,36.0,12.0,16,75.40584254221812,512,accelerator logic plus modeled onchip memories; uncalibrated software estimate,96.37623733754785,99.51709851867489

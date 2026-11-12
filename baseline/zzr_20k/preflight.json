@@ -1,0 +1,11 @@
+{
+  "ready": false,
+  "training_started": false,
+  "data_dir": "/root/autodl-tmp/experiment_data/datasets/avatarrex_zzr",
+  "config": "/root/autodl-tmp/code/baseline/config/avatarrex_zzr_20k.yaml",
+  "stats": {},
+  "errors": [
+    "Missing: /root/autodl-tmp/experiment_data/datasets/avatarrex_zzr/calibration_full.json",
+    "Missing: /root/autodl-tmp/experiment_data/datasets/avatarrex_zzr/smpl_params.npz"
+  ]
+}

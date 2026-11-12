@@ -1,0 +1,2 @@
+from pathlib import Path
+r=Path(__file__).resolve().parents[1];p=r/'M04/m04_geometry.v';s=p.read_text();s=s.replace('reg [8:0] record_bit;','reg [8:0] record_bit;reg [383:0] selected_record;').replace('outword=0;record_bit=0;','outword=0;record_bit=0;selected_record=0;').replace('outword=saved[select_record][record_bit +: 128];','selected_record=saved[select_record];').replace('selected_record=saved[select_record];\n    end\n  end','selected_record=saved[select_record];\n    end\n   outword=selected_record[record_bit +: 128];\n  end');p.write_text(s,newline='\n')

@@ -1,0 +1,16 @@
+﻿resource,GE_per_unit,source
+M04_NETWORK_MUL,5328.0,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+M04_GEO_SERIAL_MUL,6318.0,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+M04_SHARED_MUL,6522.0,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+FP32_MUL,9882.0,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+M10_MUL,2666.0,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+M12_MUL,3446.0,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+FP32_ADD,2555.5,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+M10_EXTRA_ROUNDER,209.5,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+M12_EXTRA_ROUNDER,234.5,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+MUX_BIT,3,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+FF_BIT,6,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+FIFO_REGISTER_BIT,9,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+SRAM_BIT,2,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+FA,12.5,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption
+AND,1.5,explicit Boolean/NAND2 proxy formula in reconfig_area.py; uncalibrated process assumption

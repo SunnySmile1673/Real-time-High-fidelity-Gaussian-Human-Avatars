@@ -1,0 +1,11 @@
+{
+  "zip_roundtrip": true,
+  "checksum_match": true,
+  "single_root": "SkeGS_RTL_final_v6",
+  "source_paths_present": true,
+  "no_simulation_models_in_synthesis": true,
+  "script_LF": true,
+  "extracted_config_executed": true,
+  "commercial_DC_executed": false,
+  "file_count": 874
+}

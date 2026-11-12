@@ -1,0 +1,37 @@
+{
+  "archive_manifest_hashes": 219,
+  "main_rows_independently_recomputed": 15015,
+  "archive_integrity": true,
+  "archive_contains_final_method": true,
+  "workbook_saved_caches_verified": true,
+  "workbook_formula_errors": 0,
+  "paper_patch_updated_in_place": true,
+  "repeat_checks_passed": 18,
+  "full_sequence_runs": 36,
+  "visual_QA": "All three worksheets visually reviewed; quality MSE uses scientific notation, paired shared-skinning quality included",
+  "limitations": [
+    "virtual model only; not RTL cycle validated",
+    "sort/prefix/list construction excluded: no end-to-end ASIC FPS claim",
+    "FP32 architecture frontend, common P12 kernel and approximate RGB; not full RTL",
+    "area and SRAM/DRAM energy uncalibrated",
+    "pure resource-reuse gain not isolated or assigned a fabricated power benefit"
+  ],
+  "files": {
+    "三模型平均_相对功耗与周期预测.xlsx": {
+      "bytes": 13803,
+      "sha256": "1282aea559989976ffb049f4d0b7c77d34eb9c6c07ea3506148b53d936b9208d"
+    },
+    "三模型_测试方法说明.txt": {
+      "bytes": 11751,
+      "sha256": "268b54ff79a4d9ffb693fb53f670bbd0600e881cfb3f72127c3dc0a44aa6b05f"
+    },
+    "三模型_逐帧记录与复现资料.zip": {
+      "bytes": 217532753,
+      "sha256": "fb8d245db39e3763935e39be3aeb6cbe09f036b3a89c492830877ee250824582"
+    },
+    "C3_渲染裁剪收益归因与论文表述补丁_20261105.md": {
+      "bytes": 8100,
+      "sha256": "ef38f4b63cfb1c43d1ffe7c20d5dbfa33ec413b67caf68cc1c49e4526828b0b5"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+FIT_BANK Full_K4 0..1399
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Full_K4 validation 0 27.799085187179244
+QUALITY Full_K4 validation 25 25.80489853337791
+QUALITY Full_K4 test 0 28.34840541697773
+QUALITY Full_K4 test 25 26.51674229377763
+QUALITY Full_K4 test 50 27.23844245258361
+QUALITY Full_K4 test 75 28.673357753432175
+QUALITY Full_K4 test 100 28.484542498671196
+TIMING Full_K4 frontend 0 2.375739950686693
+TIMING Full_K4 frontend 1 2.4108176585286856
+TIMING Full_K4 frontend 2 2.3889510594308376
+TIMING Full_K4 frontend 3 2.380067951977253
+TIMING Full_K4 frontend 4 2.3619723226875067
+TIMING Full_K4 frontend 5 2.329768357798457
+TIMING Full_K4 frontend 6 2.371956955641508
+TIMING Full_K4 rgb 0 3.1236750539392233
+TIMING Full_K4 rgb 1 3.099535036832094
+TIMING Full_K4 rgb 2 3.0869794823229313
+TIMING Full_K4 rgb 3 3.054720863699913
+TIMING Full_K4 rgb 4 3.06944783590734
+TIMING Full_K4 rgb 5 3.1024585403501987
+TIMING Full_K4 rgb 6 3.130274500697851
+COMPLETE_CONFIG Full_K4 324.2651937701751

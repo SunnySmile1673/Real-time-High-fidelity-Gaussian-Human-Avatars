@@ -1,0 +1,28 @@
+FIT_BANK Temporal_only 0..1399
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torchmetrics/functional/image/lpips.py:332: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location="cpu"), strict=False)
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY Temporal_only validation 0 28.120701143501062
+QUALITY Temporal_only validation 25 26.202774069836508
+QUALITY Temporal_only test 0 28.73319863145964
+QUALITY Temporal_only test 25 26.591887250836706
+QUALITY Temporal_only test 50 27.267257412899916
+QUALITY Temporal_only test 75 28.922814424894042
+QUALITY Temporal_only test 100 28.67228973741772
+TIMING Temporal_only frontend 0 2.233662698417902
+TIMING Temporal_only frontend 1 2.2096168007701635
+TIMING Temporal_only frontend 2 2.232250450178981
+TIMING Temporal_only frontend 3 2.222422778606415
+TIMING Temporal_only frontend 4 2.218399539589882
+TIMING Temporal_only frontend 5 2.2185503784567118
+TIMING Temporal_only frontend 6 2.230631509795785
+TIMING Temporal_only rgb 0 2.942924525588751
+TIMING Temporal_only rgb 1 2.940571643412113
+TIMING Temporal_only rgb 2 2.88587630353868
+TIMING Temporal_only rgb 3 2.8948573004454374
+TIMING Temporal_only rgb 4 2.882657626643777
+TIMING Temporal_only rgb 5 2.8927451502531767
+TIMING Temporal_only rgb 6 2.9141142405569553
+COMPLETE_CONFIG Temporal_only 346.0380877010169

@@ -1,0 +1,53 @@
+{
+  "source_config": "/root/autodl-tmp/experiment_data/models/white_jacket_man_20k/config.yaml",
+  "source_sha256": "c6e66bf896af8683eb27236de0ed8220b433a3414fd630ae8248b7fb82e4e9cf",
+  "trainer": "/root/autodl-tmp/code/baseline/train_white_jacket_20k.py",
+  "trainer_sha256": "49339e34b04beaa1e7634ea54f2537b9d73cad1eae394b982c3a5d639601dee4",
+  "differences": {
+    "train_cam_ids": {
+      "old": [
+        0
+      ],
+      "new": [
+        1
+      ]
+    },
+    "num_train_frame": {
+      "old": 1901,
+      "new": 2000
+    },
+    "test": {
+      "old": {
+        "cam_ids": [
+          0
+        ],
+        "num_frame": 500,
+        "begin_ith_frame": 0,
+        "frame_interval": 1,
+        "image_scaling": 1
+      },
+      "new": {
+        "cam_ids": [
+          1
+        ],
+        "num_frame": 500,
+        "begin_ith_frame": 0,
+        "frame_interval": 1,
+        "image_scaling": 1
+      }
+    },
+    "data_dir": {
+      "old": "/root/autodl-tmp/experiment_data/datasets/thuman/subject02/subject02_20k",
+      "new": "/root/autodl-tmp/experiment_data/datasets/avatarrex_22010710"
+    },
+    "out_dir": {
+      "old": "/root/autodl-tmp/experiment_data/models/white_jacket_man_20k",
+      "new": "/root/autodl-tmp/experiment_data/models/avatarrex_22010710_20k"
+    },
+    "port": {
+      "old": 23667,
+      "new": 23669
+    }
+  },
+  "asset_method": "Existing baseline SMPL-X template initialization; existing depth7 KNN8 LBS fallback (PointInterpolant absent). No assets from another subject."
+}

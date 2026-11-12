@@ -1,0 +1,15 @@
+Model Technology ModelSim SE-64 vlog 10.7 Compiler 2017.12 Dec  7 2017
+Start time: 15:17:30 on Nov 09,2026
+vlog -vlog01compat "+define+SKEGS_SRAM_BEHAVIORAL" skegs_sram.v skegs_sram_model.v tb_sram.v 
+-- Compiling module skegs_sram
+-- Compiling module skegs_sram_masked
+-- Compiling module skegs_sram_model
+-- Compiling module skegs_sram_masked_model
+-- Compiling module sram_case
+-- Compiling module tb_sram
+
+Top level modules:
+	skegs_sram_masked
+	tb_sram
+End time: 15:17:30 on Nov 09,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,253 @@
+{
+  "group": "G0",
+  "local": 0,
+  "source": 1800,
+  "kind": "FULL",
+  "holdout": false,
+  "reference": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\SkeGS_RTL_final_v6\\verification\\fixed384_reference\\G0.npz",
+  "reference_sha256": "d09b22118e5d17a1b380d8f4f97d3bff81ca1c8c6d27bb641d99e5e879af82fb",
+  "samples": [
+    {
+      "pixel_index": 1568261,
+      "x": 761,
+      "y": 1045,
+      "tile": 6157,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.19557832181453705,
+        0.17256049811840057,
+        0.16410459578037262,
+        0.9962500929832458
+      ]
+    },
+    {
+      "pixel_index": 1614642,
+      "x": 642,
+      "y": 1076,
+      "tile": 6338,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.17194528877735138,
+        0.15922081470489502,
+        0.1357763260602951,
+        0.99745774269104
+      ]
+    },
+    {
+      "pixel_index": 1716736,
+      "x": 736,
+      "y": 1144,
+      "tile": 6720,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.18334656953811646,
+        0.16035158932209015,
+        0.15248708426952362,
+        0.9978463053703308
+      ]
+    },
+    {
+      "pixel_index": 1799323,
+      "x": 823,
+      "y": 1199,
+      "tile": 7007,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.19360779225826263,
+        0.17205391824245453,
+        0.15735402703285217,
+        0.9892218708992004
+      ]
+    },
+    {
+      "pixel_index": 1829175,
+      "x": 675,
+      "y": 1219,
+      "tile": 7186,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.18338778614997864,
+        0.16597144305706024,
+        0.14876997470855713,
+        0.9942893981933594
+      ]
+    },
+    {
+      "pixel_index": 1869797,
+      "x": 797,
+      "y": 1246,
+      "tile": 7287,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.16931167244911194,
+        0.14642424881458282,
+        0.1396769881248474,
+        0.9973033666610718
+      ]
+    },
+    {
+      "pixel_index": 1988187,
+      "x": 687,
+      "y": 1325,
+      "tile": 7750,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.1659168154001236,
+        0.14498752355575562,
+        0.12854717671871185,
+        0.9965507984161377
+      ]
+    },
+    {
+      "pixel_index": 2052711,
+      "x": 711,
+      "y": 1368,
+      "tile": 8034,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.1674375683069229,
+        0.14593487977981567,
+        0.12982872128486633,
+        0.9983097910881042
+      ]
+    },
+    {
+      "pixel_index": 2220726,
+      "x": 726,
+      "y": 1480,
+      "tile": 8693,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.14673805236816406,
+        0.12602563202381134,
+        0.11245454847812653,
+        0.9991679191589355
+      ]
+    },
+    {
+      "pixel_index": 2367658,
+      "x": 658,
+      "y": 1578,
+      "tile": 9253,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.12045258283615112,
+        0.11248144507408142,
+        0.10078313946723938,
+        0.9924673438072205
+      ]
+    },
+    {
+      "pixel_index": 2387130,
+      "x": 630,
+      "y": 1591,
+      "tile": 9345,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.10911821573972702,
+        0.11645975708961487,
+        0.10523932427167892,
+        0.9935282468795776
+      ]
+    },
+    {
+      "pixel_index": 2525259,
+      "x": 759,
+      "y": 1683,
+      "tile": 9917,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.12789905071258545,
+        0.13712137937545776,
+        0.12498187273740768,
+        0.9992190599441528
+      ]
+    },
+    {
+      "pixel_index": 2597281,
+      "x": 781,
+      "y": 1731,
+      "tile": 10200,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.10211005061864853,
+        0.10865189880132675,
+        0.10270927846431732,
+        0.9992079138755798
+      ]
+    },
+    {
+      "pixel_index": 2633166,
+      "x": 666,
+      "y": 1755,
+      "tile": 10287,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.10869339108467102,
+        0.115816131234169,
+        0.10355488955974579,
+        0.9985958337783813
+      ]
+    },
+    {
+      "pixel_index": 2658853,
+      "x": 853,
+      "y": 1772,
+      "tile": 10393,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.2027062326669693,
+        0.20928463339805603,
+        0.2028513103723526,
+        0.9996626973152161
+      ]
+    },
+    {
+      "pixel_index": 2729195,
+      "x": 695,
+      "y": 1819,
+      "tile": 10665,
+      "category": "ordinary",
+      "Golden_RGBA": [
+        0.08080752193927765,
+        0.08475690335035324,
+        0.07927579432725906,
+        0.997431755065918
+      ]
+    }
+  ],
+  "stratum_availability": {
+    "low": 14011,
+    "medium": 13708,
+    "high": 298574,
+    "fixed_seed_other": 326293
+  },
+  "zero_reference_supplement_pixel_ids": [
+    1343854,
+    2899917,
+    1421449,
+    136254
+  ],
+  "vectors_sha256": {
+    "memory.hex": "02e8113766f1122141967c539ec5f1b020984e262b376bd78671a7799a3bfbb9",
+    "controls.hex": "639f97c167c66546db212955f46b6175eabe2a7c08ca163a95af64942b61a865",
+    "frame.hex": "c8b252cd6907e5bd5b7570ea97df039dd53a99c1fa044177757696befd9c1001",
+    "sample_ids.hex": "788917de42bf0e145ddd178670ae4b7294e5561937144eb62f163dfc8966d3cb",
+    "sample_refs.hex": "868b799c9bc9c33372643594b4c10ad5acef282a80d3d73f12da79e836f0f875"
+  },
+  "sequence_start_local": 0,
+  "task": 1,
+  "controls": 47,
+  "input_lineage": {
+    "parent_static_fixture_sha256": "f9489cbb5cc2f96ccdf8759627b15c744d6b28b73278632bf6bc46c71d754452",
+    "modified_preloaded_bytes": "M06 descriptor local ID only; no computed asset bytes inserted",
+    "computed_regions_preloaded": false
+  },
+  "assessment_scope": "ordinary_foreground_interior",
+  "reference_model": "fixed384_CPU_float_F_sampled_r03",
+  "historical_visibility_banks": 32,
+  "visibility_banks": 32,
+  "production_default_banks_without_override": true,
+  "ordinary_policy_sha256": "92087cb102522168705a51babad3b9a2ffa4fcae7d1bca062e4ba4391091d6f0",
+  "ordinary_policy_name": "holdout_remaining.json"
+}

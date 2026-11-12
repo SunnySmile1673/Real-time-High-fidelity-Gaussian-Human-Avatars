@@ -1,0 +1,22 @@
+[
+  {
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\五组统一面积估算_20261105\\formal\\summary.json",
+    "snapshot": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\估算过程文档\\绝对值填表_20261106\\证据快照\\area_summary.json",
+    "sha256": "a7d5cae4a20f5cfad0f19211e744374246b166080208c40ffb5830a4fd07da0a"
+  },
+  {
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\area_20261105_2030\\formal\\C1+C2_r1_events.jsonl.gz",
+    "snapshot": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\估算过程文档\\绝对值填表_20261106\\证据快照\\workload_events.jsonl.gz",
+    "sha256": "efe85c064c5f83f02ed64b744d2bafe57e4f2569f031e7ef312a293b393df7b9"
+  },
+  {
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\area_20261105_2030\\formal\\本次生效配置.json",
+    "snapshot": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\估算过程文档\\绝对值填表_20261106\\证据快照\\workpoint.json",
+    "sha256": "8dd4b5677a1c9efd0ff47dbd639eb01fcc7ca89670d9579272df3f6d051e0a6a"
+  },
+  {
+    "source": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\五组统一面积估算_20261105\\estimate_five.py",
+    "snapshot": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\估算过程文档\\绝对值填表_20261106\\证据快照\\area_model.py",
+    "sha256": "8f36cfcddc367c0e16e6d07057ae30789be9927452b686d0093028e1c6679ce6"
+  }
+]

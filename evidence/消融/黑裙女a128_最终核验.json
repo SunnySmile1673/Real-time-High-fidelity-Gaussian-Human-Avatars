@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "profile": "black_skirt_a128",
+  "student_sha256": "eadeebb388c586673adfcfaea34aced75a868b65ff244f6fdf8d1a0cf3341d69",
+  "configurations": 13,
+  "quality_frames": 1794,
+  "continuous_stability_frames": 13013,
+  "controlled_and_tail_frames": 428,
+  "formal_timing_rounds": 130,
+  "quantization_diagnostic_frames": 4556,
+  "baseline_sources_unchanged": true,
+  "fixed_training_final_checkpoint": true,
+  "default_entry_validation_file": "V11_FPS_20261103_122856_black_skirt_both_436dd701.json",
+  "default_entry_protocol": "V11-FPS-20261103-r4",
+  "default_entry_frames": 1001,
+  "default_entry_rerun_fps": {
+    "pose_to_gaussian": 440.19630691197324,
+    "pose_to_rgb": 338.5739371318041
+  },
+  "workbooks": [
+    {
+      "file": "创新点1\\黑裙女a128_门控压缩测试.xlsx",
+      "sheets": 8,
+      "quality_rows": 966,
+      "formulas": 119,
+      "formula_errors": 0
+    },
+    {
+      "file": "创新点2\\黑裙女a128_时间更新测试.xlsx",
+      "sheets": 10,
+      "quality_rows": 828,
+      "formulas": 102,
+      "formula_errors": 0
+    },
+    {
+      "file": "消融\\黑裙女a128_联合消融与RGB比较.xlsx",
+      "sheets": 10,
+      "quality_rows": 690,
+      "formulas": 87,
+      "formula_errors": 0
+    },
+    {
+      "file": "消融/黑裙女a128_实验设置与权重.xlsx",
+      "sheets": 6,
+      "formulas": 17,
+      "formula_errors": 0
+    }
+  ],
+  "server_temporary_cleanup": "complete",
+  "server_temporary_cleanup_receipt": "黑裙女a128_服务器清理回执.json",
+  "workbook_visual_QA": "34 sheets and 3 plots reviewed",
+  "archive_verified": true
+}

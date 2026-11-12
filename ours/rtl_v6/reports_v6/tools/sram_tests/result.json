@@ -1,0 +1,41 @@
+[
+  {
+    "command": [
+      "E:\\iverilog\\bin\\iverilog.EXE",
+      "-g2001",
+      "-DSKEGS_SRAM_BEHAVIORAL",
+      "-s",
+      "tb_sram",
+      "-o",
+      "test.vvp",
+      "skegs_sram.v",
+      "skegs_sram_model.v",
+      "tb_sram.v"
+    ],
+    "log": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v6\\build\\sram_tests\\iverilog.log",
+    "passed": true
+  },
+  {
+    "command": [
+      "E:\\modeltech64_10.7\\win64\\vlog.EXE",
+      "-vlog01compat",
+      "+define+SKEGS_SRAM_BEHAVIORAL",
+      "skegs_sram.v",
+      "skegs_sram_model.v",
+      "tb_sram.v"
+    ],
+    "log": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v6\\build\\sram_tests\\vlog.log",
+    "passed": true
+  },
+  {
+    "command": [
+      "E:\\modeltech64_10.7\\win64\\vsim.EXE",
+      "-c",
+      "work.tb_sram",
+      "-do",
+      "run -all; quit -f"
+    ],
+    "log": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL\u4ee3\u7801\\SkeGS_RTL_final_v6\\build\\sram_tests\\simulation.log",
+    "passed": true
+  }
+]

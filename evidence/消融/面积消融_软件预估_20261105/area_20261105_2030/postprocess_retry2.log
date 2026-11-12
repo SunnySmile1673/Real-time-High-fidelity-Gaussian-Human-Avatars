@@ -1,0 +1,98 @@
+MODEL_START Baseline
+MODEL_FRAME Baseline 0
+MODEL_FRAME Baseline 250
+MODEL_FRAME Baseline 500
+MODEL_FRAME Baseline 750
+MODEL_FRAME Baseline 1000
+MODEL_START C1
+MODEL_FRAME C1 0
+MODEL_FRAME C1 250
+MODEL_FRAME C1 500
+MODEL_FRAME C1 750
+MODEL_FRAME C1 1000
+MODEL_START C2
+MODEL_FRAME C2 0
+MODEL_FRAME C2 250
+MODEL_FRAME C2 500
+MODEL_FRAME C2 750
+MODEL_FRAME C2 1000
+MODEL_START C1+C2
+MODEL_FRAME C1+C2 0
+MODEL_FRAME C1+C2 250
+MODEL_FRAME C1+C2 500
+MODEL_FRAME C1+C2 750
+MODEL_FRAME C1+C2 1000
+RESOURCE_MODEL_COMPLETE
+[
+  {
+    "configuration": "Baseline",
+    "frontend_arithmetic_relative_pct": 100.0,
+    "frontend_mac_relative_pct": 100.0,
+    "frontend_logical_read_relative_pct": 100.0,
+    "frontend_logical_write_relative_pct": 100.0,
+    "raster_arithmetic_relative_pct": 100.0,
+    "cache_live_relative_pct": 100.0,
+    "model_parameter_relative_pct": 100.0,
+    "quality_common_baseline_psnr_db": "identical",
+    "whole_pipeline_60fps": "N/A",
+    "relative_area_pct": "N/A",
+    "reason": "missing full coverage / RTL format mapping / area coefficients"
+  },
+  {
+    "configuration": "C1",
+    "frontend_arithmetic_relative_pct": 26.308029094259297,
+    "frontend_mac_relative_pct": 24.944102796096427,
+    "frontend_logical_read_relative_pct": 24.04964789692352,
+    "frontend_logical_write_relative_pct": 144.4847118078078,
+    "raster_arithmetic_relative_pct": 100.01670442236698,
+    "cache_live_relative_pct": 100.0,
+    "model_parameter_relative_pct": 6.991235703220277,
+    "quality_common_baseline_psnr_db": 39.26516991921534,
+    "whole_pipeline_60fps": "N/A",
+    "relative_area_pct": "N/A",
+    "reason": "missing full coverage / RTL format mapping / area coefficients"
+  },
+  {
+    "configuration": "C2",
+    "frontend_arithmetic_relative_pct": 23.23016750676316,
+    "frontend_mac_relative_pct": 22.687124447188832,
+    "frontend_logical_read_relative_pct": 29.982949600985716,
+    "frontend_logical_write_relative_pct": 62.4608171502375,
+    "raster_arithmetic_relative_pct": 99.89024250525665,
+    "cache_live_relative_pct": 34215.23178807947,
+    "model_parameter_relative_pct": 100.0,
+    "quality_common_baseline_psnr_db": 33.34240245981387,
+    "whole_pipeline_60fps": "N/A",
+    "relative_area_pct": "N/A",
+    "reason": "missing full coverage / RTL format mapping / area coefficients"
+  },
+  {
+    "configuration": "C1+C2",
+    "frontend_arithmetic_relative_pct": 4.754010538896452,
+    "frontend_mac_relative_pct": 3.868994158211577,
+    "frontend_logical_read_relative_pct": 10.94077222894453,
+    "frontend_logical_write_relative_pct": 73.64574608923466,
+    "raster_arithmetic_relative_pct": 99.91177516046879,
+    "cache_live_relative_pct": 34215.23178807947,
+    "model_parameter_relative_pct": 6.991235703220277,
+    "quality_common_baseline_psnr_db": 32.852031698454326,
+    "whole_pipeline_60fps": "N/A",
+    "relative_area_pct": "N/A",
+    "reason": "missing full coverage / RTL format mapping / area coefficients"
+  },
+  {
+    "configuration": "C1+C2+C3",
+    "frontend_arithmetic_relative_pct": 4.754010538896452,
+    "frontend_mac_relative_pct": 3.868994158211577,
+    "frontend_logical_read_relative_pct": 10.94077222894453,
+    "frontend_logical_write_relative_pct": 73.64574608923466,
+    "raster_arithmetic_relative_pct": 99.91177516046879,
+    "cache_live_relative_pct": 34215.23178807947,
+    "model_parameter_relative_pct": 6.991235703220277,
+    "quality_common_baseline_psnr_db": 32.852031698454326,
+    "whole_pipeline_60fps": "N/A",
+    "relative_area_pct": "N/A",
+    "reason": "missing full coverage / RTL format mapping / area coefficients"
+  }
+]
+ALL_RESULTS_COMPLETE

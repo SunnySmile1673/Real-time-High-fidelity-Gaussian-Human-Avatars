@@ -1,0 +1,9 @@
+{
+  "case": "H0/development",
+  "pixel_index": 977180,
+  "channel": "R",
+  "DUT": 0.35791015625,
+  "Golden": 0.47232264280319214,
+  "absolute_error": 0.11441248655319214,
+  "relative_error": 0.24223375333895572
+}

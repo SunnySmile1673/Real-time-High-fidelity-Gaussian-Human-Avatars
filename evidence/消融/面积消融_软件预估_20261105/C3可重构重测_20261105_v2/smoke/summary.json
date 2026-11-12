@@ -1,0 +1,140 @@
+{
+  "run": "C3-reconfigurable-area-v2",
+  "frames": 20,
+  "clock_assumed_hz": 500000000,
+  "target_fps": 60,
+  "area_scope": "M04/M05 C3 compute subsystem including listed context queues, return FIFOs and coefficient cache; excludes other accelerator logic",
+  "area_type": "analytic NAND2-equivalent proxy; not PDK area or DC measurement",
+  "relative_area_pct": 81.5735804831233,
+  "area_saving_pct": 18.426419516876706,
+  "sensitivity_saving_pct": [
+    16.358204375613163,
+    20.431419267417617
+  ],
+  "common_logical_B_per_cycle": 64,
+  "dedicated": {
+    "mode": "dedicated",
+    "net_replicas": 1,
+    "geometry_replicas": 1,
+    "pre_replicas": 1,
+    "kernel_replicas": 1,
+    "logical_B_per_cycle": 64,
+    "area_proxy_GE": 4551302.0,
+    "capacity_fps_min": 181.7828167974594,
+    "capacity_60": true,
+    "required_playout_offset_ms": 68.20346399999997,
+    "checks": [
+      {
+        "seed": 1,
+        "capacity_fps": 184.6484940788952,
+        "offset_ms": 68.08664799999998,
+        "switches": 0
+      },
+      {
+        "seed": 17,
+        "capacity_fps": 188.97979089801893,
+        "offset_ms": 68.20346399999997,
+        "switches": 0
+      },
+      {
+        "seed": 257,
+        "capacity_fps": 181.7828167974594,
+        "offset_ms": 68.00658399999999,
+        "switches": 0
+      }
+    ],
+    "bom": {
+      "M04_NETWORK_MUL": 64,
+      "M04_GEO_SERIAL_MUL": 64,
+      "FP32_ADD": 332,
+      "FP32_MUL": 96,
+      "M10_MUL": 144,
+      "M12_MUL": 48,
+      "FIFO_REGISTER_BIT": 139972,
+      "SRAM_BIT": 99000,
+      "FF_BIT": 300
+    }
+  },
+  "reconfigurable": {
+    "mode": "reconfigurable",
+    "net_replicas": 1,
+    "geometry_replicas": 1,
+    "pre_replicas": 1,
+    "kernel_replicas": 1,
+    "logical_B_per_cycle": 64,
+    "area_proxy_GE": 3712660.0,
+    "capacity_fps_min": 130.17477095521244,
+    "capacity_60": true,
+    "required_playout_offset_ms": 68.20481999999997,
+    "checks": [
+      {
+        "seed": 1,
+        "capacity_fps": 132.3215673436723,
+        "offset_ms": 68.08800399999998,
+        "switches": 22
+      },
+      {
+        "seed": 17,
+        "capacity_fps": 134.52779486168666,
+        "offset_ms": 68.20481999999997,
+        "switches": 22
+      },
+      {
+        "seed": 257,
+        "capacity_fps": 130.17477095521244,
+        "offset_ms": 68.00794,
+        "switches": 22
+      }
+    ],
+    "bom": {
+      "M04_SHARED_MUL": 64,
+      "FP32_ADD": 208,
+      "FP32_MUL": 88,
+      "M10_MUL": 96,
+      "M12_MUL": 32,
+      "M10_EXTRA_ROUNDER": 48,
+      "M12_EXTRA_ROUNDER": 16,
+      "MUX_BIT": 16640,
+      "FF_BIT": 1068,
+      "FIFO_REGISTER_BIT": 139972,
+      "SRAM_BIT": 99000
+    }
+  },
+  "measured_stage_ops": {
+    "frontend_other": 6043849631,
+    "network": 2446589532,
+    "M05_PRE": 2610400000,
+    "skeleton": 0
+  },
+  "coefficient_definition": {
+    "M04_NETWORK_MUL": 5328.0,
+    "M04_GEO_SERIAL_MUL": 6318.0,
+    "M04_SHARED_MUL": 6522.0,
+    "FP32_MUL": 9882.0,
+    "M10_MUL": 2666.0,
+    "M12_MUL": 3446.0,
+    "FP32_ADD": 2555.5,
+    "M10_EXTRA_ROUNDER": 209.5,
+    "M12_EXTRA_ROUNDER": 234.5,
+    "MUX_BIT": 3,
+    "FF_BIT": 6,
+    "FIFO_REGISTER_BIT": 9,
+    "SRAM_BIT": 2,
+    "FA": 12.5,
+    "AND": 1.5
+  },
+  "trace_sha256": "b31145eb3f075f4224d180fb66847de9c5cb03b4385ef68cd8bd403c500d05eb",
+  "assumptions": {
+    "resource_candidates": "replicate frozen64-slot M04 block and24-physical-kernel M05 pool; replicas1/2/4",
+    "arithmetic": "same frozen mathematical workload; network service mapped to resized a128 descriptors, formats not re-evaluated",
+    "geometry": "two full passes through263-cycle point microprogram; serial16x16 multiplication retained on both sides",
+    "memory": "64/128/256 logical bytes/cycle; serialized within tasks; not measured external DRAM bandwidth",
+    "return_credit": "16 credits per physical kernel,38-cycle pipeline",
+    "jitter": "seeds1/17/257; memory delay0..25%; operation block delay0..7 cycles",
+    "switching": "M04 11 cycles, M05 42 cycles; geometry additionally reserves a conservative block-switch budget",
+    "buffers": "same finite per-kernel return buffers and command queues; large weights/anchors/bank remain external, not charged as onchip capacity",
+    "unchanged_work": "projection/list/radix/composite service approximations identical on both sides; no clipping or early-stop change",
+    "cost_basis": "FA=2XOR+2AND+OR=12.5 NAND2 equivalents in central algebraic scenario; FF6, mux3; no process calibration",
+    "throughput": "capacity replay with all inputs available, then input-paced replay; required output playout offset reported; no user latency limit imposed"
+  }
+}

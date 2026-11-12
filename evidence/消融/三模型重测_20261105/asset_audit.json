@@ -1,0 +1,53 @@
+{
+  "models": [
+    {
+      "subject": "black",
+      "model_dir": "/root/autodl-tmp/experiment_data/models/avrex_lbn1_full",
+      "checkpoint_sha256": "41bec953da52e02212d2d267f46f7d2d067299e26e2e988470101c4fbf1510e3",
+      "iteration": 120000,
+      "gaussians": 20000,
+      "bone_weights_shape": [
+        20000,
+        55
+      ],
+      "poses_json_sha256": "ec02dd0646b042f9e8043cff182d117f5da74eea4607c4de7638aa492fa39fae",
+      "config_yaml_sha256": "0c82efe547feceb3dc2d9c0980788f6baf08fda7d271409bbda767f80394620f"
+    },
+    {
+      "subject": "white",
+      "model_dir": "/root/autodl-tmp/experiment_data/models/white_jacket_man_20k",
+      "checkpoint_sha256": "65f8c283bf255a3e9352b69627a7cacfffb86711625f06ec5b4a89945c83f95c",
+      "iteration": 120000,
+      "gaussians": 20000,
+      "bone_weights_shape": [
+        20000,
+        55
+      ],
+      "poses_json_sha256": "dfee4db434fd13757d951cbd27164c093da6f2aadecaa7eb551630bed1ce63e1",
+      "config_yaml_sha256": "c6e66bf896af8683eb27236de0ed8220b433a3414fd630ae8248b7fb82e4e9cf"
+    },
+    {
+      "subject": "zzr",
+      "model_dir": "/root/autodl-tmp/experiment_data/models/avatarrex_22010710_20k",
+      "checkpoint_sha256": "b0c1680631dd01fe2ade6458c56ef9bdedadef7f59c2f5c3fa06b9538933004b",
+      "iteration": 120000,
+      "gaussians": 20000,
+      "bone_weights_shape": [
+        20000,
+        55
+      ],
+      "poses_json_sha256": "fcd902f81acf794a7c3e029ce3d99b655fc5a8e1222878c69eafefc60eb53159",
+      "config_yaml_sha256": "d249a2e0a195a0537635629f722c3104f3cff497b5b3d70e63889d67c53104a4"
+    }
+  ],
+  "environment": {
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "torch": "2.4.1+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gsplat": "1.5.3+pt24cu121",
+    "cpu": "x86_64",
+    "platform": "Linux-5.15.0-91-generic-x86_64-with-glibc2.31",
+    "nvidia_smi": "NVIDIA GeForce RTX 4090, 595.71.05\n"
+  }
+}

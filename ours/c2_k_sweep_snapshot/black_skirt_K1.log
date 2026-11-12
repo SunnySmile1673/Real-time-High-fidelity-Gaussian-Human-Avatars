@@ -1,0 +1,12 @@
+Loading checkpoint from ITER 120000
+/root/miniconda3/envs/mmlphuman/lib/python3.10/site-packages/torch/utils/cpp_extension.py:1965: UserWarning: TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'].
+  warnings.warn(
+QUALITY black_skirt_K1 validation 0 28.12070805722518
+QUALITY black_skirt_K1 validation 25 28.591779616574282
+QUALITY black_skirt_K1 test 0 28.73319665186873
+QUALITY black_skirt_K1 test 25 28.339980247455046
+QUALITY black_skirt_K1 test 50 29.16501347542686
+QUALITY black_skirt_K1 test 75 30.170705124513834
+QUALITY black_skirt_K1 test 100 28.67228971100638
+COMPLETE black_skirt_K1 28.913294371697166

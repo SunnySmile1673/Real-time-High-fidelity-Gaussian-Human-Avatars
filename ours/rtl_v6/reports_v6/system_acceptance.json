@@ -1,0 +1,7 @@
+{
+  "accepted": false,
+  "legacy_runner_exit": 0,
+  "original_golden_passed_cases": 7,
+  "expected_cases": 14,
+  "criterion": "unchanged original Golden threshold; encoded-reference checks are supplemental"
+}

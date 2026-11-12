@@ -1,0 +1,36 @@
+MODEL_START Baseline
+MODEL_FRAME Baseline 0
+MODEL_FRAME Baseline 250
+MODEL_FRAME Baseline 500
+MODEL_FRAME Baseline 750
+MODEL_FRAME Baseline 1000
+MODEL_START C1
+MODEL_FRAME C1 0
+MODEL_FRAME C1 250
+MODEL_FRAME C1 500
+MODEL_FRAME C1 750
+MODEL_FRAME C1 1000
+MODEL_START C2
+MODEL_FRAME C2 0
+MODEL_FRAME C2 250
+MODEL_FRAME C2 500
+MODEL_FRAME C2 750
+MODEL_FRAME C2 1000
+MODEL_START C1+C2
+MODEL_FRAME C1+C2 0
+MODEL_FRAME C1+C2 250
+MODEL_FRAME C1+C2 500
+MODEL_FRAME C1+C2 750
+MODEL_FRAME C1+C2 1000
+Traceback (most recent call last):
+  File "/tmp/area_20261105_2030/resource_model.py", line 96, in <module>
+    if __name__=='__main__':main()
+  File "/tmp/area_20261105_2030/resource_model.py", line 89, in main
+    assert queue([BUDGET]*100,test)['queue_peak_frames']==0
+AssertionError
+Traceback (most recent call last):
+  File "/tmp/area_20261105_2030/postprocess.py", line 6, in <module>
+    subprocess.run([sys.executable,'-u',str(R/script),'--out',str(R/'formal')],check=True)
+  File "/root/miniconda3/envs/mmlphuman/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/miniconda3/envs/mmlphuman/bin/python', '-u', '/tmp/area_20261105_2030/resource_model.py', '--out', '/tmp/area_20261105_2030/formal']' returned non-zero exit status 1.

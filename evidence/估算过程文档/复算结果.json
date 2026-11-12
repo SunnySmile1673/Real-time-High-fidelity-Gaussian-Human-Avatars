@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-06",
+  "scope": "既有软件事件驱动的分析估算；非GPU计时/功率，非ASIC实测；不跨架构拼接",
+  "per_subject": [
+    {
+      "subject": "black",
+      "baseline_activity_M": 765.7552001098901,
+      "ours_activity_M": 326.7249165964036,
+      "activity_reduction_pct": 57.332981016711756,
+      "baseline_cycles": 45716954.45667686,
+      "ours_cycles": 12251254.937818553,
+      "stage_speedup": 3.731614001072871,
+      "power_proxy_ours_over_baseline": 0.48193130675609486,
+      "power_proxy_reduction_pct": 51.80686932439051
+    },
+    {
+      "subject": "white",
+      "baseline_activity_M": 629.477758991009,
+      "ours_activity_M": 226.36656942757244,
+      "activity_reduction_pct": 64.03898847984466,
+      "baseline_cycles": 44045575.47298675,
+      "ours_cycles": 10810951.779816514,
+      "stage_speedup": 4.074162605666002,
+      "power_proxy_ours_over_baseline": 0.41243380221963716,
+      "power_proxy_reduction_pct": 58.75661977803628
+    },
+    {
+      "subject": "zzr",
+      "baseline_activity_M": 734.1470099560439,
+      "ours_activity_M": 294.0164899230769,
+      "activity_reduction_pct": 59.95127870360996,
+      "baseline_cycles": 45602624.28848114,
+      "ours_cycles": 12101111.208970439,
+      "stage_speedup": 3.768465845903172,
+      "power_proxy_ours_over_baseline": 0.4550487179965654,
+      "power_proxy_reduction_pct": 54.49512820034346
+    }
+  ],
+  "stage_speedup_mean": 3.858080817547348,
+  "activity_reduction_mean_pct": 60.44108273338879,
+  "power_proxy_reduction_mean_pct": 55.01953910092342,
+  "power_proxy_ratio_mean": 0.4498046089907658,
+  "power_proxy_fixed_share_sensitivity": [
+    {
+      "fixed_share_of_ours": 0,
+      "mean_ours_over_baseline": 0.3955891726661121,
+      "mean_reduction_pct": 60.4410827333888
+    },
+    {
+      "fixed_share_of_ours": 0.1,
+      "mean_ours_over_baseline": 0.42095441626484503,
+      "mean_reduction_pct": 57.90455837351549
+    },
+    {
+      "fixed_share_of_ours": 0.2,
+      "mean_ours_over_baseline": 0.44980460899076585,
+      "mean_reduction_pct": 55.01953910092341
+    },
+    {
+      "fixed_share_of_ours": 0.3,
+      "mean_ours_over_baseline": 0.48291332100399026,
+      "mean_reduction_pct": 51.70866789960098
+    },
+    {
+      "fixed_share_of_ours": 0.5,
+      "mean_ours_over_baseline": 0.5663499710592135,
+      "mean_reduction_pct": 43.36500289407865
+    }
+  ],
+  "cycle_sensitivity": [
+    {
+      "B_per_cycle": 8,
+      "special_cycles": 8,
+      "mean_speedup": 4.490894485053098
+    },
+    {
+      "B_per_cycle": 8,
+      "special_cycles": 16,
+      "mean_speedup": 4.490886996448547
+    },
+    {
+      "B_per_cycle": 8,
+      "special_cycles": 32,
+      "mean_speedup": 4.4908720193485605
+    },
+    {
+      "B_per_cycle": 16,
+      "special_cycles": 8,
+      "mean_speedup": 3.8580892493639904
+    },
+    {
+      "B_per_cycle": 16,
+      "special_cycles": 16,
+      "mean_speedup": 3.858080817547348
+    },
+    {
+      "B_per_cycle": 16,
+      "special_cycles": 32,
+      "mean_speedup": 3.858063954088291
+    },
+    {
+      "B_per_cycle": 32,
+      "special_cycles": 8,
+      "mean_speedup": 3.294841318473447
+    },
+    {
+      "B_per_cycle": 32,
+      "special_cycles": 16,
+      "mean_speedup": 3.294833106200167
+    },
+    {
+      "B_per_cycle": 32,
+      "special_cycles": 32,
+      "mean_speedup": 3.2948166818684164
+    }
+  ],
+  "area_proxy_baseline_GE": 11063240.5,
+  "area_proxy_ours_GE": 10877168.0,
+  "area_reduction_pct": 1.6818987167457888,
+  "area_model_SRAM_bits": 4293304.0,
+  "area_model_SRAM_KiB": 524.0849609375,
+  "software_PSNR_excluded_from_ASIC_table": 30.671508171808895,
+  "software_PSNR_drop_excluded_from_ASIC_table": 2.1272926956292495,
+  "checks": {
+    "area_line_items_and_totals": "PASS",
+    "power_proxy_matches_original": "PASS",
+    "source_snapshots_match": "PASS"
+  }
+}

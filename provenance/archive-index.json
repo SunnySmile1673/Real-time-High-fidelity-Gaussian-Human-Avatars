@@ -1,0 +1,1511 @@
+[
+  {
+    "archive": "evidence/消融/ZZR三视角完整链路PSNR_20261107/PSNR结果与复核资料.zip",
+    "entries": [
+      {
+        "path": "PSNR汇总.csv",
+        "size": 684
+      },
+      {
+        "path": "逐帧PSNR.csv",
+        "size": 53852
+      },
+      {
+        "path": "复核结果.json",
+        "size": 234
+      },
+      {
+        "path": "evaluate_zzr.py",
+        "size": 10364
+      },
+      {
+        "path": "train_students.py",
+        "size": 2055
+      },
+      {
+        "path": "run_new_evals.sh",
+        "size": 570
+      },
+      {
+        "path": "summarize.py",
+        "size": 3567
+      },
+      {
+        "path": "train_queue.log",
+        "size": 148
+      },
+      {
+        "path": "eval_queue.log",
+        "size": 26
+      },
+      {
+        "path": "eval_0710.log",
+        "size": 555
+      },
+      {
+        "path": "0710/1400_baseline.png",
+        "size": 130341
+      },
+      {
+        "path": "0710/1400_gt.png",
+        "size": 127147
+      },
+      {
+        "path": "0710/1400_ours.png",
+        "size": 133868
+      },
+      {
+        "path": "0710/1800_baseline.png",
+        "size": 142942
+      },
+      {
+        "path": "0710/1800_gt.png",
+        "size": 138212
+      },
+      {
+        "path": "0710/1800_ours.png",
+        "size": 145783
+      },
+      {
+        "path": "0710/1850_baseline.png",
+        "size": 140036
+      },
+      {
+        "path": "0710/1850_gt.png",
+        "size": 137943
+      },
+      {
+        "path": "0710/1850_ours.png",
+        "size": 145725
+      },
+      {
+        "path": "0710/1900_baseline.png",
+        "size": 141132
+      },
+      {
+        "path": "0710/1900_gt.png",
+        "size": 137973
+      },
+      {
+        "path": "0710/1900_ours.png",
+        "size": 144686
+      },
+      {
+        "path": "0710/per_frame.csv",
+        "size": 17994
+      },
+      {
+        "path": "0710/result.json",
+        "size": 115228
+      },
+      {
+        "path": "eval_0714.log",
+        "size": 575
+      },
+      {
+        "path": "0714/1400_baseline.png",
+        "size": 131246
+      },
+      {
+        "path": "0714/1400_gt.png",
+        "size": 125807
+      },
+      {
+        "path": "0714/1400_ours.png",
+        "size": 135192
+      },
+      {
+        "path": "0714/1800_baseline.png",
+        "size": 105498
+      },
+      {
+        "path": "0714/1800_gt.png",
+        "size": 102540
+      },
+      {
+        "path": "0714/1800_ours.png",
+        "size": 106576
+      },
+      {
+        "path": "0714/1850_baseline.png",
+        "size": 106668
+      },
+      {
+        "path": "0714/1850_gt.png",
+        "size": 104132
+      },
+      {
+        "path": "0714/1850_ours.png",
+        "size": 108551
+      },
+      {
+        "path": "0714/1900_baseline.png",
+        "size": 107012
+      },
+      {
+        "path": "0714/1900_gt.png",
+        "size": 105888
+      },
+      {
+        "path": "0714/1900_ours.png",
+        "size": 109538
+      },
+      {
+        "path": "0714/per_frame.csv",
+        "size": 18021
+      },
+      {
+        "path": "0714/result.json",
+        "size": 115255
+      },
+      {
+        "path": "0714/train.log",
+        "size": 3195
+      },
+      {
+        "path": "0714/train_fixed.py",
+        "size": 11793
+      },
+      {
+        "path": "0714/wide128_fullrange/protocol.json",
+        "size": 19254
+      },
+      {
+        "path": "eval_0716.log",
+        "size": 577
+      },
+      {
+        "path": "0716/1400_baseline.png",
+        "size": 133148
+      },
+      {
+        "path": "0716/1400_gt.png",
+        "size": 129447
+      },
+      {
+        "path": "0716/1400_ours.png",
+        "size": 136027
+      },
+      {
+        "path": "0716/1800_baseline.png",
+        "size": 127397
+      },
+      {
+        "path": "0716/1800_gt.png",
+        "size": 123155
+      },
+      {
+        "path": "0716/1800_ours.png",
+        "size": 130138
+      },
+      {
+        "path": "0716/1850_baseline.png",
+        "size": 135676
+      },
+      {
+        "path": "0716/1850_gt.png",
+        "size": 131384
+      },
+      {
+        "path": "0716/1850_ours.png",
+        "size": 139538
+      },
+      {
+        "path": "0716/1900_baseline.png",
+        "size": 129494
+      },
+      {
+        "path": "0716/1900_gt.png",
+        "size": 126969
+      },
+      {
+        "path": "0716/1900_ours.png",
+        "size": 131676
+      },
+      {
+        "path": "0716/per_frame.csv",
+        "size": 17982
+      },
+      {
+        "path": "0716/result.json",
+        "size": 115216
+      },
+      {
+        "path": "0716/train.log",
+        "size": 3191
+      },
+      {
+        "path": "0716/train_fixed.py",
+        "size": 11793
+      },
+      {
+        "path": "0716/wide128_fullrange/protocol.json",
+        "size": 19254
+      }
+    ]
+  },
+  {
+    "archive": "evidence/消融/三模型完整链路PSNR_20261105/PSNR结果与复核资料.zip",
+    "entries": [
+      {
+        "path": "PSNR汇总.csv",
+        "size": 888
+      },
+      {
+        "path": "PSNR汇总.json",
+        "size": 2141
+      },
+      {
+        "path": "逐帧PSNR.csv",
+        "size": 93677
+      },
+      {
+        "path": "测试说明与结果.txt",
+        "size": 1986
+      },
+      {
+        "path": "复核结果.json",
+        "size": 399
+      },
+      {
+        "path": "evaluate_full.py",
+        "size": 7903
+      },
+      {
+        "path": "assemble_results.py",
+        "size": 4721
+      },
+      {
+        "path": "preflight_zzr.py",
+        "size": 945
+      },
+      {
+        "path": "prepare_avat4r.py",
+        "size": 2057
+      },
+      {
+        "path": "capture_metadata.py",
+        "size": 953
+      },
+      {
+        "path": "run_avat4r.sh",
+        "size": 599
+      },
+      {
+        "path": "avat4r/black.csv",
+        "size": 28839
+      },
+      {
+        "path": "avat4r/black.json",
+        "size": 122588
+      },
+      {
+        "path": "avat4r/black.log",
+        "size": 1785
+      },
+      {
+        "path": "avat4r/black_1400_baseline.png",
+        "size": 137115
+      },
+      {
+        "path": "avat4r/black_1400_gt.png",
+        "size": 134748
+      },
+      {
+        "path": "avat4r/black_1400_ours.png",
+        "size": 137748
+      },
+      {
+        "path": "avat4r/black_1800_baseline.png",
+        "size": 145672
+      },
+      {
+        "path": "avat4r/black_1800_gt.png",
+        "size": 143980
+      },
+      {
+        "path": "avat4r/black_1800_ours.png",
+        "size": 147468
+      },
+      {
+        "path": "avat4r/black_1850_baseline.png",
+        "size": 143143
+      },
+      {
+        "path": "avat4r/black_1850_gt.png",
+        "size": 138046
+      },
+      {
+        "path": "avat4r/black_1850_ours.png",
+        "size": 155140
+      },
+      {
+        "path": "avat4r/black_1900_baseline.png",
+        "size": 142270
+      },
+      {
+        "path": "avat4r/black_1900_gt.png",
+        "size": 142917
+      },
+      {
+        "path": "avat4r/black_1900_ours.png",
+        "size": 144031
+      },
+      {
+        "path": "avat4r/environment.json",
+        "size": 9812
+      },
+      {
+        "path": "avat4r/evaluation_sources.tar.gz",
+        "size": 131253
+      },
+      {
+        "path": "avat4r/white.csv",
+        "size": 28844
+      },
+      {
+        "path": "avat4r/white.json",
+        "size": 119553
+      },
+      {
+        "path": "avat4r/white.log",
+        "size": 1710
+      },
+      {
+        "path": "avat4r/white_1400_baseline.png",
+        "size": 99696
+      },
+      {
+        "path": "avat4r/white_1400_gt.png",
+        "size": 95765
+      },
+      {
+        "path": "avat4r/white_1400_ours.png",
+        "size": 101899
+      },
+      {
+        "path": "avat4r/white_1800_baseline.png",
+        "size": 90935
+      },
+      {
+        "path": "avat4r/white_1800_gt.png",
+        "size": 86978
+      },
+      {
+        "path": "avat4r/white_1800_ours.png",
+        "size": 93080
+      },
+      {
+        "path": "avat4r/white_1850_baseline.png",
+        "size": 120075
+      },
+      {
+        "path": "avat4r/white_1850_gt.png",
+        "size": 112608
+      },
+      {
+        "path": "avat4r/white_1850_ours.png",
+        "size": 123888
+      },
+      {
+        "path": "avat4r/white_1900_baseline.png",
+        "size": 96456
+      },
+      {
+        "path": "avat4r/white_1900_gt.png",
+        "size": 92737
+      },
+      {
+        "path": "avat4r/white_1900_ours.png",
+        "size": 99298
+      },
+      {
+        "path": "avat3r/environment.json",
+        "size": 9812
+      },
+      {
+        "path": "avat3r/evaluation_sources.tar.gz",
+        "size": 132055
+      },
+      {
+        "path": "avat3r/zzr.csv",
+        "size": 28548
+      },
+      {
+        "path": "avat3r/zzr.json",
+        "size": 118081
+      },
+      {
+        "path": "avat3r/zzr.log",
+        "size": 1679
+      },
+      {
+        "path": "avat3r/zzr_0_baseline.png",
+        "size": 148066
+      },
+      {
+        "path": "avat3r/zzr_0_gt.png",
+        "size": 143876
+      },
+      {
+        "path": "avat3r/zzr_0_ours.png",
+        "size": 150767
+      },
+      {
+        "path": "avat3r/zzr_1400_baseline.png",
+        "size": 130341
+      },
+      {
+        "path": "avat3r/zzr_1400_gt.png",
+        "size": 127147
+      },
+      {
+        "path": "avat3r/zzr_1400_ours.png",
+        "size": 133868
+      },
+      {
+        "path": "avat3r/zzr_1800_baseline.png",
+        "size": 142942
+      },
+      {
+        "path": "avat3r/zzr_1800_gt.png",
+        "size": 138212
+      },
+      {
+        "path": "avat3r/zzr_1800_ours.png",
+        "size": 145783
+      },
+      {
+        "path": "avat3r/zzr_1850_baseline.png",
+        "size": 140036
+      },
+      {
+        "path": "avat3r/zzr_1850_gt.png",
+        "size": 137943
+      },
+      {
+        "path": "avat3r/zzr_1850_ours.png",
+        "size": 145725
+      },
+      {
+        "path": "avat3r/zzr_1900_baseline.png",
+        "size": 141132
+      },
+      {
+        "path": "avat3r/zzr_1900_gt.png",
+        "size": 137973
+      },
+      {
+        "path": "avat3r/zzr_1900_ours.png",
+        "size": 144686
+      }
+    ]
+  },
+  {
+    "archive": "evidence/消融/三模型重测_20261105/outputs/01a1a96e-c838-7ec0-8b29-fa4bc93358da/三模型_逐帧记录与复现资料.zip",
+    "entries": [
+      {
+        "path": "README_复核资料.txt",
+        "size": 1602
+      },
+      {
+        "path": "assemble.log",
+        "size": 2921
+      },
+      {
+        "path": "assemble_three.py",
+        "size": 13727
+      },
+      {
+        "path": "asset_audit.json",
+        "size": 1944
+      },
+      {
+        "path": "asset_audit.log",
+        "size": 1495
+      },
+      {
+        "path": "batch.log",
+        "size": 372
+      },
+      {
+        "path": "batch_v2.log",
+        "size": 7999
+      },
+      {
+        "path": "black_Compact_Gate_r1.log",
+        "size": 820
+      },
+      {
+        "path": "black_Compact_Gate_r2.log",
+        "size": 820
+      },
+      {
+        "path": "black_Compact_Gate_shared_r1.log",
+        "size": 827
+      },
+      {
+        "path": "black_Compact_Gate_shared_r2.log",
+        "size": 827
+      },
+      {
+        "path": "black_Full_K4_dense_r1.log",
+        "size": 739
+      },
+      {
+        "path": "black_Full_K4_dense_r2.log",
+        "size": 714
+      },
+      {
+        "path": "black_Full_K4_r1.log",
+        "size": 736
+      },
+      {
+        "path": "black_Full_K4_r2.log",
+        "size": 712
+      },
+      {
+        "path": "black_Original_r1.log",
+        "size": 731
+      },
+      {
+        "path": "black_Original_r2.log",
+        "size": 730
+      },
+      {
+        "path": "black_Temporal_only_r1.log",
+        "size": 870
+      },
+      {
+        "path": "black_Temporal_only_r2.log",
+        "size": 840
+      },
+      {
+        "path": "bootstrap_manifest.json",
+        "size": 482
+      },
+      {
+        "path": "build_workbook.mjs",
+        "size": 11268
+      },
+      {
+        "path": "controls.json",
+        "size": 42877
+      },
+      {
+        "path": "cycle_model_2e47ddc9.json",
+        "size": 1304
+      },
+      {
+        "path": "diagnostics_per_model.json",
+        "size": 10799
+      },
+      {
+        "path": "fixed_share_evidence.txt",
+        "size": 2980
+      },
+      {
+        "path": "formal_v11_sources/baseline_alignment.py",
+        "size": 4457
+      },
+      {
+        "path": "formal_v11_sources/core.py",
+        "size": 14297
+      },
+      {
+        "path": "formal_v11_sources/dual_precision_v11.py",
+        "size": 2075
+      },
+      {
+        "path": "formal_v11_sources/flop_accounting.py",
+        "size": 2314
+      },
+      {
+        "path": "formal_v11_sources/network.py",
+        "size": 5247
+      },
+      {
+        "path": "formal_v11_sources/packed_components.py",
+        "size": 2825
+      },
+      {
+        "path": "formal_v11_sources/packed_temporal.py",
+        "size": 4803
+      },
+      {
+        "path": "formal_v11_sources/recenter_assets.py",
+        "size": 1070
+      },
+      {
+        "path": "formal_v11_sources/run_fps.py",
+        "size": 15818
+      },
+      {
+        "path": "formal_v11_sources/temporal.py",
+        "size": 9868
+      },
+      {
+        "path": "frozen_students/black_a128.pt",
+        "size": 25512811
+      },
+      {
+        "path": "frozen_students/white_a128.pt",
+        "size": 25512065
+      },
+      {
+        "path": "frozen_students/zzr_a128.pt",
+        "size": 25512385
+      },
+      {
+        "path": "input_traces/black_calibration.json",
+        "size": 15350
+      },
+      {
+        "path": "input_traces/black_poses_0_1900.npz",
+        "size": 1138925
+      },
+      {
+        "path": "input_traces/white_calibration.json",
+        "size": 24879
+      },
+      {
+        "path": "input_traces/white_poses_0_1900.npz",
+        "size": 1108475
+      },
+      {
+        "path": "input_traces/zzr_calibration.json",
+        "size": 15350
+      },
+      {
+        "path": "input_traces/zzr_poses_0_1900.npz",
+        "size": 1137508
+      },
+      {
+        "path": "new_validation.json",
+        "size": 409
+      },
+      {
+        "path": "new_validation.log",
+        "size": 374
+      },
+      {
+        "path": "pack_results.py",
+        "size": 5591
+      },
+      {
+        "path": "per_frame_model.csv",
+        "size": 7153344
+      },
+      {
+        "path": "per_model_summary.csv",
+        "size": 3381
+      },
+      {
+        "path": "preflight_black.log",
+        "size": 96
+      },
+      {
+        "path": "preflight_cycles.log",
+        "size": 104
+      },
+      {
+        "path": "preflight_white.log",
+        "size": 121
+      },
+      {
+        "path": "provenance.json",
+        "size": 182798
+      },
+      {
+        "path": "quality_frames/black_dense.log",
+        "size": 0
+      },
+      {
+        "path": "quality_frames/black_dense.npz",
+        "size": 12591267
+      },
+      {
+        "path": "quality_frames/black_dense_visible.npz",
+        "size": 2773
+      },
+      {
+        "path": "quality_frames/black_shared.log",
+        "size": 0
+      },
+      {
+        "path": "quality_frames/black_shared.npz",
+        "size": 12613378
+      },
+      {
+        "path": "quality_frames/black_shared_visible.npz",
+        "size": 2773
+      },
+      {
+        "path": "quality_frames/white_dense.log",
+        "size": 0
+      },
+      {
+        "path": "quality_frames/white_dense.npz",
+        "size": 7747139
+      },
+      {
+        "path": "quality_frames/white_dense_visible.npz",
+        "size": 3107
+      },
+      {
+        "path": "quality_frames/white_shared.log",
+        "size": 0
+      },
+      {
+        "path": "quality_frames/white_shared.npz",
+        "size": 7789475
+      },
+      {
+        "path": "quality_frames/white_shared_visible.npz",
+        "size": 3157
+      },
+      {
+        "path": "quality_frames/zzr_dense.log",
+        "size": 0
+      },
+      {
+        "path": "quality_frames/zzr_dense.npz",
+        "size": 12154636
+      },
+      {
+        "path": "quality_frames/zzr_dense_visible.npz",
+        "size": 2788
+      },
+      {
+        "path": "quality_frames/zzr_shared.log",
+        "size": 0
+      },
+      {
+        "path": "quality_frames/zzr_shared.npz",
+        "size": 12197988
+      },
+      {
+        "path": "quality_frames/zzr_shared_visible.npz",
+        "size": 2864
+      },
+      {
+        "path": "quality_shared.py",
+        "size": 4080
+      },
+      {
+        "path": "results/black/Compact_Gate_quality_xyz.npz",
+        "size": 2659227
+      },
+      {
+        "path": "results/black/Compact_Gate_r1.json",
+        "size": 23964526
+      },
+      {
+        "path": "results/black/Compact_Gate_r2.json",
+        "size": 23964526
+      },
+      {
+        "path": "results/black/Compact_Gate_shared_quality_xyz.npz",
+        "size": 2659363
+      },
+      {
+        "path": "results/black/Compact_Gate_shared_r1.json",
+        "size": 24429998
+      },
+      {
+        "path": "results/black/Compact_Gate_shared_r2.json",
+        "size": 24429999
+      },
+      {
+        "path": "results/black/Full_K4_dense55_bank8.pt.gz",
+        "size": 1232924
+      },
+      {
+        "path": "results/black/Full_K4_dense_quality_xyz.npz",
+        "size": 2659227
+      },
+      {
+        "path": "results/black/Full_K4_dense_r1.json",
+        "size": 9066674
+      },
+      {
+        "path": "results/black/Full_K4_dense_r2.json",
+        "size": 9066674
+      },
+      {
+        "path": "results/black/Full_K4_quality_xyz.npz",
+        "size": 2659363
+      },
+      {
+        "path": "results/black/Full_K4_r1.json",
+        "size": 10635502
+      },
+      {
+        "path": "results/black/Full_K4_r2.json",
+        "size": 10635501
+      },
+      {
+        "path": "results/black/Full_K4_shared384_bank8.pt.gz",
+        "size": 1224220
+      },
+      {
+        "path": "results/black/Original_quality_xyz.npz",
+        "size": 2659505
+      },
+      {
+        "path": "results/black/Original_r1.json",
+        "size": 9905362
+      },
+      {
+        "path": "results/black/Original_r2.json",
+        "size": 9905364
+      },
+      {
+        "path": "results/black/Temporal_only_quality_xyz.npz",
+        "size": 2659477
+      },
+      {
+        "path": "results/black/Temporal_only_r1.json",
+        "size": 8368079
+      },
+      {
+        "path": "results/black/Temporal_only_r2.json",
+        "size": 8368079
+      },
+      {
+        "path": "results/black/Temporal_only_shared384_bank8.pt.gz",
+        "size": 1227047
+      },
+      {
+        "path": "results/black/shared384.pt",
+        "size": 180322
+      },
+      {
+        "path": "results/white/Compact_Gate_quality_xyz.npz",
+        "size": 2636464
+      },
+      {
+        "path": "results/white/Compact_Gate_r1.json",
+        "size": 23965429
+      },
+      {
+        "path": "results/white/Compact_Gate_r2.json",
+        "size": 23965429
+      },
+      {
+        "path": "results/white/Compact_Gate_shared_quality_xyz.npz",
+        "size": 2636319
+      },
+      {
+        "path": "results/white/Compact_Gate_shared_r1.json",
+        "size": 24430964
+      },
+      {
+        "path": "results/white/Compact_Gate_shared_r2.json",
+        "size": 24430965
+      },
+      {
+        "path": "results/white/Full_K4_dense55_bank8.pt.gz",
+        "size": 1997082
+      },
+      {
+        "path": "results/white/Full_K4_dense_quality_xyz.npz",
+        "size": 2636464
+      },
+      {
+        "path": "results/white/Full_K4_dense_r1.json",
+        "size": 9066831
+      },
+      {
+        "path": "results/white/Full_K4_dense_r2.json",
+        "size": 9066832
+      },
+      {
+        "path": "results/white/Full_K4_quality_xyz.npz",
+        "size": 2636319
+      },
+      {
+        "path": "results/white/Full_K4_r1.json",
+        "size": 10633729
+      },
+      {
+        "path": "results/white/Full_K4_r2.json",
+        "size": 10633730
+      },
+      {
+        "path": "results/white/Full_K4_shared384_bank8.pt.gz",
+        "size": 689170
+      },
+      {
+        "path": "results/white/Original_quality_xyz.npz",
+        "size": 2636369
+      },
+      {
+        "path": "results/white/Original_r1.json",
+        "size": 9905408
+      },
+      {
+        "path": "results/white/Original_r2.json",
+        "size": 9905407
+      },
+      {
+        "path": "results/white/Temporal_only_quality_xyz.npz",
+        "size": 2636253
+      },
+      {
+        "path": "results/white/Temporal_only_r1.json",
+        "size": 8368122
+      },
+      {
+        "path": "results/white/Temporal_only_r2.json",
+        "size": 8368123
+      },
+      {
+        "path": "results/white/Temporal_only_shared384_bank8.pt.gz",
+        "size": 683399
+      },
+      {
+        "path": "results/white/shared384.pt",
+        "size": 180322
+      },
+      {
+        "path": "results/zzr/Compact_Gate_quality_xyz.npz",
+        "size": 2650897
+      },
+      {
+        "path": "results/zzr/Compact_Gate_r1.json",
+        "size": 23969162
+      },
+      {
+        "path": "results/zzr/Compact_Gate_r2.json",
+        "size": 23969162
+      },
+      {
+        "path": "results/zzr/Compact_Gate_shared_quality_xyz.npz",
+        "size": 2650772
+      },
+      {
+        "path": "results/zzr/Compact_Gate_shared_r1.json",
+        "size": 24434699
+      },
+      {
+        "path": "results/zzr/Compact_Gate_shared_r2.json",
+        "size": 24434698
+      },
+      {
+        "path": "results/zzr/Full_K4_dense55_bank8.pt.gz",
+        "size": 2211375
+      },
+      {
+        "path": "results/zzr/Full_K4_dense_quality_xyz.npz",
+        "size": 2650897
+      },
+      {
+        "path": "results/zzr/Full_K4_dense_r1.json",
+        "size": 9067181
+      },
+      {
+        "path": "results/zzr/Full_K4_dense_r2.json",
+        "size": 9067181
+      },
+      {
+        "path": "results/zzr/Full_K4_quality_xyz.npz",
+        "size": 2650772
+      },
+      {
+        "path": "results/zzr/Full_K4_r1.json",
+        "size": 10635642
+      },
+      {
+        "path": "results/zzr/Full_K4_r2.json",
+        "size": 10635642
+      },
+      {
+        "path": "results/zzr/Full_K4_shared384_bank8.pt.gz",
+        "size": 315586
+      },
+      {
+        "path": "results/zzr/Original_quality_xyz.npz",
+        "size": 2650856
+      },
+      {
+        "path": "results/zzr/Original_r1.json",
+        "size": 9905368
+      },
+      {
+        "path": "results/zzr/Original_r2.json",
+        "size": 9905368
+      },
+      {
+        "path": "results/zzr/Temporal_only_quality_xyz.npz",
+        "size": 2650838
+      },
+      {
+        "path": "results/zzr/Temporal_only_r1.json",
+        "size": 8368082
+      },
+      {
+        "path": "results/zzr/Temporal_only_r2.json",
+        "size": 8368084
+      },
+      {
+        "path": "results/zzr/Temporal_only_shared384_bank8.pt.gz",
+        "size": 321036
+      },
+      {
+        "path": "results/zzr/shared384.pt",
+        "size": 180322
+      },
+      {
+        "path": "runtime/RTL子瓦片门控验证向量.json",
+        "size": 12493227
+      },
+      {
+        "path": "runtime/RTL核函数验证向量.json",
+        "size": 4800796
+      },
+      {
+        "path": "runtime/archive_black_a128_remote.py",
+        "size": 1254
+      },
+      {
+        "path": "runtime/audit_assets.py",
+        "size": 1289
+      },
+      {
+        "path": "runtime/audit_final_inputs.py",
+        "size": 2451
+      },
+      {
+        "path": "runtime/audit_production_inputs.py",
+        "size": 2460
+      },
+      {
+        "path": "runtime/baseline_alignment.py",
+        "size": 4457
+      },
+      {
+        "path": "runtime/black_a128_training_support.py",
+        "size": 2370
+      },
+      {
+        "path": "runtime/capture_black_a128_environment.py",
+        "size": 2089
+      },
+      {
+        "path": "runtime/core.py",
+        "size": 14297
+      },
+      {
+        "path": "runtime/diagnose_black_a128_quantization.py",
+        "size": 2060
+      },
+      {
+        "path": "runtime/dual_precision_v11.py",
+        "size": 2075
+      },
+      {
+        "path": "runtime/evaluate_black_a128.py",
+        "size": 17418
+      },
+      {
+        "path": "runtime/flop_accounting.py",
+        "size": 2314
+      },
+      {
+        "path": "runtime/freeze_black_a128.py",
+        "size": 1816
+      },
+      {
+        "path": "runtime/measure_three.py",
+        "size": 7945
+      },
+      {
+        "path": "runtime/measure_work.py",
+        "size": 9094
+      },
+      {
+        "path": "runtime/native_timing_reference.py",
+        "size": 10378
+      },
+      {
+        "path": "runtime/network.py",
+        "size": 5247
+      },
+      {
+        "path": "runtime/packed_components.py",
+        "size": 2825
+      },
+      {
+        "path": "runtime/packed_temporal.py",
+        "size": 4803
+      },
+      {
+        "path": "runtime/prepare_runtime.py",
+        "size": 1648
+      },
+      {
+        "path": "runtime/projection_accounting.py",
+        "size": 1424
+      },
+      {
+        "path": "runtime/promote_black_a128.py",
+        "size": 2834
+      },
+      {
+        "path": "runtime/raster_count.cu",
+        "size": 2161
+      },
+      {
+        "path": "runtime/raster_count.py",
+        "size": 1577
+      },
+      {
+        "path": "runtime/raster_three.cu",
+        "size": 4819
+      },
+      {
+        "path": "runtime/raster_three.py",
+        "size": 3359
+      },
+      {
+        "path": "runtime/recenter_assets.py",
+        "size": 1070
+      },
+      {
+        "path": "runtime/retime_black_a128_rgb.py",
+        "size": 3624
+      },
+      {
+        "path": "runtime/rtl_exp_lut.cuh",
+        "size": 2870
+      },
+      {
+        "path": "runtime/rtl_exp_lut.json",
+        "size": 3072
+      },
+      {
+        "path": "runtime/rtl_gate.py",
+        "size": 3285
+      },
+      {
+        "path": "runtime/rtl_kernel.py",
+        "size": 2822
+      },
+      {
+        "path": "runtime/rtl_network.py",
+        "size": 5073
+      },
+      {
+        "path": "runtime/rtl_raster_count.cu",
+        "size": 4375
+      },
+      {
+        "path": "runtime/rtl_raster_count.py",
+        "size": 3605
+      },
+      {
+        "path": "runtime/run_all.py",
+        "size": 1957
+      },
+      {
+        "path": "runtime/run_fps.py",
+        "size": 15744
+      },
+      {
+        "path": "runtime/run_fps_r4.py",
+        "size": 15818
+      },
+      {
+        "path": "runtime/schsc_functions.py",
+        "size": 2456
+      },
+      {
+        "path": "runtime/schsc_source.py",
+        "size": 31619
+      },
+      {
+        "path": "runtime/shared_setup.py",
+        "size": 1809
+      },
+      {
+        "path": "runtime/temporal.py",
+        "size": 9868
+      },
+      {
+        "path": "runtime/train_black_a128_fixed.py",
+        "size": 11628
+      },
+      {
+        "path": "runtime/train_zzr_fixed.py",
+        "size": 11760
+      },
+      {
+        "path": "runtime/v2_reference.py",
+        "size": 27029
+      },
+      {
+        "path": "runtime/virtual_cycles.py",
+        "size": 4985
+      },
+      {
+        "path": "sensitivity.json",
+        "size": 23124
+      },
+      {
+        "path": "shared_rgb_quality.json",
+        "size": 9167
+      },
+      {
+        "path": "shared_rgb_quality.log",
+        "size": 187
+      },
+      {
+        "path": "summary.json",
+        "size": 21966
+      },
+      {
+        "path": "validate_new.py",
+        "size": 1550
+      },
+      {
+        "path": "white_Compact_Gate_r1.log",
+        "size": 820
+      },
+      {
+        "path": "white_Compact_Gate_r2.log",
+        "size": 820
+      },
+      {
+        "path": "white_Compact_Gate_shared_r1.log",
+        "size": 828
+      },
+      {
+        "path": "white_Compact_Gate_shared_r2.log",
+        "size": 827
+      },
+      {
+        "path": "white_Full_K4_dense_r1.log",
+        "size": 739
+      },
+      {
+        "path": "white_Full_K4_dense_r2.log",
+        "size": 714
+      },
+      {
+        "path": "white_Full_K4_r1.log",
+        "size": 711
+      },
+      {
+        "path": "white_Full_K4_r2.log",
+        "size": 712
+      },
+      {
+        "path": "white_Original_r1.log",
+        "size": 731
+      },
+      {
+        "path": "white_Original_r2.log",
+        "size": 731
+      },
+      {
+        "path": "white_Temporal_only_r1.log",
+        "size": 871
+      },
+      {
+        "path": "white_Temporal_only_r2.log",
+        "size": 840
+      },
+      {
+        "path": "write_reports.py",
+        "size": 19311
+      },
+      {
+        "path": "zzr_Compact_Gate_r1.log",
+        "size": 776
+      },
+      {
+        "path": "zzr_Compact_Gate_r2.log",
+        "size": 776
+      },
+      {
+        "path": "zzr_Compact_Gate_shared_r1.log",
+        "size": 783
+      },
+      {
+        "path": "zzr_Compact_Gate_shared_r2.log",
+        "size": 783
+      },
+      {
+        "path": "zzr_Full_K4_dense_r1.log",
+        "size": 695
+      },
+      {
+        "path": "zzr_Full_K4_dense_r2.log",
+        "size": 669
+      },
+      {
+        "path": "zzr_Full_K4_r1.log",
+        "size": 693
+      },
+      {
+        "path": "zzr_Full_K4_r2.log",
+        "size": 668
+      },
+      {
+        "path": "zzr_Original_r1.log",
+        "size": 687
+      },
+      {
+        "path": "zzr_Original_r2.log",
+        "size": 687
+      },
+      {
+        "path": "zzr_Temporal_only_r1.log",
+        "size": 827
+      },
+      {
+        "path": "zzr_Temporal_only_r2.log",
+        "size": 796
+      },
+      {
+        "path": "zzr_training/wide128_fullrange/protocol.json",
+        "size": 19254
+      },
+      {
+        "path": "zzr_training.log",
+        "size": 3156
+      },
+      {
+        "path": "三模型_测试方法说明.txt",
+        "size": 11751
+      },
+      {
+        "path": "archive_manifest.json",
+        "size": 34097
+      }
+    ]
+  },
+  {
+    "archive": "ours/c1_a128_snapshot/v11_after_black_a128.tar.gz",
+    "entries": [
+      {
+        "path": "v11/README.md",
+        "size": 2757
+      },
+      {
+        "path": "v11/V11_固定测速协议.json",
+        "size": 4743
+      },
+      {
+        "path": "v11/baseline_alignment.py",
+        "size": 4457
+      },
+      {
+        "path": "v11/core.py",
+        "size": 14297
+      },
+      {
+        "path": "v11/dual_precision_v11.py",
+        "size": 2075
+      },
+      {
+        "path": "v11/flop_accounting.py",
+        "size": 2314
+      },
+      {
+        "path": "v11/frozen_assets.json",
+        "size": 2523
+      },
+      {
+        "path": "v11/network.py",
+        "size": 5247
+      },
+      {
+        "path": "v11/packed_components.py",
+        "size": 2825
+      },
+      {
+        "path": "v11/packed_temporal.py",
+        "size": 4803
+      },
+      {
+        "path": "v11/recenter_assets.py",
+        "size": 1070
+      },
+      {
+        "path": "v11/run.sh",
+        "size": 135
+      },
+      {
+        "path": "v11/run_fps.py",
+        "size": 15818
+      },
+      {
+        "path": "v11/temporal.py",
+        "size": 9868
+      }
+    ]
+  },
+  {
+    "archive": "ours/c1_a128_snapshot/v11_before_black_a128.tar.gz",
+    "entries": [
+      {
+        "path": "v11/dual_precision_v11.py",
+        "size": 2075
+      },
+      {
+        "path": "v11/core.py",
+        "size": 14297
+      },
+      {
+        "path": "v11/temporal.py",
+        "size": 9868
+      },
+      {
+        "path": "v11/flop_accounting.py",
+        "size": 2314
+      },
+      {
+        "path": "v11/packed_temporal.py",
+        "size": 4803
+      },
+      {
+        "path": "v11/run.sh",
+        "size": 138
+      },
+      {
+        "path": "v11/network.py",
+        "size": 5247
+      },
+      {
+        "path": "v11/packed_components.py",
+        "size": 2825
+      },
+      {
+        "path": "v11/recenter_assets.py",
+        "size": 1070
+      },
+      {
+        "path": "v11/run_fps.py",
+        "size": 15744
+      },
+      {
+        "path": "v11/V11_固定测速协议.json",
+        "size": 2934
+      },
+      {
+        "path": "v11/README.md",
+        "size": 2162
+      },
+      {
+        "path": "v11/frozen_assets.json",
+        "size": 1724
+      },
+      {
+        "path": "v11/baseline_alignment.py",
+        "size": 4457
+      }
+    ]
+  }
+]

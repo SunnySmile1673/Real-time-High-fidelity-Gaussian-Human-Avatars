@@ -1,0 +1,98 @@
+[
+  {
+    "id": "表头",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\sota表\\sota表表头.xlsx",
+    "snapshot": "证据快照\\表头.xlsx",
+    "sha256": "c7deec85de3f8b825e6ad1ebcfffe29e143c09f8d3c5284a1d2d67c43385954c",
+    "bytes": 10447,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "周期活动汇总",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型重测_20261105\\summary.json",
+    "snapshot": "证据快照\\周期活动汇总.json",
+    "sha256": "ca16db78dd9ca41669c5df597a581fbae6051e18ba986c3035fddb8da5766fcd",
+    "bytes": 21966,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "周期敏感性",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型重测_20261105\\sensitivity.json",
+    "snapshot": "证据快照\\周期敏感性.json",
+    "sha256": "ce4d07507c43ac0b79c231dbc7dac49ad4c86e1a60dec5b5cded9de3ee25a767",
+    "bytes": 23124,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "周期方法",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型重测_20261105\\outputs\\01a1a96e-c838-7ec0-8b29-fa4bc93358da\\三模型_测试方法说明.txt",
+    "snapshot": "证据快照\\周期方法.txt",
+    "sha256": "268b54ff79a4d9ffb693fb53f670bbd0600e881cfb3f72127c3dc0a44aa6b05f",
+    "bytes": 11751,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "周期实现",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型重测_20261105\\virtual_cycles.py",
+    "snapshot": "证据快照\\周期实现.py",
+    "sha256": "c2a121251942da43ecdec0a89a811b9f1f7be6a81e7d3a2a78ef87640e7b3d7f",
+    "bytes": 4985,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "原始来源索引",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型重测_20261105\\provenance.json",
+    "snapshot": "证据快照\\原始来源索引.json",
+    "sha256": "ba7afd5b79df38bf10bd86f51511c97c27dd305f7b649ff547f1279fa5b8d31d",
+    "bytes": 182798,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "面积汇总",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\五组统一面积估算_20261105\\formal\\summary.json",
+    "snapshot": "证据快照\\面积汇总.json",
+    "sha256": "a7d5cae4a20f5cfad0f19211e744374246b166080208c40ffb5830a4fd07da0a",
+    "bytes": 9448,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "面积分项",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\五组统一面积估算_20261105\\formal\\逐项面积组成.csv",
+    "snapshot": "证据快照\\面积分项.csv",
+    "sha256": "8ce57d6580aeb881599cbd871e8c97e922a8af428af288ef3efc4fa443b59e9e",
+    "bytes": 2013,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "面积方法",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\面积消融_软件预估_20261105\\五组统一面积估算_20261105\\formal\\五组统一面积估算说明.md",
+    "snapshot": "证据快照\\面积方法.md",
+    "sha256": "4a8a8ff30db48f18938ddedd12cb3b986f17f5bd35ec56546527ace237ce3917",
+    "bytes": 5328,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "质量汇总",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型完整链路PSNR_20261105\\PSNR汇总.csv",
+    "snapshot": "证据快照\\质量汇总.csv",
+    "sha256": "dac98df4cfee32bee7791a23410419223e7eb5200fa595f88608215cca46a102",
+    "bytes": 888,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "质量方法",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\测试\\消融\\三模型完整链路PSNR_20261105\\测试说明与结果.txt",
+    "snapshot": "证据快照\\质量方法.txt",
+    "sha256": "49e81f665d1a4318bb18bffdc644dbbef0683b44053bb02f761e3843da026804",
+    "bytes": 1986,
+    "current_source_matches_snapshot": true
+  },
+  {
+    "id": "RTL状态",
+    "original_path": "D:\\aWORK\\aYDXS\\3dgs-2\\avatar\\Avatargit\\RTL代码\\SkeGS_RTL_final_v4\\reports\\final_release_status.json",
+    "snapshot": "证据快照\\RTL状态.json",
+    "sha256": "3616a6052565cc7e48afc20c8b03e0b3b32e310e1a0e786c411609cf6e449398",
+    "bytes": 727,
+    "current_source_matches_snapshot": true
+  }
+]

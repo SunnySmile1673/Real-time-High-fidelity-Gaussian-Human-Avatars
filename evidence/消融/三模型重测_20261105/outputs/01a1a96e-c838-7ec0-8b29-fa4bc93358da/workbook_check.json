@@ -1,0 +1,11 @@
+{
+  "mean_power_verified": [
+    2.2323943146864873,
+    1.7339811402395364,
+    1.7102337677870616,
+    1.5850864770571846,
+    1
+  ],
+  "recalculation_50pct_then_restore_20pct": true,
+  "summary_rows": 5
+}

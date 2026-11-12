@@ -1,0 +1,15 @@
+Model Technology ModelSim SE-64 vlog 10.7 Compiler 2017.12 Dec  7 2017
+Start time: 15:41:39 on Nov 09,2026
+vlog -vlog01compat "+define+SKEGS_SRAM_BEHAVIORAL" M07/m07_write_combine64.v SRAM/rtl/skegs_sram.v SRAM/verification/skegs_sram_model.v M07/verification/tb_write_combine64.v 
+-- Compiling module m07_write_combine64
+-- Compiling module skegs_sram
+-- Compiling module skegs_sram_masked
+-- Compiling module skegs_sram_model
+-- Compiling module skegs_sram_masked_model
+-- Compiling module tb_write_combine64
+
+Top level modules:
+	skegs_sram_masked
+	tb_write_combine64
+End time: 15:41:39 on Nov 09,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,104 @@
+{
+  "protocol_id": "V11-FPS-20261103-r4",
+  "bone_execution": "Official CPU SciPy + Numba FK; on-demand bounded per-frame reuse; all online computations and bone uploads timed",
+  "legacy_comparison_option": "--bone-device gpu retains the previous GPU hierarchical matrix implementation; never mix its FPS with the CPU execution path",
+  "primary_boundary": "pose_to_rgb",
+  "secondary_boundary": "pose_to_gaussian",
+  "historical_references": {
+    "pose_to_gaussian_fps": 276.9630311044105,
+    "pose_to_rgb_fps": 237.44757940971624,
+    "interpretation": "240 FPS is an approximate historical reference, never a substituted measurement or pass condition"
+  },
+  "input_source": "CPU-resident FP32 raw SMPL NPZ values; genuine CPU-to-GPU input uploads at InputGate first demand inside timing; no precomputed rotations, bones or network outputs",
+  "sequence": {
+    "first_frame": 900,
+    "last_frame": 1900,
+    "frames": 1001,
+    "gaussians": 20000
+  },
+  "model": {
+    "version": "V11",
+    "K": 4,
+    "residual_bits": 8,
+    "rotation_delta_bits": 10,
+    "output_xyz_bits": 16,
+    "cache": "FP32",
+    "frozen_student_and_bank_required": true
+  },
+  "timing": {
+    "clock": "time.perf_counter whole-sequence wall time",
+    "warmup_sequences": 2,
+    "timed_sequences": 5,
+    "gpu_synchronize_before_and_after_each_sequence": true,
+    "aggregate": "1001 / median(five sequence times)",
+    "frontend_threads": 4,
+    "rgb_threads": 4,
+    "interop_threads": 1,
+    "execution_mode": "torch.inference_mode",
+    "precision": "FP32 highest; TF32 disabled",
+    "included": [
+      "engine initialization",
+      "online skeletal forward kinematics",
+      "dynamic gate and compacted Adapter evaluation",
+      "anchor refresh and temporal prediction",
+      "necessary CPU/GPU transfers",
+      "host dispatch and scheduling",
+      "first frame and tail",
+      "RGB rasterization only in pose_to_rgb"
+    ],
+    "excluded": [
+      "asset loading",
+      "network training or bank fitting",
+      "static packing",
+      "GT loading or quality metrics",
+      "image/video saving",
+      "per-frame synchronization for diagnosis",
+      "diagnostic trace GPU-to-CPU readbacks",
+      "power polling"
+    ]
+  },
+  "correctness_before_timing": {
+    "diagnostics_removal_bit_identical_frames": 138,
+    "CPU_GPU_comparison_frames": 138,
+    "CPU_GPU_max_XYZ_error_m": 0.0001,
+    "CPU_GPU_other_tensor_error": 2e-05,
+    "complete_updates_per_1001": 251,
+    "online_bone_solves_per_1001": 1001,
+    "predicted_outputs_per_1001": 750,
+    "teacher_fallback_forbidden": true,
+    "baseline_alignment_comparison_frames": 138,
+    "paired_RGB_frames_if_rgb": 138
+  },
+  "correctness_after_timing": {
+    "continuous_finite_frames": 1001
+  },
+  "record_each_run": [
+    "all five sequence durations",
+    "CPU model and affinity",
+    "Python/Torch/CUDA/NumPy/SciPy versions",
+    "GPU and driver",
+    "input tensor and source file hashes",
+    "checkpoint/student/bank hashes",
+    "deployment source hashes",
+    "boundary and thread count"
+  ],
+  "reporting": "Use measured r3 RGB FPS for current comparisons against same-machine official baseline; preserve r1/r2 values as historical. Never substitute frontend FPS for RGB throughput or claim GPU acceleration if measurements are lower.",
+  "baseline_alignment": {
+    "covariance": "official gsplat quat_scale_to_covar_preci",
+    "cache_window_frames": 8,
+    "reset_for_every_sequence": true,
+    "input_uploads_inside_timing": true,
+    "frozen_student_bank_threshold_and_temporal_equations_preserved": true,
+    "dynamic_sparse_adapter_execution_preserved": true,
+    "teacher_fallback_forbidden": true
+  },
+  "rgb_output": "GPU-resident contiguous HWC RGB uint8; online rendering, clamp*255 and byte conversion included; device-to-host image copy/encoding/network/display excluded",
+  "local_default_entry": "Measure-V11.ps1 -Subject black_skirt ; defaults to RGB. Optional -QualityCheck performs untimed paired GT PSNR on 138 frames.",
+  "server_rgb_entry": "bash /root/autodl-tmp/code/v11/run.sh --subject black_skirt --boundary rgb --alignment baseline --out /tmp/<run>.json",
+  "quality_regression": "Each released configuration checked on 37 validation +101 development frames; paired same-GT PSNR before/after alignment, not a new independent generalization test",
+  "default_subject": "black_skirt",
+  "default_profile": "medium_a128",
+  "black_a40_explicit_subject": "black_skirt_a40",
+  "black_a128_explicit_subject": "black_skirt_a128",
+  "user_reporting_preference": "From 2026-11-03 report black-skirt a128 by default; keep a40 only as historical control"
+}

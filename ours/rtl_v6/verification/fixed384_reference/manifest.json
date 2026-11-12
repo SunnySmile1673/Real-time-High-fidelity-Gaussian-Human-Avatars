@@ -1,0 +1,123 @@
+{
+  "reference_id": "gate30_fixed384_CPU_F_sample288_r03",
+  "scope": "96 frozen development +192 frozen holdout points, six frames. Not a full image.",
+  "model": "Fixed original384 shared Top4 bones, UQ1.15 weights and all20000 mappings; new gate30 neural F operands and bank unchanged.",
+  "reference_generation_imports_DUT": false,
+  "precision": "FP32 prototype, covariance, projection and compositing from published unquantized F operands; FP32 sample outputs. Original upstream SO3/FK F operands preserved. CPU, not GPU bit-exact claim.",
+  "native_raster_portability_tolerance": 2e-05,
+  "validation": {
+    "G0": {
+      "native_projection_raster_replay_max_absolute": 1.7881393432617188e-07,
+      "reconstructed_dense_pipeline_max_absolute": 2.0712614059448242e-06
+    },
+    "G1": {
+      "native_projection_raster_replay_max_absolute": 5.960464477539063e-08,
+      "reconstructed_dense_pipeline_max_absolute": 1.6093254089355469e-06
+    },
+    "G2": {
+      "native_projection_raster_replay_max_absolute": 5.960464477539063e-08,
+      "reconstructed_dense_pipeline_max_absolute": 1.1920928955078125e-06
+    },
+    "H0": {
+      "native_projection_raster_replay_max_absolute": 8.940696716308594e-08,
+      "reconstructed_dense_pipeline_max_absolute": 4.4405460357666016e-06
+    },
+    "H1": {
+      "native_projection_raster_replay_max_absolute": 5.960464477539063e-08,
+      "reconstructed_dense_pipeline_max_absolute": 1.564621925354004e-06
+    },
+    "G3": {
+      "native_projection_raster_replay_max_absolute": 1.1920928955078125e-07
+    }
+  },
+  "files": {
+    "G0": {
+      "file": "G0.npz",
+      "sha256": "d09b22118e5d17a1b380d8f4f97d3bff81ca1c8c6d27bb641d99e5e879af82fb",
+      "frame": 0,
+      "sample_count": 48
+    },
+    "G1": {
+      "file": "G1.npz",
+      "sha256": "78dd69757e2a46702c73520fc72eae4252b0f73dc403446cd1141d4802e032d7",
+      "frame": 4,
+      "sample_count": 48
+    },
+    "G2": {
+      "file": "G2.npz",
+      "sha256": "6403e5bd15913041778ce1d4c6a2cee3ec6705a46aec28ca72f5790d74483bb0",
+      "frame": 8,
+      "sample_count": 48
+    },
+    "H0": {
+      "file": "H0.npz",
+      "sha256": "0d4e94eb108691b3c94eba8be26dc272d1f5ed16f34aabaca933af6c846ffc5b",
+      "frame": 12,
+      "sample_count": 48
+    },
+    "H1": {
+      "file": "H1.npz",
+      "sha256": "c1ea232a9ae66bb7dfa36ab4ab16f24a8ed227a05ba928d365fb50d192ffd2ed",
+      "frame": 16,
+      "sample_count": 48
+    },
+    "G3": {
+      "file": "G3.npz",
+      "sha256": "36b4703c9d1eb53bc7ec183f5153be93efa051f096f843353bdef0d0378fd616",
+      "frame": 2,
+      "sample_count": 48
+    }
+  },
+  "sources_sha256": {
+    "golden_test\\goldenref\\ARCH_V2_20261025\\shared_top4\\M10_memory_supply\\static\\LBS_SHARED\\prototype_bone_id.npy": "4bcb56318103767bd0ba0f1f06636968ae48ab49213c2c5754b2033ddb63e4da",
+    "golden_test\\goldenref\\ARCH_V2_20261025\\shared_top4\\M10_memory_supply\\static\\LBS_SHARED\\prototype_weight_code.npy": "7306a0000078ef924dcfe5bd0170eda8a3c80b29eb572e6899d009a1c662e26f",
+    "golden_test\\goldenref\\ARCH_V2_20261025\\shared_top4\\M10_memory_supply\\static\\LBS_SHARED\\prototype_id.npy": "397ee50aafa12e4274e7b6f265f2b08ec6e84dfa4c495a6018f3e39271d276dd",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\static\\raw_asset._weights.npy": "6f3f79949d45b5a3276558355531e4c90c3e7bfcc0c3a0d876c7289ba9514827",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\static\\raw_asset._xyz.npy": "37b15a0b713e49952ffc8956cef1b3a5273e3cdafb4e23b2b6a68fb51b4523e9",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\static\\raw_asset.xyz_offset.npy": "63ffa025f5fb663fb173ca69df7087f356609251f4c090b3349d310d6fe528f0",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M01_frame_input_config\\cases\\TEST101\\expected_F\\camera.npz": "6d64b9318b5ec5b7466683ba07d4c7cf95ed2bb12ffe75068ef16a714dac50f5",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M01_frame_input_config\\cases\\TEST101\\expected_F\\aligned_inputs.npz": "f730670ca544a66adfe13f890f87f88b5969d32a21f90d67823b29da84165c4b",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M02_pose_skeleton\\cases\\TEST101\\expected_F\\f0000_bones_01.npz": "6fe0262c59bf33b5ee7694f938d894e25812ba0ad32c0f91ff577f60affd8e01",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0000_gpmix_replay.npz": "d6bdcac33b8a52cdf7ff4c057b080579a0c0b7d64a6416e1b9852f268e305a5e",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0000_aux_operands_results.npz": "fb06b1315402073bab7f23afe9cebbba4c442b4c6cc31b47b3ecbb7819355c41",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0000_world_state.npz": "48d910a24db0c4a11fcc0e90f87abe2b01682416897fb1ec3b6ddcf797d8c5db",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0000_projection.npz": "d010803da5277c376d8e706289562dd994fd625c06006af23bc164ae27756510",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0000_image.npz": "8924aa0e0b36319b909aa2629d3f404747a512bbad6c68b89057585d5a2d89a9",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M02_pose_skeleton\\cases\\TEST101\\expected_F\\f0001_bones_02.npz": "0a40ae4cf8c7c87d9daa4667ac4b37ef89234dd73cf5cc1ae21b024741fa610e",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0001_gpmix_replay.npz": "de78b781f7d547cce569262d96113d212305c07664154cbcdf611df2025408b4",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0001_aux_operands_results.npz": "87f891ee62aacfd0e507e6324b9c49fce8d710f85d00a88ea4f3422840eefef9",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0004_world_state.npz": "e747aac73b7d71e012209aa352f703ef1f628127fad5c7c44f510278539d141c",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0004_projection.npz": "66d04e6c0187f1f5d3dc20ffb10595d02ed8619636189e358069be8259b09554",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0004_image.npz": "2465a35a3db8d3c8cbf87edf131d22633eb375aacb6246f5220ef4e71177be05",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M02_pose_skeleton\\cases\\TEST101\\expected_F\\f0005_bones_02.npz": "1dec96387f19d5002c997ff23f90aecbd130b37fa1ffe7eb5be7d14a1e268021",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0005_gpmix_replay.npz": "c4069e8053c68ac9d8520e243a788307bbcc671ccd9acc54eea819a9e015dda2",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0005_aux_operands_results.npz": "a9c2fc1a5e246cd4b9a1e858c1d00ff2eb2efe510d32738ff14f5e3e60938fde",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0008_world_state.npz": "2e8405906924713678a0a426f4758f94286c0e06a6a75b4f323e5a767a8c448a",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0008_projection.npz": "20c9f96de8909d4869e180f0f96f9d9d99f54c141f8a1d97a22ced3b9871812d",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0008_image.npz": "21600babb40abbe655c7f528099272d7da2c57c4d5371855544ce94a2ed63763",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M02_pose_skeleton\\cases\\TEST101\\expected_F\\f0009_bones_02.npz": "20ab7d37e1b4f24a795a9d91ffbf2893c57d46fff3a1c982c2cdee6a629b19a3",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0009_gpmix_replay.npz": "251707ccba333daebf5ac8ceba39a46d87b8a9eabd7287285c0c462548644149",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0009_aux_operands_results.npz": "55342ff699718630c4bc73f241c70504976aebda427497668ccadffd00f455ce",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0012_world_state.npz": "8814d51df1c1e7ce6acbe9daf6a15b7e74d67187d39231c3e7e9578238b4c49b",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0012_projection.npz": "45cbb00b4d6ad07e045fcb9615ae2f7965fa1442c235d657e6bfaf44cdadd874",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0012_image.npz": "110fef8f0fd8cc2ddd7b128e141320507a367b475fcd94f36d138fc4d671d74a",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M02_pose_skeleton\\cases\\TEST101\\expected_F\\f0013_bones_02.npz": "ccbf314c6b9d6bcdb16fb058035b83b24f58f128877cf6fe17b478a7f68a8a50",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0013_gpmix_replay.npz": "80a3c4f98eb0c9cfb6dc36ef460d30ab7e820a73b40befd5839485fb6bc7d936",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0013_aux_operands_results.npz": "8ef6a177ba7e8d87c2dd17fc0eefc0d745ae1281e7e2cc94a88a01e5932249a7",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0016_world_state.npz": "9cf0e3b86de55d4b4c3d96bb93e290542cb3f89964781991b7a36ff3fd2ba440",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0016_projection.npz": "6e3fb085713f4031755a546084744a80b6b9a1e47fe730e2443e9f87fe84607d",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0016_image.npz": "2643e3bff614194f9093112d5a2a1c77911be7e40f0dce6e12d0e6647335aa24",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0002_prediction_01.npz": "f315f2329b19ac5fbc7ecd211a3609e04ff92249b7520b3fbacc99f2659fd002",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0002_prediction_01_bone_residual_replay.npz": "8a23a226599189c4ed918927c9406afd6b579e9c182f6299c57d06d538db782e",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0002_prediction_02.npz": "2ddd900e277456f2309ac6e4bcf8f00ca7db7a8e54ff29b8fc07ce97e231fdcd",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0002_prediction_02_bone_residual_replay.npz": "5b00acf27a86cca577ca81fdff4a9ec6661ca15a4da9ba633b16ccaffca157e1",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\static\\bank.xyz_lo.npy": "5f1371ae9fa6d0758efe47b6ce54da19c5af0f69223c15ee2df4f7dae5b295be",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\static\\bank.xyz_scale.npy": "01af27a746184fb157a538da70231871ce23d4285f7ae15c4d55eab61095d719",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M06_gaussian_temporal\\cases\\TEST101\\expected_F\\f0002_world_state.npz": "718e5765463a66f1bcfcc09752609d39f2fc614111c9297c4f6843092b7d71ae",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M05_compute_fabric\\cases\\TEST101\\expected_F\\f0002_projection.npz": "969f3b197d86dba00924d5df15cb2b6955032b9ee0c1841e15ab2a8197a3dae0",
+    "golden_test\\数据包\\golden_MOD-F2_v11_gate30_K4_r001_20261103\\M09_raster_image\\cases\\TEST101\\expected_F\\f0002_image.npz": "6ea186d83d2ee3f3eb3f274e982acb5426a566111f70cc18694906ebb632f4af",
+    "交付包\\v11_gate30_20261103\\verification\\development_frozen96.json": "b954b6e3004eff56ba892e986d812e066378441d8fc690b804ddb55ed5b0b887",
+    "交付包\\v11_gate30_20261103\\verification\\ordinary_holdout_v7_192.json": "348e5d656cceabc8e7e8570a4b4fe2c7f63dec3f51acefb842f4a02c5c4a96da"
+  },
+  "generator_sha256": "df370641dec3ae955cf9504790f7e737c03319a0022f18b596f9bd38a43f6f4d"
+}
